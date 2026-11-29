@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T03:51:42+00:00",
+  "updated_at": "2026-11-29T03:00:27+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "base_index": "MSCI Korea TR Index",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "constituents": [
     {
       "code": "005930",
