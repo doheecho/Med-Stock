@@ -1,32 +1,20 @@
 {
-  "updated_at": "2026-11-29T02:59:27+00:00",
+  "updated_at": "2026-11-30T03:20:55+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2929091.0,
-  "target_high": 3100000,
+  "target_high": 3368455,
   "target_low": 2300000,
   "approx_band": false,
   "opinion": "매수",
   "opinion_score": 4.0,
-  "as_of": "2026-11-26",
+  "as_of": "2026-11-27",
   "analyst_targets": [
     {
       "firm": "야후 상단",
       "target": 4700000,
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
       "src": "yahoo"
-    },
-    {
-      "firm": "미래에셋증권",
-      "target": 3100000,
-      "date": "2026-10-29",
-      "url": "https://finance.naver.com/research/company_read.naver?nid=97222"
-    },
-    {
-      "firm": "대신증권",
-      "target": 3000000,
-      "date": "2026-10-29",
-      "url": "https://finance.naver.com/research/company_read.naver?nid=97239"
     },
     {
       "firm": "야후 평균",
@@ -200,42 +188,6 @@
       "chg": 0.0,
       "opinion": "BUY",
       "prev_opinion": "BUY"
-    },
-    {
-      "firm": "한화투자",
-      "date": "2026-10-29",
-      "target": 3150000,
-      "prev_target": 3150000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
-    },
-    {
-      "firm": "삼성",
-      "date": "2026-10-29",
-      "target": 3000000,
-      "prev_target": 3000000,
-      "chg": 0.0,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
-    },
-    {
-      "firm": "IBK투자",
-      "date": "2026-10-29",
-      "target": 3200000,
-      "prev_target": 4000000,
-      "chg": -20.0,
-      "opinion": "매수",
-      "prev_opinion": "매수"
-    },
-    {
-      "firm": "SK",
-      "date": "2026-10-29",
-      "target": 4000000,
-      "prev_target": 4000000,
-      "chg": 0.0,
-      "opinion": "매수",
-      "prev_opinion": "매수"
     }
   ],
   "ticker": "000660",

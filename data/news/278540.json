@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:59:37+00:00",
+  "updated_at": "2026-11-30T03:21:04+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "market": "KRX",
@@ -29,16 +29,22 @@
       "date": "Sat, 08 Apr 2023 07:00:00 GMT"
     },
     {
-      "title": "삼성자산운용, 미국 대표지수 환헷지형 ETF 등 7종 보수 인하",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lMzVWN1lMazQ4dWhEWVZfejk2MDRZeVY1d3c2RjJ2Zkhwai14QzNrOUtMQks0c2JyQnVqdExOa0NMMHJxZjZjQUp6UjhlWmxjRmRpaGxwNTlMbkVEeVl2UGdJV1Zlc2ZRNEpDMTdPMmZIQdIBdkFVX3lxTE1fem9YLXVQU2JNNGdEZktzaXRKZzc1YWxNRmYwYjZuOWpRc3ZJdG5pb1pRX0p4Z2dqS0ZkWFFhVXRuVWw2TVNsQzN2RDlFT0c2bkd1SW9scTZrVUM2b21fN0xVc3VEZjlwOWJ0VmhRMzVCX1JtMHc?oc=5",
-      "source": "포춘코리아",
-      "date": "Thu, 06 Oct 2022 07:00:00 GMT"
+      "title": "외국인, 코스피 상승 '베팅'…MSCI 코리아 ETF 5700억 담아",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VWVdnd3g2RnJLV0RQN21WTDFMa0F0ZVNLQVNwT3d4M2ZKQjdpY0VLV25pVUZNZTJkRTFqam9MRVpTaDlqSWRXV0tFU0dETFl6VWhfM1RtQXQ0dw?oc=5",
+      "source": "한국경제",
+      "date": "Sun, 01 Jun 2025 07:00:00 GMT"
     },
     {
       "title": "ETF 순자산총액 17년 만에 첫 50조원 돌파… 상장종목수 4개→ 449개",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xNWNzYlhPUVdERm9xRExEMm9MZU5ZaXU5RlBVX2tNTXo4RzlZWFBoOEtBTkV2SE1MOHBaNXpJY0x4RGgzQlhfSUN2TEdhZmdEODR6SVRDdGNQeHE4OFhGX0EySUdydC1hVU82WGFGYUpxTWRR?oc=5",
       "source": "인포스탁데일리",
       "date": "Tue, 24 Dec 2019 08:00:00 GMT"
+    },
+    {
+      "title": "삼성자산운용, ETF 7종 보수 인하...글로벌 투심 위축·고객 니즈 반영",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtTnNobDJ6RTRlOFRTbDkyeVZ0bDRZemowTXZsSUpNc1FQbVd3WHA5ZmlDWDVFSzhTZGVDSThtcms1dVBTZUVqRDVrSUdXa1BOU0xMQ1UxOVhKUTdISFE?oc=5",
+      "source": "뉴스투데이",
+      "date": "Thu, 06 Oct 2022 07:00:00 GMT"
     },
     {
       "title": "​과세 피하자 外人 KODEX 200 ETF 팔고 KODEX 200TR 사고",
@@ -57,12 +63,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RWlJkUUc1NE9tTUVRSThTWTNhU2Qzb0dvOVBpbWZVdVQ0c1ZqR3MyMHQzRkNDWU5jWVNMQzdyQTlWRko5blA5bUpKQ0huY1ZE?oc=5",
       "source": "매일경제 마켓",
       "date": "Wed, 20 Nov 2024 08:00:00 GMT"
-    },
-    {
-      "title": "[22일 기관 순매수 Top 10] 삼성전자 1110억, 삼성전자우 243억, 엔씨소프트 76억, SK텔레콤 60억 기관 순매수 나서…코스닥 시장에서는 비에이치, 셀트리온헬스케어, 와이지엔터테인먼트 상위 종목으로 장 마감.",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02NnBKY0xzZGw2eTdLVVFBUFBQZ05ISWZ2ZzhPdDk2M004WGpYcXp0Y2FBWEllV2tPVjg4cm1XREJSZ2xueW9iUkNNMmwzaVgyWVJCY0NuYlhEWGFBUEd4RXQzWVdlNnNVNzF6c1pSTXBKUWM?oc=5",
-      "source": "파이낸셜포스트",
-      "date": "Wed, 23 Oct 2019 07:00:00 GMT"
     }
   ]
 }
