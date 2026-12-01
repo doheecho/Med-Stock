@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:28:43+00:00",
+  "updated_at": "2026-12-01T10:43:13+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -9,12 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwYmhYQVo2V1F5MVp5UUUtaFNFdUJZQms5cWhSeDlNS3hqMld6ZTMzYlVzTU1oLVRfd1B1M3BWR3RmRlF0RXNyUDZJMEo3UHVUUjNJXzhvMjdhN2lGODI0?oc=5",
       "source": "스마트투데이",
       "date": "Thu, 26 Nov 2026 06:17:56 GMT"
-    },
-    {
-      "title": "\"반등 온다\" 레버리지 ETF에 6000억 유입…코스닥150레버리지 1위",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KQW1KQmZnclF0akdBbU0yRUhkZU5SSFp4M1BocGhhUmtONXFzX212NThPd2piOVVXQUdLeHpFUERyTXNCbHNITElRT191VGhwTThSUTk4S2ZsOVhzMjNrU9IBeEFVX3lxTE1BZ3J4bnlqN2xBdW9qejRNcHZiLXdFbDZROGh4RXUxS2ZMV0t3c0l5Zkh5a2RlblNPU1BuenhRaG9rNTM4Z1RodnFBVlVZZFhJdW4zWFFEWVh1YWgyUkY5RjlDVEFsR2dTTVFEaHJ5Y0VxNlUwdlhHWA?oc=5",
-      "source": "뉴시스",
-      "date": "Wed, 25 Nov 2026 00:56:37 GMT"
     },
     {
       "title": "삼성전자·SK하이닉스 담고 월배당까지…삼성운용, ‘KODEX 반도체타겟위클리커버드콜’ 출시",
@@ -53,12 +47,6 @@
       "date": "Mon, 07 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "[EZ 해부] ETF 396조 시대, KODEX 1위 수성...상위 10개 상품에 41.8조 유입",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EbmdKOTU4aEFIOFk1cHBrd1hMYUVYbnJQWlFrUXpNRTZxNlFSOFREak95alhkeEY5enJTdmlnMDdsTTM2eU1DYlVRVTEwSkxKcUxXdDRVOGZXU3FWY3c5S19oRHBtTW5BeE5memFn?oc=5",
-      "source": "이지경제",
-      "date": "Mon, 23 Nov 2026 07:43:22 GMT"
-    },
-    {
       "title": "[ETF 시황] 코스닥·반도체 ETF 강세…2차전지·건설 테마는 약세",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwcC1rSXR1LWRCbmtJUUxlYXFKaHRicTFVSnZmRU54SDRXY1p3OTlpdXBzY213Wk5iZTNUdGdoU1g4NVZ1SHdJbHVFamtNWmxOdzFzYi1kT0VCcjIz?oc=5",
       "source": "뉴스핌",
@@ -89,10 +77,22 @@
       "date": "Mon, 11 May 2026 07:00:00 GMT"
     },
     {
+      "title": "반도체 월배당 ETF 경쟁 본격화…`KODEX 반도체타겟위클리커버드콜` 전략은?",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBObk00eWR0NzNhSjl6NDlsU1VreEFPZ2hnVWFoUnJVNm91eDNtdWdjODlta055QUZiTlR6WFF1UEt3S2ZYWi02ZXVCazRhT0pqM1NsSXVqRkctSVViVm1uZHJR?oc=5",
+      "source": "매일신문",
+      "date": "Mon, 11 May 2026 07:00:00 GMT"
+    },
+    {
       "title": "‘반도체 투톱 끌고, 월배당 받치고’…KODEX 반도체타겟위클리커버드콜 ETF 12일 상장",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IMkl4NTdzLWZvYWxucFItdGc2RVl3Mk5wNTktUFJ0bVFJdEo1NGxwQ2ZiWEhmM0ZHb2NhMFdCbDh2Zm94SlNiS1RramtfWjRVMTFhYlVn?oc=5",
       "source": "헤럴드경제",
       "date": "Tue, 05 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "삼성 KODEX ETF, 국내 첫 순자산 200조 돌파…“아시아 1위”",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVlM5Mm10U2VkVHFpb1JaU0ZpekpodVVxNFd1Y2VMRktZTXVQbk9QZm5NT0ZDOFhNVHdnXzJMS1F3dmxUQ1hYOG5LNjlna2NfWllqODRLRkNSaUZWWGlrY280cEgxMGtFSl8zNWRnaEJ6SVE?oc=5",
+      "source": "마켓인",
+      "date": "Mon, 01 Jun 2026 07:00:00 GMT"
     }
   ]
 }
