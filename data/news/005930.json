@@ -1,14 +1,38 @@
 {
-  "updated_at": "2026-12-01T10:43:08+00:00",
+  "updated_at": "2026-12-01T23:43:04+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
+      "title": "삼성전자 세계 최초 '500단 낸드' 개발 속도, 황상준 3D 적층기술 격차로 1위 입지 넓힌다",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03V181cTI3MGVLUk1CX3NiZUlXOGc4OEgtTUV2N1F6TS16czRxZ25XNTRCWjVKTVdkM1I0cFdWMTdzLXIybnR1eFBqUG1sbnJ6cjJjNmlvZllDUmZXVzRHbkFKUlNVWTNqdDhKTUttQTN0Nms?oc=5",
+      "source": "비즈니스포스트",
+      "date": "Tue, 01 Dec 2026 06:24:34 GMT"
+    },
+    {
+      "title": "400단 낸드 넘어선 삼성전자…'온디바이스 AI' 정조준",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nM2Z6WXBPS28zNnFwbGFtRW55aHVnYjYxcjdsOUo0QTV2NUM4Wk44T0NtZlpOc2xwLXhVUS04VUhHTWU5Y0cyNjFfdHduRVNyS2JoYjhB?oc=5",
+      "source": "지디넷코리아",
+      "date": "Tue, 01 Dec 2026 06:52:10 GMT"
+    },
+    {
+      "title": "AI 수요에 낸드 매출 사상 최대…삼성전자 1위 수성",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ON25VUGEtZTRYZkd5TFdIY1ROeVl6VklJZDIxLVdsNlBoRl9zYXFTR1JQMEM2S3otbTdoMlBPa3UyeHBwU05rXzI5M2ltaVdGc1IyQ1h3V0NKc0hHd0Qwb1pQUEMySlFBZ0Ezem9QZUtFUWM?oc=5",
+      "source": "마켓인",
+      "date": "Tue, 01 Dec 2026 09:59:26 GMT"
+    },
+    {
       "title": "삼성전자, 내년 스마트폰 생산 목표 '2억5000만대' 설정",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3RXlZSnpobzBMcGY1Qm83Z1lFMmxBX0VsR1RHQml2OXV6NGF3aEt1N01iWm1kX2xjNGtqTTdCVXBheWx2dm1fY1pfZVNCUQ?oc=5",
       "source": "전자신문",
       "date": "Mon, 30 Nov 2026 07:30:00 GMT"
+    },
+    {
+      "title": "3분기 중남미 스마트폰 출하량 26% 감소, 삼성전자 점유율 41%로 상승",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HbWFyUTg3MVlJUmJMYTREUXRmWk00Y21hQ2FUcnFYakRfNU9mS2dyLTB0OGZiN08xajB2dnpVMnF1Y3ZwTjZUZjF3TEJ1bDJkUUVOVmV1MHdYR3dyaXZSUHNRTC1sNkxnUjkzMC02OW9OQnc?oc=5",
+      "source": "비즈니스포스트",
+      "date": "Tue, 01 Dec 2026 01:24:47 GMT"
     },
     {
       "title": "삼성, 갤럭시 슬라이더블 폰 개발 박차...화면 늘어나는 폰 특허 잇따라 공개",
@@ -17,82 +41,58 @@
       "date": "Mon, 30 Nov 2026 15:08:14 GMT"
     },
     {
-      "title": "아이폰·갤럭시 간 비밀번호 이전, 어떻게 가능해졌나",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80SGh3SUFLSkhoVWpiMXlseXhadzZFLWt1Mkw2d1hRN0FybGNuVWZIRXg0cUR6a1pwYmo5cVctOGFLY29ibkc2RVZ0Z25pZHNtbVpGUFM1dGdyZWZSbjZ0amdwdEpnVnNwWWVDMGlCQWTSAXRBVV95cUxQYVl5X2NjcHRMREtFTHNVVmc3MGJiMGZDQVlHTk9UR1VxY1FPT18zT2tGTk1TdzEtVnpxNzRiV0VHTnhsX2lzVkd5a0xWOVI2azU1cnJ2bHdURmVCN0V6QnZ1cUdqQzBZd3hZc3VjWGszLUEzNw?oc=5",
-      "source": "IT조선",
-      "date": "Tue, 01 Dec 2026 09:22:06 GMT"
+      "title": "삼성 TV 플러스, 고객 맞춤형 콘텐츠 라인업 강화 – 삼성전자 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPLVlpc09vS0ptdVluX0VPc1FGV1FDeGpURjdaeUVObU1fOHVMRk1ZcFRldUU3WWRZNVFfRndLY2dIVkFMRlFsQVFOUERGdWlobjZET1FWYkdCUVNZVEhoQ0hENVRhdXlxX0NKeVpaaXRIMTlSX0pNdmxyTXFkcWxwRkFJZTQ0bUw4YnhhX0tvYXM0UWJ3Sk54YU1xN2FSNVlrQzR2aGlQWjJCLUJldUw1Nk9pVTBGNWJwRXhVUlZVb0xkUGlDTDlrUktBWXZKWkxrcUtlQXBUcmU4Y3ZQZkpOQjVjbW1LRmowRjFLX2tuSGFCTnBGYkJWWU0ySGZJS1VIQjVYSElpSWoydm1XbGt3UXREWURiZ2oySlBrVy00di1yaWd6Nnc?oc=5",
+      "source": "samsung.com",
+      "date": "Tue, 01 Dec 2026 23:00:00 GMT"
     },
     {
-      "title": "“삼성전자, 내년 메모리 공급 부족 심화…HBM 가격 150% 인상”",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rRFV6dncyTExOLUo1ZGxCOENxZUlCcnlfMURCZnlPUDBHMnc5ZUUzbUcycDFrN3ZISVN0Zno5VXNrcTVjbUUyRWNMVXkyY0RhblE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Mon, 30 Nov 2026 23:37:47 GMT"
+      "title": "삼성 TV 플러스, 숏폼 드라마·키즈 등 고객 맞춤 콘텐츠 확대",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9md2ZxMEhpYXRUX0ltTmZXS2lGV0psYUhOQzQySkhmN0VaaGRxa1d4eE1iMzZlN1JpZVNFa3JlSlZLZHBUTTQzTnQwbGtQQ0l2TUJpMjlfZHlGMTZs?oc=5",
+      "source": "뉴스핌",
+      "date": "Tue, 01 Dec 2026 23:16:00 GMT"
     },
     {
-      "title": "\"HBM 가격 150% 올린다\"…삼성전자, 실적·주주환원 쌍끌이 기대",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUNIVlg1SkFQTWxjVWxfSEk4MjNxOXR5WlcyaWRaWGluN18tdHFaOE9neFg3VXpoZ0k1YkUxVTBMQU9YaTRQbXRlQ201eF9CZ2R2UmhjdThyUQ?oc=5",
+      "title": "삼성전자, 어린이용 콘텐츠 늘렸다..'삼성 TV 플러스' 레진스낵·핑크퐁 무료 공개",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oY3RHWUJ3WFJhU2R0WVI1d1duQTJNb0xRMUNNR0EwbEQ4Z0Z3d01mS3lQN2VzTFQ2amk2cjBmZVd4bFlIRFZmRVRxRXpfVkJzRVE?oc=5",
+      "source": "한국정경신문",
+      "date": "Tue, 01 Dec 2026 23:07:45 GMT"
+    },
+    {
+      "title": "[속보]삼성전자 3%·SK하이닉스 5%대 급등…'130만닉스' 재탈환",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BNWZSVDJod3lnVzFCcUY3T1ZXSC1sWWMySThHcHV5RFowSW9fT1JoVUdYYi01RW9iMFluaWQwaFk5Z1RiQ2V3bnVDU3otZ3p0N1dFcy1iMHlndi05aGl2Z9IBeEFVX3lxTE53bVNYbVgwci0tdjZCdWhBZUIwdmdYcjB1NnhOdHh5aklRVWUtb3hhV3FoLVFrbU1aVkkxUURjd21qU2ZJb1BCN2hXZHVkLThDcTIyWURBXzVyVF83TUVlZmp3NTBUcEpXWEFhR0xoTDJkWS16Q2htYQ?oc=5",
+      "source": "뉴시스",
+      "date": "Tue, 01 Dec 2026 02:31:27 GMT"
+    },
+    {
+      "title": "초고수, 3% 오른 SK하이닉스 사고 1% 오른 삼성전자 팔았다[주식 초고수는 지금]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5od0NjbUFjM05GLXVHVWhCclFuZVEtMGlGejJfaWI4eU9FWDBsZlh2ZU96RzRJNnc2M1RfTEcySmtwanBWYXFxOURUaHNRYUJTb2c?oc=5",
+      "source": "매일경제",
+      "date": "Tue, 01 Dec 2026 06:47:27 GMT"
+    },
+    {
+      "title": "'이제 좀 오르나 했는데'…삼전닉스 개미들 또 '조마조마' [분석+]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYUY3UUZVTmNuRHp1aFJGcUFFaUppWDZXTTJ3MWE0TmliOGhnZTZpeGlTX0NmRFpmb3d1UW1wSTgxMTBLWS03TTFZTV91QjFvUWlnQlBxQUtzQQ?oc=5",
       "source": "한국경제",
-      "date": "Mon, 30 Nov 2026 23:30:27 GMT"
+      "date": "Tue, 01 Dec 2026 21:30:09 GMT"
     },
     {
-      "title": "KB증권 \"삼성전자 메모리 수요 둔화 징후 없어\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WmpIMHNacjJQR09UNjMtUm52ZUh5bi1LdC1NMUE4VXBDSnQ2MlFEYUtBdHV4Ynl5OFpGTF9PUjRGX2ZVdXZJb3JrbUM3bGhCSlZYRUdvUFFlTlnSAWBBVV95cUxOa014RWhLSVYySWN6emJtUUtVNEZqQlhfZDh5cFk4Y0d1SFM3b3FjRUtvX3VJZjdZS0d3NE14OUoxTWpsX1l4MFNnNDY2akZfVkd2THVYcWU2TDhFQmMwWEU?oc=5",
-      "source": "연합뉴스",
-      "date": "Mon, 30 Nov 2026 23:44:46 GMT"
+      "title": "TSMC 2나노 공급난…삼성, 빅테크 수주 시험대",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VU1JmNFdaWThMcTJDa2xUdTZfMFpYa2c2VmRtYXlaOUNzaklOVi04ajlZWGVEbzJNTEtFWG55bk1BU1lxSkN4Nl9MLW5IYTNNelQwc0I2OGJ0QXMwbGtuYkZCbGY1MS1KYlhmTmZ4SFM?oc=5",
+      "source": "IT조선",
+      "date": "Tue, 01 Dec 2026 21:30:00 GMT"
     },
     {
-      "title": "삼성, 올해도 연말 이웃사랑 성금 500억원 기탁…28년째 나눔",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05U29MQ2ZVMzUyOGdDOEhNUDY3dmVxc3ZhMUlWallKUk1ISFpNS2Y2SGV0VElpWnBrQ3dNa09sMWJJUHhVZHdWSFE3Wk1wSHV5RkdiYlNWR1RUV0E?oc=5",
-      "source": "경기일보",
-      "date": "Tue, 01 Dec 2026 05:53:55 GMT"
+      "title": "[단독]삼성전자 DX, ‘인력 1만명 감축-대형 M&A’ 투트랙 체질 개선",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1VlNnd1prNmwtLURBM05pNFl5OVJiOHlZMzFncTZhNG44NzNuaWtYSjhDVElzMS1zeFRKbUQ4OGh5ZmFCZFFWblhyeWRqeXJMX3UzVWNycDJUSWZzLVpxWVljY1Z0MVF5blByS1I0U0cwUTZlbWfSAWZBVV95cUxPYmxva3U3UXR6NjlCeWYxaEhWWFlDeF9ySUFDVU9uaVhqTU5vdVEyMGNpY2R5QVE4TjI1bVY1NDJaN2pZelZTX3pJUVVYOGFidzJSVGt5WjBzOHlodnhHcGZJRWlFZXc?oc=5",
+      "source": "동아일보",
+      "date": "Tue, 01 Dec 2026 15:30:00 GMT"
     },
     {
-      "title": "삼성, 28년 연속 연말 이웃돕기 성금 기탁…23개 관계사 참여",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGRjFwMkw1dDhjSHNCYnJVREowMG9lQkZLZ1pweTNwLXZXam91VnpQRzhDSmp3ZFBYTzg3M1BJNXpETVZoNFk2MjBlaE85SXNoZUE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Tue, 01 Dec 2026 03:00:03 GMT"
-    },
-    {
-      "title": "\"변함없는 약속\"...삼성, 28년 연속 연말 이웃돕기 성금 기탁",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tY1NrbUVTTm5kS0NFMlRhZmZ2WVVQTHVMR2tzSzhJTThxYVRlNC1QbWppTFFrSUV2enlhTE1JR1piTThKN2EySUpRZzh2dkNPVG5xQVBYZzRDWkd5SEZn?oc=5",
-      "source": "스마트투데이",
-      "date": "Tue, 01 Dec 2026 09:04:00 GMT"
-    },
-    {
-      "title": "삼성전자 노조, 사측에 내년 임단협 교섭 요구…협상절차 본격화",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BX2VqRE1zUlFWWVBCeXBPd19zWmtNUGJPT2JaLW53c0c3UFVUVVB1SklNNklKR1JOWExaMFBvd3RJRjkzMHlROVVwLTZqWXh3Y29xU2c2dFFmMknSAWBBVV95cUxNbkRYU1RWOWxkTGVZaG9hNGJJa01vRFZBdUJ5aE5sTWZqUFVOMXRFbW9RRlVNOWsxYUVFNjdxekdua0xidWFDYndxTzhzQjRHRXNjUWhUcHllemNpYzMtU0o?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 01 Dec 2026 00:21:06 GMT"
-    },
-    {
-      "title": "삼성전자 노조 3곳, 내년 임단협 교섭 요구",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MOFJVUE43Y0Vncmx1UVVQcHYxR2FHcGk4U3VfV2N2ck5KU0RRV2MwbmZURTRuTktjQTJwbFd1T3NvcVViSFA4MUVQaVppOEhrZWxxanZ3ZGZ6bWxUVW02Zkl3bERhcGx5?oc=5",
-      "source": "매일경제TV",
-      "date": "Tue, 01 Dec 2026 06:56:00 GMT"
-    },
-    {
-      "title": "‘7개 노조 난립’ 삼성전자, 내년 임단협 개시⋯ 이번에도 ‘성과급’ 뇌관",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qWWRVX1JhVUluQWFhUjJ2dHlMVldibGR6Z21SOEdvbmVvYlpNdDhRWmg0NXFPck12MGZWU3dZaDFmZjlGT21Oc3pFaHVPMGk5dEpYUlNLV1A?oc=5",
-      "source": "국민일보",
-      "date": "Tue, 01 Dec 2026 09:16:39 GMT"
-    },
-    {
-      "title": "삼성전자 공개 예정 휴머노이드, '정밀한 손동작' 구현에 초점",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01V284akdyMC1XS1ZNM0pacnA4ak9BQVlyYlRtalVmTXdjUGlxQ2ZIa0tXV05wUmR3dGV0VmRGbGxPSjdSUzEtM1U3T0xfZDlvV1M3QQ?oc=5",
-      "source": "DongA Science",
-      "date": "Mon, 30 Nov 2026 06:45:00 GMT"
-    },
-    {
-      "title": "LG전자, CES서 이족보행 휴머노이드 공개…삼성 로봇도 출격",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xY0lSSkJSN0R5NGdnazdUNW55NWhKOVFaYXRrR1k3ZV81eDBWTUhMZHZkUzNRYlQ3eHozMTVMYTNSbV9lRmdiUS1ubVI4VGZfcnFUcEZfWFZXMURFVmM1N2ZLdnpabHhQT0E?oc=5",
-      "source": "한겨레",
-      "date": "Tue, 01 Dec 2026 02:43:00 GMT"
-    },
-    {
-      "title": "215조 ‘실탄’ 쥔 삼성전자, ‘제2의 하만’ 로봇서 찾나",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03cklFVmkzSGhLa19XQTZTbXk2Mi1mV2hLOXY0elVZcnd4dHdabVdNVXA2N0NHSGlXbjZfeUFkSEd4Q3FvaF9TbWNxaGZNOFBabmltSTAycVRVS2M?oc=5",
-      "source": "에너지경제신문",
-      "date": "Tue, 01 Dec 2026 06:19:27 GMT"
+      "title": "삼성전자 노조, 사측에 내년 임단협 교섭 요구",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZW1KZFBIRjN4c01MNE9ZUmdhTlpjdEN6NWVmNV8yMkdyMXlsa0lSQWV1eFpfVU9QRmNEWXBhcTllYXZjc3ZUOTJTck4wd2g2Zm9NUUxn?oc=5",
+      "source": "지디넷코리아",
+      "date": "Tue, 01 Dec 2026 01:53:36 GMT"
     }
   ]
 }
