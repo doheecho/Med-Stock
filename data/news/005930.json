@@ -1,68 +1,32 @@
 {
-  "updated_at": "2026-12-02T04:53:04+00:00",
+  "updated_at": "2026-12-02T17:23:45+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
+      "title": "삼성전자 휴머노이드에 '2개의 심장'…쉴새없이 일한다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BOGZCa080Uy1QVmFvY1pJRzFuVGQ4WDl6VlBIWWxMRzFOeXRidEh0amNvbEVnU1VIOGsxSnhRcDJxUktLSWFSVEMwWVVxMTJhZTVtbmFfRlI0VFdQUk8xU3hrMXEzdw?oc=5",
+      "source": "디일렉",
+      "date": "Wed, 02 Dec 2026 07:53:28 GMT"
+    },
+    {
+      "title": "삼성·LG, 내년 ‘휴머노이드 진검승부’",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1idVVFenhBRWp5ZjR3elR2NHQtbnVkU0ZUT0o1bGo4ZC1RMnZWTGFJQkJUYUtVT0tHZUJGNzhUd2RuOHFiSHZIRTdjMl9vZkJob2d3dzJHdVdOQdIBX0FVX3lxTE9HcndQUVN3bFJsbThXWWEteVVyMURzMVI0elJib1ljdnZ1LWNPTXo3ZFpORl9xV3UyZzUxQ0FmcndyYkkxd2stRXZmSXJJY0k1WWNMQ3dfazRrR2JELTdn?oc=5",
+      "source": "경향신문",
+      "date": "Wed, 02 Dec 2026 11:37:00 GMT"
+    },
+    {
+      "title": "두발로 걷는 LG봇, 두손 섬세한 삼성봇… CES 2027서 기술 경쟁",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rRjdIWXpHSU0zcEswQzFvX0REUnJmMXlrbHh2UndNdzBJTVZCbGZYeUdwcGlJel9LN0pXTDk2U193MFFReFkyU25qSXREV3p1eXAtMHljQVVFX2ZZVVhHVUJYaFlTdHMxZnVaVtIBckFVX3lxTFBIS3E2S3FLV3hXYjB6cDI4NjJPS1g3Xy1XakNjYy0yLU0xQUw3RUlvdS1QcTM0SW1fNVVoT1VROU5jcWdnc2o3Zkt1c29ydnZva21VYXZCUDBubWF6UVgtQ05iZTF6ODdBSm5QZTlwOFpNZw?oc=5",
+      "source": "머니투데이",
+      "date": "Tue, 01 Dec 2026 19:10:00 GMT"
+    },
+    {
       "title": "[단독]삼성전자 DX, ‘경영효율화-대형 M&A’ 투트랙 체질 개선",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1VlNnd1prNmwtLURBM05pNFl5OVJiOHlZMzFncTZhNG44NzNuaWtYSjhDVElzMS1zeFRKbUQ4OGh5ZmFCZFFWblhyeWRqeXJMX3UzVWNycDJUSWZzLVpxWVljY1Z0MVF5blByS1I0U0cwUTZlbWfSAWZBVV95cUxPYmxva3U3UXR6NjlCeWYxaEhWWFlDeF9ySUFDVU9uaVhqTU5vdVEyMGNpY2R5QVE4TjI1bVY1NDJaN2pZelZTX3pJUVVYOGFidzJSVGt5WjBzOHlodnhHcGZJRWlFZXc?oc=5",
       "source": "동아일보",
       "date": "Tue, 01 Dec 2026 15:30:00 GMT"
-    },
-    {
-      "title": "삼성전자, DX 1만명 감축설에 \"사실무근\"",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBXNVp6TWxleHE2Q2hRdmdraGJQVmN5cmNvbk00M01FWkRCMUJkcXFYWjdUU05oOUdCNmZHWjcyWV80dmc0aVowLXZmOWtUaGhCd3p0UURHazFLcjVvcHo4R3d1ODBJSVEwemc?oc=5",
-      "source": "서울파이낸스",
-      "date": "Wed, 02 Dec 2026 00:10:18 GMT"
-    },
-    {
-      "title": "215조 ‘실탄’ 쥔 삼성전자, ‘제2의 하만’ 로봇서 찾나",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03cklFVmkzSGhLa19XQTZTbXk2Mi1mV2hLOXY0elVZcnd4dHdabVdNVXA2N0NHSGlXbjZfeUFkSEd4Q3FvaF9TbWNxaGZNOFBabmltSTAycVRVS2M?oc=5",
-      "source": "에너지경제신문",
-      "date": "Tue, 01 Dec 2026 06:19:27 GMT"
-    },
-    {
-      "title": "400단 낸드 넘어선 삼성전자…'온디바이스 AI' 정조준",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nM2Z6WXBPS28zNnFwbGFtRW55aHVnYjYxcjdsOUo0QTV2NUM4Wk44T0NtZlpOc2xwLXhVUS04VUhHTWU5Y0cyNjFfdHduRVNyS2JoYjhB?oc=5",
-      "source": "지디넷코리아",
-      "date": "Tue, 01 Dec 2026 06:52:10 GMT"
-    },
-    {
-      "title": "AI 수요에 낸드 매출 사상 최대…삼성전자 1위 수성",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ON25VUGEtZTRYZkd5TFdIY1ROeVl6VklJZDIxLVdsNlBoRl9zYXFTR1JQMEM2S3otbTdoMlBPa3UyeHBwU05rXzI5M2ltaVdGc1IyQ1h3V0NKc0hHd0Qwb1pQUEMySlFBZ0Ezem9QZUtFUWM?oc=5",
-      "source": "마켓인",
-      "date": "Tue, 01 Dec 2026 09:59:26 GMT"
-    },
-    {
-      "title": "HBM 이은 '낸드 전쟁'…삼성 'zNAND-O' vs SK 'HBF' 격돌",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56RXRXelpFaWNMZG9jS09nZmN1MWFzR1JjeXZUaGM4SUE5cWN3OE9HZ1d4UHZadDFwcENSamRjZ05MRVVIc3lsTmdSYmJiUQ?oc=5",
-      "source": "전자신문",
-      "date": "Wed, 02 Dec 2026 04:40:10 GMT"
-    },
-    {
-      "title": "버핏 \"삼성전자로 수억달러 벌었을 것\"... 코스피 투자 성적표는?",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFlyakY5LTJxX2NvcHJfVS00emJ0NmVYek5IbTgxOGE0enNXT21jcTZ6azJtamJseXkxSUlHYnRaT25VeS1CTzdfQzZmaG4xSXg0NHY0VndqZjkydHU1U0EzVHVJN28zdDBkQlFDSXhJNmh4cnJ1c0dWck5hLW1nb05wcDl6MlhYNE5J?oc=5",
-      "source": "조선일보",
-      "date": "Wed, 02 Dec 2026 01:55:00 GMT"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, D램 가격 인상에 동반 성장…점유율 격차 축소",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VbkZfRmx3cjBxdGlPZjZPX3k2TEhLa1ItRGhIcW4waldEU2Ywel9UQkZCdllrczhfTDRrNmFoaU5yeG1LTFlzdVhua2VFejlpRFlZQUlyVHNueWZPVkI4YXVvYzN4WHdz?oc=5",
-      "source": "녹색경제신문",
-      "date": "Wed, 02 Dec 2026 02:23:14 GMT"
-    },
-    {
-      "title": "[속보]삼성전자 3%·SK하이닉스 5%대 급등…'130만닉스' 재탈환",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BNWZSVDJod3lnVzFCcUY3T1ZXSC1sWWMySThHcHV5RFowSW9fT1JoVUdYYi01RW9iMFluaWQwaFk5Z1RiQ2V3bnVDU3otZ3p0N1dFcy1iMHlndi05aGl2Z9IBeEFVX3lxTE53bVNYbVgwci0tdjZCdWhBZUIwdmdYcjB1NnhOdHh5aklRVWUtb3hhV3FoLVFrbU1aVkkxUURjd21qU2ZJb1BCN2hXZHVkLThDcTIyWURBXzVyVF83TUVlZmp3NTBUcEpXWEFhR0xoTDJkWS16Q2htYQ?oc=5",
-      "source": "뉴시스",
-      "date": "Tue, 01 Dec 2026 02:31:27 GMT"
-    },
-    {
-      "title": "'이제 좀 오르나 했는데'…삼전닉스 개미들 또 '조마조마' [분석+]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qYUY3UUZVTmNuRHp1aFJGcUFFaUppWDZXTTJ3MWE0TmliOGhnZTZpeGlTX0NmRFpmb3d1UW1wSTgxMTBLWS03TTFZTV91QjFvUWlnQlBxQUtzQQ?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 01 Dec 2026 21:30:09 GMT"
     },
     {
       "title": "삼성전자 '자사주 소각' 여력 커지나…배당 분리과세 문턱 낮춘 국회",
@@ -71,28 +35,64 @@
       "date": "Wed, 02 Dec 2026 00:40:54 GMT"
     },
     {
-      "title": "‘7개 노조 난립’ 삼성전자, 내년 임단협 개시⋯ 이번에도 ‘성과급’ 뇌관",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qWWRVX1JhVUluQWFhUjJ2dHlMVldibGR6Z21SOEdvbmVvYlpNdDhRWmg0NXFPck12MGZWU3dZaDFmZjlGT21Oc3pFaHVPMGk5dEpYUlNLV1A?oc=5",
-      "source": "국민일보",
-      "date": "Tue, 01 Dec 2026 09:16:39 GMT"
+      "title": "삼성전자, '41% 싼' AI 노트북으로 인도 PC판 흔든다",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XT25WWHdrUkJBa1puNUliS2tDU2Fwa2N4Q0p6SVNZb2NNUHVrbUZLMkEtLXdtaXQ0bXoyeVhRNjRIbG1ITmViZ3pSN2NQQQ?oc=5",
+      "source": "전자신문",
+      "date": "Tue, 01 Dec 2026 07:00:00 GMT"
     },
     {
-      "title": "삼성전자 노조, 사측에 내년 임단협 교섭 요구",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tZW1KZFBIRjN4c01MNE9ZUmdhTlpjdEN6NWVmNV8yMkdyMXlsa0lSQWV1eFpfVU9QRmNEWXBhcTllYXZjc3ZUOTJTck4wd2g2Zm9NUUxn?oc=5",
+      "title": "삼성전자 '2만원'에 샀다가 판 버핏…얼마 벌었나 했더니 [분석+]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80eHM4cmdxM1VUUU1uTzhaSGJiWDJXZVJGRy1ka0dqTmNaNHBSeS1BQTVrWkZJN01JQmlyVDhDYTEzTXdrNWYxUXRqckprVjhuRF9Fc01ldXJsUQ?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 02 Dec 2026 05:58:56 GMT"
+    },
+    {
+      "title": "버핏 \"삼성전자로 수억달러 벌었을 것\"... 코스피 투자 성적표는?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFlyakY5LTJxX2NvcHJfVS00emJ0NmVYek5IbTgxOGE0enNXT21jcTZ6azJtamJseXkxSUlHYnRaT25VeS1CTzdfQzZmaG4xSXg0NHY0VndqZjkydHU1U0EzVHVJN28zdDBkQlFDSXhJNmh4cnJ1c0dWck5hLW1nb05wcDl6MlhYNE5J?oc=5",
+      "source": "조선일보",
+      "date": "Wed, 02 Dec 2026 02:00:45 GMT"
+    },
+    {
+      "title": "“크고, 강하고, 좋은 회사”…삼성전자 '2만원'에 샀다 판 버핏, 얼마나 벌었을까",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vNlJyRENyMUhjbTBMVllQLUpGNjZUMndLUUlxSGxaQ0FVbW5PQ291QmphOHJHWFBTRHJxeGhsd0NIei1GZ2pNUlZ0VGs3dw?oc=5",
+      "source": "전자신문",
+      "date": "Wed, 02 Dec 2026 09:22:12 GMT"
+    },
+    {
+      "title": "400단 낸드 넘어선 삼성전자…'온디바이스 AI' 정조준",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nM2Z6WXBPS28zNnFwbGFtRW55aHVnYjYxcjdsOUo0QTV2NUM4Wk44T0NtZlpOc2xwLXhVUS04VUhHTWU5Y0cyNjFfdHduRVNyS2JoYjhB?oc=5",
       "source": "지디넷코리아",
-      "date": "Tue, 01 Dec 2026 01:53:36 GMT"
+      "date": "Tue, 01 Dec 2026 06:52:10 GMT"
     },
     {
-      "title": "삼성전자 노조, 사측에 내년 임단협 교섭 요구…협상절차 본격화",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jSl9YRlJBRXBXMTVfdG1talpqOHFEQUh0NmZiWjZFUmlLQ3lpZ3FZRkk2NGJaZEszd0Vtb1NldzZDOG1tWnVzaGM0WGplb3VCcUxiOWNyb1NESnc?oc=5",
-      "source": "KBS 뉴스",
-      "date": "Tue, 01 Dec 2026 04:55:00 GMT"
+      "title": "엔비디아·세레브라스 동맹…삼성전자·SK하이닉스 'HBM 독주'에 제동 걸리나",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HWWk2a1FIM2dzVXlNbWRhS3VMQ3c5VnZyM2lXLU1qX3FyT3RaRjlNLVo4SmFXak9TSkJMVVlCUExPU1NLRFVCSDREeEJOUi1DRHZJaXBTb3JOdEVHd3dUSNIBeEFVX3lxTE1rS1pfUkxpTzdBN3NxRDhqd3BaRnFNdlhtSm1NMFg1N3gxMlZQanFLaWtJMEJWa05DMERXcExwTnNxZGUzR3FNZXBnWXN0Q0hvcEJWNE1MT1d0d3E5MXFNRTdXVE5Sb3dHRFBZTDV4OW9UczFlWXNWYQ?oc=5",
+      "source": "뉴시스",
+      "date": "Wed, 02 Dec 2026 08:56:24 GMT"
     },
     {
-      "title": "엔비디아 너머…삼성전자, 로봇으로 승부수",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92TVNaNk5tdnVFVjRaSXlmT1hjcE1fU3FLekN2VHd6VDZDVmtIaHh2Qk5Pc2dVQXB6SXAwU21VS2F1S1BldVlIbjYzM3RoSnkyVDhYV0IwNWxmU2pWdjh6bmE5SFZlbEY4YzJzb1NSM2zSAXRBVV95cUxOSEM3aTI1bW9XVUhiWTRUQ0pyRmptLXZXTDdQdlU3Rm13a2VsbVdhUEFNVTNxM2FBSDZKNDBGQUt1cEItTjdPcDhHVFR4M05wWTY0M1FHQnpXeTlnM1dFb2JwSGo4WXZIOFM0bWRrR0docHFpRA?oc=5",
-      "source": "IT조선",
-      "date": "Mon, 30 Nov 2026 21:30:00 GMT"
+      "title": "마이크론 \"2028년도 메모리반도체 호황 지속\" 자신, 삼성전자 SK하이닉스에 긍정 신호",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1UVThnYkFfcGd5VzZieEU2SHhGenpyYktCaWt1RmdyT0tlTnNTRVNTenRuWWkycUJ1TVh1MEtLbmZtLXMtY3pyaUpIdmNRS3pRWVNiVVZ2RkZmVjQwMjFFZUEtanZBR2ttMkhvOEpUUzhsMmc?oc=5",
+      "source": "비즈니스포스트",
+      "date": "Wed, 02 Dec 2026 01:47:14 GMT"
+    },
+    {
+      "title": "“반도체? 비싸면 덜 쓰지, 뭐”…삼전·닉스 ‘비관론’ 나오는데 어쩌나",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0X2VJSDZYUzJDLXZYbFgtejJMS3ZBeUNrMlhSTHFWTkZvUTRfbHJnbkZCenBBaW52XzVNWmZoeFBhUjVNSm5FSXdEeEY1WVBrdGhBTHRB?oc=5",
+      "source": "매일경제",
+      "date": "Wed, 02 Dec 2026 07:51:05 GMT"
+    },
+    {
+      "title": "'삼성전자 반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43V2tSZmp4T2I4MWtsV2hJWjVEWFZnOEotZGxpM3IydXpCcHg3bXRrOXNHejdDZ2Vram5oU3RmS3gtYnJMek1QMEpzWU1GdzAzRTFqNmtXdUJtNUdqOTdNQzh0RTN6WWdDNVE?oc=5",
+      "source": "SBS 뉴스",
+      "date": "Wed, 02 Dec 2026 13:40:00 GMT"
+    },
+    {
+      "title": "'삼성 자회사 기술유출 가담' 대형로펌 대표 구속…법원 \"증거인멸 염려\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LQmpQZ2pTdlFqWXpvZ3EyLWpUNkJJTG50VVA2QkNhUFR6UHNzc1NVNTFtNnYzdjZuSTlZdEhwR2dObDRrbVh0ZTIwN1BkYUQzUzVncVNVZDlMRDAt?oc=5",
+      "source": "뉴스핌",
+      "date": "Wed, 02 Dec 2026 14:03:00 GMT"
     }
   ]
 }
