@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:23:38+00:00",
+  "updated_at": "2026-12-03T04:50:00+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 458182.0,
@@ -8,7 +8,7 @@
   "approx_band": false,
   "opinion": "매수",
   "opinion_score": 4.0,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "analyst_targets": [
     {
       "firm": "야후 상단",
@@ -19,7 +19,7 @@
     {
       "firm": "컨센서스 평균",
       "target": 458182,
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "url": "https://finance.naver.com/item/coinfo.naver?code=005930"
     },
     {
@@ -42,6 +42,15 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "미래에셋",
+      "date": "2026-12-02",
+      "target": 400000,
+      "prev_target": 400000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
     {
       "firm": "유안타",
       "date": "2026-12-01",
@@ -77,15 +86,6 @@
       "chg": 0.0,
       "opinion": "BUY",
       "prev_opinion": "BUY"
-    },
-    {
-      "firm": "미래에셋",
-      "date": "2026-11-20",
-      "target": 400000,
-      "prev_target": 400000,
-      "chg": 0.0,
-      "opinion": "매수",
-      "prev_opinion": "매수"
     },
     {
       "firm": "한국투자",
