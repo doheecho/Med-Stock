@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-03T09:20:22+00:00",
+  "updated_at": "2026-12-03T21:28:46+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
-  "per": 9.6799,
-  "forward_per": 3.5271,
-  "pbr": 5.8808,
+  "per": 10.2395,
+  "forward_per": 3.733,
+  "pbr": 6.2207,
   "eps": 74.33,
   "roe": 88.26,
   "debt_to_equity": 3.743,
   "profit_margin": 63.8,
   "div_yield": 8.0,
-  "market_cap": 816596582400.0,
-  "beta": 2.398
+  "market_cap": 863798427648.0,
+  "beta": 2.46
 }

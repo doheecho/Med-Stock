@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:20:27+00:00",
+  "updated_at": "2026-12-03T21:28:53+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2929091.0,
@@ -12,7 +12,7 @@
   "analyst_targets": [
     {
       "firm": "야후 상단",
-      "target": 4700000,
+      "target": 4300000,
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
       "src": "yahoo"
     },
@@ -24,7 +24,7 @@
     },
     {
       "firm": "야후 평균",
-      "target": 2875101,
+      "target": 2852024,
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
       "src": "yahoo"
     },
@@ -176,24 +176,6 @@
       "chg": -34.29,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "교보",
-      "date": "2026-11-02",
-      "target": 4000000,
-      "prev_target": 4000000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
-    },
-    {
-      "firm": "KB",
-      "date": "2026-11-02",
-      "target": 3500000,
-      "prev_target": 3500000,
-      "chg": 0.0,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     }
   ],
   "ticker": "000660",

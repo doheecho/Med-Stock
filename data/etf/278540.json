@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-03T09:21:11+00:00",
+  "updated_at": "2026-12-03T21:29:48+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "base_index": "MSCI Korea TR Index",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "constituents": [
     {
       "code": "005930",
       "name": "삼성전자",
       "weight": 33.53,
-      "price": 199900.0,
+      "price": 200000.0,
       "prev": 192000.0,
-      "change": 7900.0,
-      "change_pct": 4.11
+      "change": 8000.0,
+      "change_pct": 4.17
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "weight": 26.79,
-      "price": 1336000.0,
+      "price": 1332000.0,
       "prev": 1265000.0,
-      "change": 71000.0,
-      "change_pct": 5.61
+      "change": 67000.0,
+      "change_pct": 5.3
     },
     {
       "code": "005935",
       "name": "삼성전자우",
       "weight": 4.67,
-      "price": 164900.0,
+      "price": 165000.0,
       "prev": 156100.0,
-      "change": 8800.0,
-      "change_pct": 5.64
+      "change": 8900.0,
+      "change_pct": 5.7
     },
     {
       "code": "402340",
@@ -54,10 +54,10 @@
       "code": "105560",
       "name": "KB금융",
       "weight": 1.83,
-      "price": 149800.0,
+      "price": 149900.0,
       "prev": 149200.0,
-      "change": 600.0,
-      "change_pct": 0.4
+      "change": 700.0,
+      "change_pct": 0.47
     },
     {
       "code": "005380",
@@ -90,10 +90,10 @@
       "code": "086790",
       "name": "하나금융지주",
       "weight": 1.17,
-      "price": 121100.0,
+      "price": 121300.0,
       "prev": 121500.0,
-      "change": -400.0,
-      "change_pct": -0.33
+      "change": -200.0,
+      "change_pct": -0.16
     }
   ]
 }

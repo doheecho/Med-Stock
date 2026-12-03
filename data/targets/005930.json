@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:20:25+00:00",
+  "updated_at": "2026-12-03T21:28:50+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 458182.0,
@@ -24,7 +24,7 @@
     },
     {
       "firm": "야후 평균",
-      "target": 446694,
+      "target": 444472,
       "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
       "src": "yahoo"
     },
@@ -167,24 +167,6 @@
       "chg": -22.92,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "교보",
-      "date": "2026-11-02",
-      "target": 500000,
-      "prev_target": 500000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
-    },
-    {
-      "firm": "KB",
-      "date": "2026-11-02",
-      "target": 600000,
-      "prev_target": 600000,
-      "chg": 0.0,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     }
   ],
   "ticker": "005930",
