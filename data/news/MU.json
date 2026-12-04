@@ -1,9 +1,39 @@
 {
-  "updated_at": "2026-12-03T21:28:59+00:00",
+  "updated_at": "2026-12-04T05:52:17+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+      "url": "https://www.fool.com/investing/2026/12/04/this-1-projection-could-be-why-micron-is-the-best-performing-s-and-p-500-stock-of-2027/",
+      "source": "Motley Fool",
+      "date": "2026-12-04T05:20:02Z"
+    },
+    {
+      "title": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
+      "url": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-chip-cut-micron-stock",
+      "source": "TheStreet",
+      "date": "2026-12-03T23:17:00Z"
+    },
+    {
+      "title": "Micron (MU): Is Wall Street Underestimating the AI Memory Supercycle?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/micron-mu-wall-street-underestimating-230822562.html",
+      "source": "Insider Monkey",
+      "date": "2026-12-03T23:08:22Z"
+    },
+    {
+      "title": "Seagate Soars 23% in a Week on Morgan Stanley’s Buy List. It’s Still Nearly Half Off Its High",
+      "url": "https://www.tikr.com/blog/seagate-soars-23-in-a-week-on-morgan-stanleys-buy-list-its-still-nearly-half-off-its-high?ref=yahoofinance&tlnk=yf-261203-p6g6frwp",
+      "source": "TIKR",
+      "date": "2026-12-03T22:36:40Z"
+    },
+    {
+      "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+      "url": "https://finance.yahoo.com/technology/articles/nvda-mu-why-bofa-sees-213633608.html",
+      "source": "TipRanks",
+      "date": "2026-12-03T21:36:33Z"
+    },
     {
       "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-fall-investors-111841181.html",
@@ -33,36 +63,6 @@
       "url": "https://www.tikr.com/blog/ase-technology-soars-5-amkor-up-5-as-chip-stocks-rebound?ref=yahoofinance&tlnk=yf-261203-gv8cvq98",
       "source": "TIKR",
       "date": "2026-12-03T18:15:04Z"
-    },
-    {
-      "title": "Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17",
-      "url": "https://www.fool.com/investing/2026/12/03/prediction-micron-technology-stock-will-go-parabolic-after-dec-17/",
-      "source": "Motley Fool",
-      "date": "2026-12-03T17:59:01Z"
-    },
-    {
-      "title": "Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?",
-      "url": "https://www.investors.com/news/tariff-refunds-flatter-u-s-earnings-growth-target-rtx-lowes/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "date": "2026-12-03T17:55:14Z"
-    },
-    {
-      "title": "Why Micron Stock Is Up Today",
-      "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/",
-      "source": "Motley Fool",
-      "date": "2026-12-03T17:40:02Z"
-    },
-    {
-      "title": "Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-ahead-of-jensen-huangs-testimony-before-congress-143542251.html",
-      "source": "Yahoo Finance",
-      "date": "2026-12-03T13:00:03Z"
-    },
-    {
-      "title": "Samsung Electronics Stocks Rise 2.81% as KOSPI Reclaims 5,500",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-electronics-stocks-rise-2-165048247.html",
-      "source": "GuruFocus.com",
-      "date": "2026-12-03T16:50:48Z"
     }
   ]
 }

@@ -1,15 +1,9 @@
 {
-  "updated_at": "2026-12-03T21:28:58+00:00",
+  "updated_at": "2026-12-04T05:52:16+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
-    {
-      "title": "SK하이닉스, 2027년 조직개편 및 임원인사 단행",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVTcwYXlMX2FpWGNlZXdZWmpDRW83a0trTzBsbTIzT0V1Wldza3kyc1RGQVFUYTdQZ0RWUm9xVmRuVDdTdDY1SnRKdHFGTW5kRERBSzFxMUlmODFxSmdHQkhsUnd2TERua01jTEZ6ZVRheUhRUV9heVZPS0NZYUpjRGliamtlMEV3YVRVU2pYcw?oc=5",
-      "source": "SK hynix",
-      "date": "Thu, 03 Dec 2026 04:20:44 GMT"
-    },
     {
       "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vUWFGRXhEa0J5LWl2ME9nN1BSbTBiX1FUSkI5alE4RHBwZVJRRkpjbnRQUXFQNWF3TGhHZkM4Z29FdEZPYVg0TGpTckFaeGducndjbUhB?oc=5",
@@ -17,10 +11,76 @@
       "date": "Wed, 02 Dec 2026 06:17:06 GMT"
     },
     {
-      "title": "SK하이닉스 낸드플래시 ‘반쪽 호황’… 판매가격·설비투자·공정전환 업계 평균 밑돌아",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZlFXdTZVOThGM1JtYU9pcnVvamE4RFRYdHBneG4tV1FhWEU4YXFhM0VnSkVBQnpwZno0SmpUTWwxaGpMUElrS3I2RW4xYWNhN193SkxZSGI2OTluaVpkTFl4cXU5WjhMU2dGdHFqSFJvU3Y3UURPQXl5Q0tTeGg2QjBn0gGWAUFVX3lxTE1pU2tSWjExeXpwbGZfeWxYNVV2U3RsMXVWOVRTLXg5anJGaFdKY2hEUy1nS2J6U2d4b0NWeVhieGZDcFc3ZUZXRk1IcU1UdWxsT1ZTR1pBR2tGNTBuc3YwaktZNnk2SGdVQ0o1VmljSVBtN3prY2Z6T0pPaVdOdkR0cUNTNndxR3lEY2ktdy1hTUsxb192QQ?oc=5",
+      "title": "미국 매체 \"SK하이닉스의 솔리다임, 뉴욕에 메모리반도체 공장 건설계획 철회\"",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ZWllOVJaLVVyLU9DMDdraGVzUnB1MnJLT2ZqN1JYT3dCYWg1c0VBVV94Q0dCN3VJUVBDaUpLN0pfQmktRzhJS0VQUnBJa2wxQTUtVkppVTNHLTkyblhkem5ES1hOa2ZzWGVYeFN5ZUpFWUE?oc=5",
+      "source": "비즈니스포스트",
+      "date": "Fri, 04 Dec 2026 04:49:27 GMT"
+    },
+    {
+      "title": "SK하이닉스, 미·일·대만에 ‘AI 메모리 대응’ R&D 거점 마련",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jMW9iN2ZmUjVHelJONHV5Z2ZINmVxVkhaNVlORkJ1MGt0OE9tRWxCUjVZamJQN2dCTnFXUHZZSjREV2FiUS01SGZ6U0lvTVJYdGxJd1Y2OXhZQdIBX0FVX3lxTE90MW55WGhPS3NUSUpHcWhXUDhEbVA4NjBRTEd5UmdnRDNFSm92QUVnNExrWjZnSGs2bHJWZlo0UWwybE9kU0pIZGpxVVE4SXJpdzlsY3RrQWI4T1YzTF9V?oc=5",
+      "source": "경향신문",
+      "date": "Thu, 03 Dec 2026 11:13:00 GMT"
+    },
+    {
+      "title": "SK하이닉스, 조직 개편 및 인사 단행... 내년 2월 용인 1기 팹 오픈 대비",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SX3hBdUJ4ek90T2VuUVp2WFpLejdiZ3FxN09GcldERTJpeTlxWVRzTEFDSjBOR3FFR2FRZjFVQ3M4NVZCNGctQnlOejZqbVBqTy1LakZYMU1xTFE?oc=5",
+      "source": "경기일보",
+      "date": "Thu, 03 Dec 2026 05:42:48 GMT"
+    },
+    {
+      "title": "SK하이닉스, 2027년 조직개편 및 임원인사 단행",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVTcwYXlMX2FpWGNlZXdZWmpDRW83a0trTzBsbTIzT0V1Wldza3kyc1RGQVFUYTdQZ0RWUm9xVmRuVDdTdDY1SnRKdHFGTW5kRERBSzFxMUlmODFxSmdHQkhsUnd2TERua01jTEZ6ZVRheUhRUV9heVZPS0NZYUpjRGliamtlMEV3YVRVU2pYcw?oc=5",
+      "source": "SK hynix",
+      "date": "Thu, 03 Dec 2026 04:20:44 GMT"
+    },
+    {
+      "title": "SK, 차세대 리더 112명 발탁…SK하이닉스 AI R&D센터 등 신설",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TeVN4VFh0MWNRbXFVd0MtTENmc0F3TnJCaHNMc3JWa21QM2ctd1FxSnozLVFoTWgzcUJ3Tk5ER3RzRmdfNVlOcmJJS0dNbW1TZXdnODZKa3poZkpWZmdBSlZsQ2RIZm9wNzJKWdIBckFVX3lxTE05Nnd5OWQtSmE3YmJ2OFJDWjhxcTQ5cUJUeEJzZUU1Q3d3dUZBS0pkaGQzb2NYbFdHNURaOXdnYzkzLWhSTU83ZGhsQlZEa251ZXpWejdNV21YdTNMdVNKU0pqbE5VMm9velNKVUtkR0Ytdw?oc=5",
+      "source": "머니투데이",
+      "date": "Thu, 03 Dec 2026 04:16:00 GMT"
+    },
+    {
+      "title": "SK하이닉스, 고삼저수지 하류로 우회방류…관로 23㎞ 매설",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUVG1LclZza3pVUUpGb0pZNHF2cXZ4aHJtTUg2SDd5Q1FwMFlfME5wNi1MM1JOOG50ZFE1UlBLTy02OFp6Qkdka3B5TThOS1lmaXc?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Fri, 04 Dec 2026 05:21:00 GMT"
+    },
+    {
+      "title": "하이닉스 140만원 찍고, 삼성전자 21만원 ‘조준’…반도체 투자심리 훈풍",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRWIwdGZSMGozdVk2WG45anVYQlQyNEl4ay1xZUlKc3pvZUdUeVd3dWlYMi12cHFfWjFKRF9PS1RaQlJmVkJQNDF3UmVORVVtQnc?oc=5",
+      "source": "매일경제",
+      "date": "Fri, 04 Dec 2026 01:07:59 GMT"
+    },
+    {
+      "title": "삼성전자·SK하이닉스·HD현대重 등, ‘무역의 날’ 기념 수상",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTVpbXpUMWdtUVZDWU1zcGtxdHNNSzc2WEFNOFZ2ZmxlNTFhaTMxc3dGSzNNSkZyTVM4Ql9FZWNLaTZPT3pQTUtwWWJvTTd0YTFWSWxwNkZmRTNnUlRXQVd5cXZGNUZteGd5QlVsTHo0RENwbVptaHdpckUzZFAySzkzZ3nSAZgBQVVfeXFMUE45ck9tLTFPcEZZVlZQUGZ0bjFFQS1lOFhZUk5XdjRTSmdGdmF0cnBMUEx0RGE5Qmctc1RmYldRYzZ1UWlIM25lN05NVURURW5iRDJHX1NTSmNxM1dJWklYVzFuMHlIdXlTMWhsbVRhSzd4Rmhqa21PNnVlZENCOTZITTRaSjNaSWYwOFpjaTZVUE14NnJZUlE?oc=5",
       "source": "Chosunbiz",
-      "date": "Thu, 03 Dec 2026 21:00:00 GMT"
+      "date": "Fri, 04 Dec 2026 05:07:00 GMT"
+    },
+    {
+      "title": "삼성전자 2000억달러·SK하이닉스 700억달러…수출 1조달러 주역들",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQU0JFUE9xZHJWN3JlbW0tMnp5R1UxWm5BcGQ0WlZSbXdlU2FLMk5TRjE5Y19Mcm1PNnhGV3JMaGlacGo4aFZPVm41SFdHeEM4eURSZElJZS1BVHFCLWo2LVpsNW5tVnhUYk92bGZfRElrREnSAXdBVV95cUxPWE05RUN0Y3NQVmpQcEJaYjJveGhNckJsRUN2TnN2YWxaNmM5V1pUWkU2bW80SHVBUnQtc3Jlb2h4eHpDbG5qQ1lDR3F6ekwwYTQ4V3QxdlRnLW9mejZ1dHZGVHJtRU9MWldrNkNFTnE4N3dXMi1vcw?oc=5",
+      "source": "스트레이트뉴스",
+      "date": "Fri, 04 Dec 2026 02:03:56 GMT"
+    },
+    {
+      "title": "강진수 SK하이닉스 부사장과 기념 촬영하는 이재명 대통령",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5raU15ZXpOV2VMVU54enVFcU9qendjMmZfT201MGp2RGZLc0N0VldLQ1RKTmMzVVNNdkNocVRpcmxqeFdHZWxCMk9SaUc1bXFKMlhKbzlpWjROd3UwRzhBWC1VVHgyQQ?oc=5",
+      "source": "뉴시스",
+      "date": "Fri, 04 Dec 2026 04:55:04 GMT"
+    },
+    {
+      "title": "SK하이닉스 7일 만에 +41%, 마이크론 상향에 메모리 급등… 저는 오늘도 안 쫓고 들고 갑니다",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTXVvemJndWhUVVNadGRIUE9QeWZTQmRfeGdSbkNwdzVzWllNNGxRb1hOWFpUR2syTkxkR3hpbU1IdnVJcFFMaUxIelZlWmJLRUxPbHBJVFdpNVdyN2djd0VxbUtqWV9OdWF6UHlhM0p2QWFfQms3djlIQnBIcV90a2VCMnJLQWRXSUVHc1NETWNoUHBN?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "date": "Fri, 04 Dec 2026 01:06:00 GMT"
+    },
+    {
+      "title": "SK하이닉스 기숙사 건립 본격화…청주 지역경제 ‘활기’ 기대",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HTGFuaWNVcGozOXBkQW1MTmtPN2tTLUxkOWR3NU9fdC11bi0yZ09MS0NPMVNaRG8yQXR1S2xSYXN6ZjdVQk1Tc0RyLTVrd19TTkZFZHNjLUlCMUVDUUl5aE1xQ3lqazc0aGZyTjR3?oc=5",
+      "source": "www.cctoday.co.kr",
+      "date": "Thu, 03 Dec 2026 08:39:34 GMT"
     },
     {
       "title": "SK하이닉스 김주선 사장, 스톡옵션 행사…자사주 459주 취득",
@@ -33,66 +93,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8taDVjb0FwTlJyZ0RIZ2c2YmZYOEwycUdybE9vMFU5LXA2RzEyNkhuYzFGMVdYbzdnazdRSGJvdWlhQXRSYjcxNzFCSWMxM0xNYXAxMk05SW8wTVBieU5PaXVFVWo?oc=5",
       "source": "뉴스1",
       "date": "Thu, 03 Dec 2026 08:33:30 GMT"
-    },
-    {
-      "title": "김주선 SK하이닉스 사장, 스톡옵션 행사…자사주 459주 취득",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzY3dvMC1DSllTQmZCb3FRTXVGNExoUDNMR3dxazB3Nnk1UGotU0o4dzZ5LWhqN1d4aWljWnNnZjB5b3B2MmNlWEVCQ0V6SE55dTl5OHlvWDd4SDhZcWc1YXp6X2htWjdrdU82emFHZDl4bVk?oc=5",
-      "source": "마켓인",
-      "date": "Thu, 03 Dec 2026 08:53:38 GMT"
-    },
-    {
-      "title": "IFA CEO, 삼성 가전 전략 작심 비판…SK하이닉스엔 러브콜",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zUGx6Q1dMUlk3ZW5sb2M2UHFWVlhqdlpoV0ZxTWVsTVdEeVA3NzI5QWN6c1dENzJOZGtoaXAyNlkzYWRzOFh6OTRPMDJOQQ?oc=5",
-      "source": "전자신문",
-      "date": "Thu, 03 Dec 2026 05:14:22 GMT"
-    },
-    {
-      "title": "\"최소 2028년까지 공급 부족…삼성전자·SK하이닉스, 상반기까지 우상향\"",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MHJRa0Z5U1JpUzV4NE95SnFOYTdJa3ZtRk1wVGZTVkVYVk5vZm5NcmlTS0N3bGRQeXFJUFVvdGx3dmhWeExpTHRmS1Atcy1aWnE0OW9nM1ZyOHJNVEtvZ9IBeEFVX3lxTE05cmRLUGN1VkFIMEczSTNwd3JEUFU2YndvX1E0QlpkckszODEtS3pNY3Bna0dFekpyV0M4VnVzUXA5WmdveUcwSGJUMkhCY1k4MUdNVEF2WXk0RmQyaGw5RGRBeUUtd2dleVVHNFlzMENjaElKYmdFeQ?oc=5",
-      "source": "뉴시스",
-      "date": "Thu, 03 Dec 2026 15:00:00 GMT"
-    },
-    {
-      "title": "SK하이닉스, 외국인 투자자와 소통 강화…IR 조직 확대",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SUjJVWUNQSUJNa3p1eWJZUWNmQlZGR05jUm5QdlNWSUxXa3ZiRVljNDdjeGNMR0JwQ0pLWVo0ajVfVE5qVzlfby1aN05KS016QWVYYnFiLWl1RFcyd1R2NlNDcWZLS1RLTHIwYnhtVUg?oc=5",
-      "source": "연합인포맥스",
-      "date": "Thu, 03 Dec 2026 06:01:41 GMT"
-    },
-    {
-      "title": "[어바웃C] SK하이닉스, CFO 직책 신설…김우현 역할 커지나",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0dFJZT0FqTDhTemlaUUUya25nc1IzVkt6blMtTXJQb0pPY2ZsZFNfXzVvTU1oOFZGdmpndURvV0tGZFNvVGc?oc=5",
-      "source": "Daum",
-      "date": "Thu, 03 Dec 2026 09:01:30 GMT"
-    },
-    {
-      "title": "엔비디아 수출통제에 GPU 출하량 둔화 전망, 삼성전자 SK하이닉스 빅테크 AI칩용 HBM 수주전 더 치열해진다",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0LW8tYW0waEVRUFRGMkdtTkRTRmZpX3VUV0F3X2l3M3FkckVBNk9fY2VDajVQTzJRVjhPU1M1dGFTUmNfaHBKTkZvQVRCN1JpQTZsQmRFTXN4THZ5Z0Q5ZlBtS1BCNlRqRFRiVDJlR21Kem8?oc=5",
-      "source": "비즈니스포스트",
-      "date": "Thu, 03 Dec 2026 06:39:44 GMT"
-    },
-    {
-      "title": "[인사] SK하이닉스",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFk5NjJRV2hUWm9CSlNiRjBuZml6d0dtZ1MwN1NxQl9iOU80SHdEN29EUGotelN4UnFsNHo0M2tidGtqRnI2dmxZb0d6YkRNUHl6SWxOUzc5XzF2RXY5RjFSbWJjbjdOZUYwc2N3TWQwR2x3Q2VzdzRPMDU5SEVvcl930gGWAUFVX3lxTE1uMkdVaDlzQVFiWjVlTGUta1V4blJpWU5ucnYyMldNdUo0a01xcEF3cmFQNmFvTDlHWElYT0wxRFVqRGpfR2luOFU0dnlqY1AyVTlFeV9ERUJKOVNyUWZCUjN6bUdoQ0hYUjJBY2FoaGZxY0pqUWFRRURtZVJ4Q0gzSWk1RVhUbTRYa0JjaktLbVQ1OThfZw?oc=5",
-      "source": "Chosunbiz",
-      "date": "Thu, 03 Dec 2026 05:04:00 GMT"
-    },
-    {
-      "title": "[인사]SK하이닉스",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02NHlfdF9KcG5zVWVYOTBYeGFKc29mSHdVMER5blR2WWNsMFljZy00bndqQ0VZLXl1OXVyMXNDbmd1TDJZZVBnNjgtaGNKWGJyall3TkFkUHI0M2V4VHIyTUVicTk3d3ctR2FN0gFwQVVfeXFMTWlhR2F6Sk9TVGQwSk5nWXc3cFkwYWtjZ19jenhFTVZDQWQ1c0xnSTBiRk1NNHl0RjRUVTctVzA0ZWQ0dUppWWF1RzFiamdpcnQzTWdlOUhfbW85MGpWQ0U2bnNHbXNOb2hrMm5rOTloWA?oc=5",
-      "source": "머니투데이",
-      "date": "Thu, 03 Dec 2026 05:14:49 GMT"
-    },
-    {
-      "title": "[인사] SK하이닉스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yX2VuTkxCLXp6MFpTWTY0N0twUmN0SnBmcjg1MzlHREx3R1VKN2NEMVBGVXlvSUk2ZENpeDlPR2syVlY3UlRyQlduTTE2aUxNdWs4cnVCZmtfZEJWTXRVMERjX0ZrS1o2LWRVeA?oc=5",
-      "source": "ER 이코노믹리뷰",
-      "date": "Thu, 03 Dec 2026 05:00:56 GMT"
-    },
-    {
-      "title": "SK하이닉스 2027년 정기 임원인사 명단",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJVFE4WW9CYVZkLVlaLWxfb2VKbDJBTzBZS0I4UHRzeUNvSDVNUjc0b2hUWXVPZE1yNWRqZDdVQXBvNW1sZVNJbjZYR1UtcklSbzdHdU5n?oc=5",
-      "source": "지디넷코리아",
-      "date": "Thu, 03 Dec 2026 04:24:01 GMT"
     }
   ]
 }
