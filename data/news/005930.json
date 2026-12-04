@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:52:15+00:00",
+  "updated_at": "2026-12-04T11:00:41+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
@@ -11,22 +11,40 @@
       "date": "Thu, 03 Dec 2026 22:00:00 GMT"
     },
     {
-      "title": "삼성전자 “美 반도체 공장 11개 지을 부지 있다”…추가 투자 의지 재확인",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZaG1WZmx1RDhYbXJEVFdBRXhQdmNHTUJreXZTZTdDWW9Sd21VY0xPcl81eE1TVzNTRGk0dWVRaHRPTElNZnZGdWtEOGFzQjRMblh6a2ZB?oc=5",
-      "source": "헤럴드경제",
-      "date": "Fri, 04 Dec 2026 01:24:04 GMT"
+      "title": "\"삼성전자 1등, 현대차 2등\"…대기업 '깜짝 성적' 뭐길래",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40ODMtOXR0UjdVS1c5eEJEN0pFeVc2eS1tWnBic3p6VGhNX2RYWVJta3Z1M2ZYbExYMWQxeUVMdjluV18yUnNvSkkzZG5JQlNrSnZpakVFQUNEUQ?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 02 Dec 2026 21:01:25 GMT"
     },
     {
-      "title": "무협·산업부, 수출 1조 달러 기념식…삼성전자, 첫 '2000억 달러 탑'",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82d3lvODlYNm1zb2FzbWxDdzRUc1ExV3RIeGhwamI3Xzl0V0dkdkNQaklXNDhMWEFJZHFCcjVfSWROSWhsQzFqWVphVkF2b3djUGxSb2QzMGNzVnFZUk1XX2ZoWlpfN0N0SHBYV9IBckFVX3lxTE9jSk9LbnJ4d24zekNraE9kRFNOVUExNWZjYmZZeU4wem8xQVJJU1JRRVNFT1pYRENoaGVZZUd0TE16cElPRDVaZGktUlNrelNnNlR4aEhsUTM5aEt2eTVmbW9VNFJ0VXppb3V0R3E3YlE5Zw?oc=5",
-      "source": "머니투데이",
-      "date": "Fri, 04 Dec 2026 01:16:40 GMT"
+      "title": "[속보]삼성전자·SK하이닉스 6%대 동반 급락 마감",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUnFyLWRJSVBjVlNXSHhsV1NvWE1yT25RU2pidm5QN1RHWnh3dVhIUC1UYzRHY2dQMmJJMnZtZm1HbUF0ZGd3d0o2YnR6ZVJKbVRibnlzbExtYzNIcWRNNtIBeEFVX3lxTE5ySGx0QkJaUm9jaVR1dEI4VzhXbUlDSC1KZFk5U3VCSTdvZ3BIenZoV1FjLUhqc0NaWjdZT2I4T0FHSTJqYXJVdXpfb3ZTemJHLWg1eEQxV0hTcTRhQVA3UmE4UG9BZEJJRlVmRlViUHNENHpSa25Ibw?oc=5",
+      "source": "뉴시스",
+      "date": "Fri, 04 Dec 2026 06:31:04 GMT"
+    },
+    {
+      "title": "[특징주] SK하이닉스, 한 달 만에 140만원 회복…삼성전자도 3%대 상승",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE11c2d4M09waWJsbHJxMlNWYlBaUkR6SFd0T0UyTVVMRzM5X2VMcHNYWGhCWmJCaWRWWGgybzFkRTE5cUpoaUFhLWVBM1NFbjROUEpXR0xxSTl1SW8x?oc=5",
+      "source": "뉴스핌",
+      "date": "Fri, 04 Dec 2026 00:54:00 GMT"
+    },
+    {
+      "title": "코스피 5% 급락 마감…삼성전자 6%↓ 하이닉스 6.2%↓",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41MkFDYmFBaHF4TUdycnFSWHQ0ZEpEam0wVk9sNEFCYkJZd0lZRVR3N1ItSUFPSWZLaEdpTnhvclhhZTE2Rk5qQnVYSkxDSG50UVE3STJHYjZBb1ZWS3I2c2R6eUtDd1k?oc=5",
+      "source": "한겨레",
+      "date": "Fri, 04 Dec 2026 10:34:00 GMT"
+    },
+    {
+      "title": "수출 1조달러 시대…삼성전자, 첫 ‘2000억불 수출의 탑’",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXTVlSU09hd1VqUVJlWGdlN0FiUTRGdEczendUQXZseTAxT1VOa3d6bjNhUzVPbTB0Q1FLX2o2WDBmRlhVcWUyYk1WQTFhYlZXeGRrUVh0N000eng5aDdNczBpSnpld1V0VFd5bnJWMmUyc2JsaGfSAWZBVV95cUxNaS1yS0JvTENUbDc4ZGVwTEhxTHBHNmRxb25tSWVFc2t5ZEZiOW1Id0ZqRk0yd0VYNGZHVDNlOGhYM0JETXFxcE82OW40WTRWNnN2QWFhdTZuSHZnMkoyNHc2SDVmanc?oc=5",
+      "source": "동아일보",
+      "date": "Fri, 04 Dec 2026 07:42:00 GMT"
     },
     {
       "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10TXBzOXM4c0pwZ3hiNXVkOVhzcV9yRms0V3ZPeUlrTVNMbkNIREVDdldtSEYtSUowbU9PLU1ERG9GMWdhZWNvYU81dUNmQQ?oc=5",
       "source": "전자신문",
-      "date": "Fri, 04 Dec 2026 03:16:08 GMT"
+      "date": "Fri, 04 Dec 2026 08:07:00 GMT"
     },
     {
       "title": "전영현 삼성전자 대표이사에게 수츨의 탑 수여하는 이재명 대통령",
@@ -35,64 +53,46 @@
       "date": "Fri, 04 Dec 2026 02:34:10 GMT"
     },
     {
+      "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4aTM2U2hMLVM3V2JnS3NIOGtuMFFWY0QydHhIZ29fcjNLOWFBbWJfWkNIZDJlR3JGc3BfaGkzY3lXZWdIcWp0d2U0Wk5yYTdMVE9jSkg2R2F4VXhacnE2TkJ1RkN1ckxmVFBnOXk1UVBOVVU?oc=5",
+      "source": "마켓인",
+      "date": "Fri, 04 Dec 2026 09:41:53 GMT"
+    },
+    {
       "title": "삼성전자, 3분기 글로벌 낸드 매출·점유율 1위…SK하이닉스 2위",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nMHhEOHRDU3E1RVFUbG53V1pKUzM3VzlXV1ZYamR2Qnh2RzV2TVc4ZWxESEh1WUhiQ3F6bUhZaHNPX2JnYzg3Zk5JaVp0SUwzVlZ4SFMxaF9hUnhodk5jYVhWc3VyTDNoR0JTd3BTLWQ?oc=5",
       "source": "연합인포맥스",
-      "date": "Fri, 04 Dec 2026 05:10:34 GMT"
+      "date": "Fri, 04 Dec 2026 05:10:00 GMT"
     },
     {
-      "title": "삼성전자, 3분기 글로벌 낸드 시장 1위…AI 수요에 매출 ‘역대 최대’",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBqX19WOWJ6c0FlakNjV0FObTMyeWdnajNqVVgzcWFoel9KUGF2dGJGcTQtYW1mY3lHNUJRMmt5ZzFLVGlSbEVHZjZiUTRxLW1XLU9tRndoemlIVlNpX3ZSempmOUJHems1TXZ4Y2tva0YwUDA?oc=5",
-      "source": "마켓인",
-      "date": "Fri, 04 Dec 2026 03:51:47 GMT"
+      "title": "’고부가 SSD·LTA 방패’ 장착한 삼성·SK 낸드 쾌속 질주…내년도 독주체제 By FinancialPost",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XeG0xQ1hDOFhqRDV4U3hnTkdwaDZwTFJSODB5OE1GdzFNZ0lIVXhvVFRXbW51bTV1ZnhPMkctbFJIOC1sLV84cVdQN1F2RFdRQkZLaFNTZjVfMlBZV1czSUxYaU5nNjZXV0JmbHdGYzE?oc=5",
+      "source": "Investing.com 한국어",
+      "date": "Fri, 04 Dec 2026 09:07:00 GMT"
     },
     {
-      "title": "\"글로벌 낸드 3분기 매출 23% 증가, 역대 최고…삼성전자 1위\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRkM4MDY3ZG9panhUb1A2bTBVMnZhelNYSVZaUEJjbmZGSVBrSVBJS3hpdUkzMTQzTmhnTWlJdFZlME50dm5NeXdkNm81bWlrVzhxc0NoYU9LTk3SAWBBVV95cUxQMUhfTHJHN2lOcDZwRmhZQXRESWhoRlhqWDFZVUZ4eTRXWnlzWnFuek9KZ3RrUzJEQzl1aGhJM3RWWkYtaUpUZ210Z2RLa0FPdlJKbFJtLUVMdFN3MFAzQnc?oc=5",
-      "source": "연합뉴스",
-      "date": "Fri, 04 Dec 2026 00:16:39 GMT"
+      "title": "삼전닉스 뒤쫓더니 어느새…中 반도체의 '무서운 질주' [테크로그]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CWk5JY3NzRnVBNjU1R2daZ3FhbW1HOUxET1V1ZlMxdk5TTW9CNFAta2JYbTdsR3VlT0VST0o2a0N3Z3N0OEVpMGFkWEhSYm1NNFhpcVVnOFY5Zw?oc=5",
+      "source": "한국경제",
+      "date": "Fri, 04 Dec 2026 06:04:21 GMT"
     },
     {
-      "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MNmFCRS02c2ZETWJUQlAtN21oLXBrejhmLUo1YmdqTkVtSi1YREdZMW8wWmN5bWZJSTBDSGtWZmtWVnBIMXpOMHJNNWVSZw?oc=5",
-      "source": "전자신문",
-      "date": "Fri, 04 Dec 2026 04:18:21 GMT"
+      "title": "20만원선 회복한 삼성전자…'60만전자' 다시 꿈꿔도 될까",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CRjg3Zll3V25NaWp6WW5XdkFkVWthOVF1QTBXVmFXMnlic3poaFBKcXBSd0wxNGFxemlyX2tDeE5MUEhaM0VSSGZjSDBaRkZwcFlTRDNjbVE5TUhiUC13X9IBeEFVX3lxTE5HNm5zU2hreUZmRlpMYWF0U29jV19TSWxMU1dQdVBLeGJ3RDhCLUg5eWVOUy1iWTM2UFpKX0Y0RENBWngxcm5rQ0t5NVJoZWNvV1ZIMm5YVV9zcTd0bTE0dEJUb0RVTUwta21ram9hN2txZTFvVGk2eg?oc=5",
+      "source": "뉴시스",
+      "date": "Thu, 03 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "美 메모리주 급등에 '140만닉스' 찍었다…삼성전자도 4%대↑[핫종목]",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MbUpQbjJvczlPRVhiZnAzS2x0SEtzZWxkRF90RmVZdVhEeXBsRmh5cHE3eXRTUVNramlZMjhOM3J4eEtuSjgxVGtaSnhnWGRJV3QzSlpwYlJKMTQ?oc=5",
-      "source": "뉴스1",
-      "date": "Fri, 04 Dec 2026 00:48:32 GMT"
+      "title": "SK텔레콤, 삼성전자와 연말맞이 갤럭시 체험 이벤트",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XaVlxV0VzSjYyZ0NzX2xYMWR4TDZRdUhBeVE0T2Q5b0dfZlRZejkxVnh4Ri1GZG1UYko1TkZ5RW9XOG5feUhJRG85UnMzRWdpS0RUakZ5RHQ2M2c5dFJ4Qllkb2FzVzFhNlE0SEFDUFliWlnSAXdBVV95cUxNaG90al90dnVfNUxkT19RMF9qMklWZmtBUGxuR19qbEhSY2g1VElRUkZMeDR3YlEzMmVyNFlUVUFpV2JIc1JkNjZMOUxOZkxoUjhncEZKOUdST0w0TUdlN0FtMzdPQklPWHpqWXVhYko5NXIzMnpQOA?oc=5",
+      "source": "스트레이트뉴스",
+      "date": "Fri, 04 Dec 2026 00:47:40 GMT"
     },
     {
-      "title": "[특징주] 오픈AI 성장 둔화 우려에 삼성전자·SK하이닉스 하락 전환",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQjl6UGlZdmQyZjhKTm9aakxFNVZBTGJXdlFZeXE5NHBudFBuUmlVV2xPSEZYU2xGeFhfMy1tZDZHX3dic0JLcGY0TURhUTJWaXRobFdma1d4eDlG?oc=5",
+      "title": "SKT, 삼성전자와 갤럭시 체험 이벤트…연말 고객 혜택 강화",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZGEyR1NLVm0yRkpzajc5OE0zN2V2eUJqRlRpOHNqc1g0ZUExRjFISFRDb1loLS1XbEVTcWl4b3R5RzR6U1JOd19YbFdFbDM5Y3J3WEdNWmc5N0dm?oc=5",
       "source": "뉴스핌",
-      "date": "Fri, 04 Dec 2026 05:14:00 GMT"
-    },
-    {
-      "title": "젠슨 황 여파로 거세지는 中 수출 통제…삼성·SK도 영향권",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XOXNaYWNGdFZZUXY0ZjFpcGVxdGxBT3VyNVNDR2ViOC1US3g2NERFdEtSNkViNFI4ZE1vQ3lvNmRQVzNwdDJ4bzFTN2lXZVA3aURjQ0R3?oc=5",
-      "source": "지디넷코리아",
-      "date": "Fri, 04 Dec 2026 01:59:15 GMT"
-    },
-    {
-      "title": "삼성전자, 넥슨과 신규 게임 서비스 ‘플레이커넥트’ 한국에서 최초 공개 – 삼성전자 뉴스룸",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPSGQwMlM4LURCRTJhbmRvbmtlajRvWm9pWFI2bG9INGwyOW1DWkJTMVBTTUhzY0xXMnNLTm9pVERZeEU0bXUxcDdFak15MXFadnlDMVcxSXBCOFc0MmdtcnhMZmRwV1BoSFljS3NuRmxZMWpyZGUyYnVzSC1LMm9ta1RNYTNibHlIUDA3VW9DLV9QODAyNi1oSkZqOS0zeE1NYm11cXJCOVQ1enJvbWlweXBaMWQ4UEFlUzNTSXEyTWE1bl9nX2JEX2xnSE95cWc5NXZaaTRQVlZSWkNwVzdnN1JqLVBTS19ldjZyblNrVEJTaFNneS1wNUdaTlA5cFZmVjlSWXNicGVBdUpwSjNvMXpuSGk2UWZoYlY2U3FUcFU4ZHgwc1lxSU1yRGxrelJycDVFVWptQXFqdzhZVFdqSVJpQmQxdw?oc=5",
-      "source": "samsung.com",
-      "date": "Thu, 03 Dec 2026 02:00:00 GMT"
-    },
-    {
-      "title": "'갤럭시 폰'에서 길드원과 소통… 삼성전자·넥슨 '플레이커넥트'",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aS09vV0QyQXFyTWw2aEZLVlFlajF1QkdWZDhNMDFKMlU1Skxpc1VLdm1vakszYlNGVU94OWROVDlkZkdBd2h6YnQyYmFkakRCeVlCRFowRWtHeGlFazV0R2lPVzI5YnfSAWxBVV95cUxNcERuSmdNdmx0U0hIUjNwak5ienhqX0k2OEtCTFBaUW5rWnh6UXAydWp0VWI0OWdmUTc3LWhDLUZPMnhyZ2MxV21Wby1iMkp0Tnh4Yi1jbmU1clhrTlhUdXhGTVVUc0pCMmFzSG8?oc=5",
-      "source": "머니투데이",
-      "date": "Thu, 03 Dec 2026 19:13:00 GMT"
-    },
-    {
-      "title": "넥슨·삼성전자, 게임과 일상 경계 허문다... '플레이커넥트' 첫 공개",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WVlRaakduSkJ5QTBUUVB6d1k5Wmh6dm5TaXZVT2RTZnRTc0xzclpqOXFzSmY4ZnB5Z2tsY2M4dDhXLU1Wd2RPYk9NQUdUdw?oc=5",
-      "source": "전자신문",
-      "date": "Thu, 03 Dec 2026 04:39:20 GMT"
+      "date": "Fri, 04 Dec 2026 00:22:00 GMT"
     }
   ]
 }
