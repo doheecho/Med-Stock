@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:20:05+00:00",
+  "updated_at": "2026-12-05T03:36:01+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "base_index": "MSCI Korea TR Index",
@@ -8,7 +8,7 @@
     {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 33.39,
+      "weight": 33.15,
       "price": 190900.0,
       "prev": 200000.0,
       "change": -9100.0,
@@ -17,7 +17,7 @@
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 26.88,
+      "weight": 26.63,
       "price": 1268000.0,
       "prev": 1332000.0,
       "change": -64000.0,
@@ -35,7 +35,7 @@
     {
       "code": "402340",
       "name": "SK스퀘어",
-      "weight": 2.79,
+      "weight": 2.75,
       "price": 802000.0,
       "prev": 854000.0,
       "change": -52000.0,
@@ -44,7 +44,7 @@
     {
       "code": "009150",
       "name": "삼성전기",
-      "weight": 2.1,
+      "weight": 2.02,
       "price": 981000.0,
       "prev": 1069000.0,
       "change": -88000.0,
@@ -53,34 +53,34 @@
     {
       "code": "105560",
       "name": "KB금융",
-      "weight": 1.8,
+      "weight": 1.89,
       "price": 149900.0,
       "prev": 149900.0,
       "change": 0.0,
       "change_pct": 0.0
     },
     {
-      "code": "005380",
-      "name": "현대차",
-      "weight": 1.32,
-      "price": 271000.0,
-      "prev": 279000.0,
-      "change": -8000.0,
-      "change_pct": -2.87
-    },
-    {
       "code": "055550",
       "name": "신한지주",
-      "weight": 1.28,
+      "weight": 1.34,
       "price": 87700.0,
       "prev": 87500.0,
       "change": 200.0,
       "change_pct": 0.23
     },
     {
+      "code": "005380",
+      "name": "현대차",
+      "weight": 1.34,
+      "price": 271000.0,
+      "prev": 279000.0,
+      "change": -8000.0,
+      "change_pct": -2.87
+    },
+    {
       "code": "068270",
       "name": "셀트리온",
-      "weight": 1.17,
+      "weight": 1.23,
       "price": 217500.0,
       "prev": 218000.0,
       "change": -500.0,
@@ -89,7 +89,7 @@
     {
       "code": "086790",
       "name": "하나금융지주",
-      "weight": 1.14,
+      "weight": 1.23,
       "price": 124100.0,
       "prev": 121300.0,
       "change": 2800.0,
