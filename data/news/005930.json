@@ -1,32 +1,44 @@
 {
-  "updated_at": "2026-12-05T03:35:07+00:00",
+  "updated_at": "2026-12-06T03:10:15+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
-      "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 근접\"...성사 땐 최대 규모 해외 M&A",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbC0wblRMWW5IaWN4QXl3VUp5ZUN0SnZaNi1feU1URTJhaUdienVobGEwY2tvUk92MU9VbXVWQ0hVYXZreUozalBkUXE3NUc5VjgxbkRBV0t3Zng4ekNyUDZFaHhpN3VlcmxNWFFtdms3Z0FtTUR1YWNxb09FQWtKdEVtRQ?oc=5",
-      "source": "조선일보",
-      "date": "Sat, 05 Dec 2026 01:32:00 GMT"
+      "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 막바지\"",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WSmNYWGlpMExlOGlHd1R6WWJRRDJSbGo5Y3FRZE5QMWZwYjhxNVBHR3JicFFUVXNOS3c5R1lCdjlBTkR5dW1ZQ3hWRmlxTDBGM3pOMUhzYUE1YmPSAWBBVV95cUxNVk0xMUw0bk1NQXVvVmVhLXNCR2w2WXFueHJaOWttT25RcE9rTTA1MmNnUjNrQnM5TFAtTFJ6eDltNlA5RHdYU2NtSE43a0RsUGVSVWxmSnZFc2g1c2FQSWs?oc=5",
+      "source": "연합뉴스",
+      "date": "Fri, 04 Dec 2026 22:16:45 GMT"
     },
     {
-      "title": "스마트폰 다음은 안경?…눈앞에서 펼쳐지는 AI 플랫폼 전쟁[AI안경 두 얼굴①]",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ONnRxZldCajRFTF9XWVVFMGtHWGRKbmx2UE9SRV9ySVZVZk9ORklBRlZ1ZFlNa0NKVnVSV3gxLVFNNmhVN2Z0MDVaQXpNR1FuWlYxN1FfajdLRUFtVEhxUdIBeEFVX3lxTE9WNVpyb2lFdWxLU0x0YWlUTTVSOVVrT0pxbFVNVEVURTZ3RlBYalhHbDRpTGlqNU82UUViUHg2cGNGQTBobTk1VngtelNqMUh5UjRNaXc3RTF6eHR6WjNFaVJzNW52STNudGliSXd4Y3lCOWJxT2FtdQ?oc=5",
+      "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAybmlfSEpENnBHekhjR3R6V1ZYR1BtamYzMmZDcjYtZjl3a3ZvWDZyOHJxbld1WmhfNkxRNjlWVGZ6bnFVZ1NDNW8wT0pLT052UDJHbEpHNVZ6aW1ZcHRVbUFndEFGem1udFE?oc=5",
+      "source": "SBS 뉴스",
+      "date": "Sun, 06 Dec 2026 00:12:45 GMT"
+    },
+    {
+      "title": "삼성전자 성과급 갈등에 전삼노 DS 대의원 사퇴…노조 부문별 재편",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zSXg5Ym9QY2c3N2h3R3pMbEM0VEpyZUZ1Uk5PZ21uaUQ1NlJGcjNCMjhqY093d2JZSmphNnA3OTdxX0xrQ3kxZEl5X2ZRbG1YTEhscg?oc=5",
+      "source": "이투데이",
+      "date": "Sun, 06 Dec 2026 00:58:00 GMT"
+    },
+    {
+      "title": "전국삼성전자노조 반도체 성과급 내홍에 DX 중심으로 재편, 부문별 갈등 심화",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1zaHQyY0VlaU9XVWhyVWxEN1Q3M25LN202SVdoZWs4ZmNaM1VLMFh3S0cyMjZ1ZlhZWXBoSjctYlhKNm5ZWVAwX2pGSk5ZZjV4Tl9OVGFMNV9WYUdGMEx5SnoxNzhOVlpnR1RQNlFZRUNHUUk?oc=5",
+      "source": "비즈니스포스트",
+      "date": "Sun, 06 Dec 2026 02:32:22 GMT"
+    },
+    {
+      "title": "[단독] 삼성전자 로직개발팀장에 박진표… 커스텀 HBM 승부수",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aZmZxUXlpMnNYYS1wUE5wV1hQWTZQNDNfM3pjY1RPeW9ZbFFabW1KU3lnQ0xTSkxHcDVYbkVNYkd4N2J1YjdpOTIwTWZjZDI5ZEdIMVBR?oc=5",
+      "source": "매일경제",
+      "date": "Sun, 06 Dec 2026 01:39:03 GMT"
+    },
+    {
+      "title": "\"오픈AI 쇼크\" 삼성전자·SK하닉, 6%대 동반 급락[핫스탁](종합)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZ29zZFR1X214WTVHTWNZcFk0ZVR6anZuZmZhb1hjeF92OVBGbFZrS1IzdWFzU2NuV3RlUm9qdk9tdlY5ai1hYkVkM1dvQWRFMGRsbTNNZThQSGFXRVZXadIBeEFVX3lxTFBDSURqSi1iWVhwcndzSDR2TG5tdE1lakQ5N1FtLTdmNzhLNlQ2NG9pVm9UVjF1dDJvSjR1eWd5cjlENnF0aHAwVENWN1hKR2hWUGdJVWwxNDRnLVlzejlLTW45MlRDVEV3SF9BSUNwR1ZvTnpRTzh3TQ?oc=5",
       "source": "뉴시스",
-      "date": "Sat, 05 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "title": "[속보]삼성전자·SK하이닉스 6%대 동반 급락 마감",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TUnFyLWRJSVBjVlNXSHhsV1NvWE1yT25RU2pidm5QN1RHWnh3dVhIUC1UYzRHY2dQMmJJMnZtZm1HbUF0ZGd3d0o2YnR6ZVJKbVRibnlzbExtYzNIcWRNNtIBeEFVX3lxTE5ySGx0QkJaUm9jaVR1dEI4VzhXbUlDSC1KZFk5U3VCSTdvZ3BIenZoV1FjLUhqc0NaWjdZT2I4T0FHSTJqYXJVdXpfb3ZTemJHLWg1eEQxV0hTcTRhQVA3UmE4UG9BZEJJRlVmRlViUHNENHpSa25Ibw?oc=5",
-      "source": "뉴시스",
-      "date": "Fri, 04 Dec 2026 06:31:04 GMT"
-    },
-    {
-      "title": "[특징주] 오픈AI 성장 둔화 우려에 삼성전자·SK하이닉스 하락 전환",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnQjl6UGlZdmQyZjhKTm9aakxFNVZBTGJXdlFZeXE5NHBudFBuUmlVV2xPSEZYU2xGeFhfMy1tZDZHX3dic0JLcGY0TURhUTJWaXRobFdma1d4eDlG?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 04 Dec 2026 05:14:00 GMT"
+      "date": "Fri, 04 Dec 2026 06:48:17 GMT"
     },
     {
       "title": "“삼전 69만·하닉 370만 간다”는 증권가…오픈AI 악재 딛고 재시동 걸까",
@@ -35,28 +47,22 @@
       "date": "Fri, 04 Dec 2026 23:49:19 GMT"
     },
     {
-      "title": "‘2000억 불 수출’ 금자탑 세운 삼성전자",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YdGprczNpYVlmRjNnVm95bVpNRkNDRE1fczBjbGJmNi1JMzV4S2RQdTI4dTZNdE9HaEhHdUNkSVNkWHR2eWxfS2dfVVVpcy1JR3Iyc1Q2aXYwWkRzbWpWSlJJMW5sMEdoRWd0ekNVT3FHV2pq0gFmQVVfeXFMTlAzQVVNekFzRkRlcVNuZy1MRWgySGM2bHFjN0o5RVJ5SU0wVEtBcjN5c1RmdWt6Mk51UXFNM3NhRk1zWlBTUkVoTVc2VlhUdklGRWcxUXdzRGY5VThnRmltZVN5dnF3?oc=5",
-      "source": "동아일보",
-      "date": "Fri, 04 Dec 2026 16:40:00 GMT"
+      "title": "삼전닉스 급락에 개미들 ＇조마조마＇…월요일 장 앞두고 나온 분석",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82bTVTVWR1TjhZY0FDX3lGZS01Q0txLVpTSENEaWhDS1lVWXJjei1KR0poWUs3Ul90eGFUYmpqakh2bW9DaV9adFBVSk9aYVZaa0h0LXhncjJKdnhzbzBzWHktbExtOS1nTXZjY28ya2dPbGRzYjI4?oc=5",
+      "source": "한국경제TV",
+      "date": "Sat, 05 Dec 2026 14:20:00 GMT"
     },
     {
-      "title": "AI 메모리가 끌어올린 수출 1조달러…삼성전자 첫 '2000억불 탑'",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE10TXBzOXM4c0pwZ3hiNXVkOVhzcV9yRms0V3ZPeUlrTVNMbkNIREVDdldtSEYtSUowbU9PLU1ERG9GMWdhZWNvYU81dUNmQQ?oc=5",
+      "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGQm1ZRUJIeEtqRU5fTTdtUFdCc3NpZ1JCOXpoV3FBT2kzQ3Fza2RTYkhyd1BiQWRIb0lhNFotUzNhbU5Eb0dwQm12YkhJZw?oc=5",
       "source": "전자신문",
-      "date": "Fri, 04 Dec 2026 08:07:00 GMT"
+      "date": "Sat, 05 Dec 2026 09:04:20 GMT"
     },
     {
-      "title": "전영현 삼성전자 대표이사에게 수츨의 탑 수여하는 이재명 대통령",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GeHAxLVZpRGRSQ3pBUjdwaXdGN0ptNXA1clhFMGJWUUxNTXJDMGdqVmd5U2ljRDdJSlNTaFE0RHhmNVAyeUprY3VuZGNiRGlNdmtIakxUckZXaXlqenpGdTB2N24tdw?oc=5",
-      "source": "뉴시스",
-      "date": "Fri, 04 Dec 2026 02:34:10 GMT"
-    },
-    {
-      "title": "삼성의 가장 오래된 '임시조직' EPC TF는 언제까지 유지될까",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUlpNUh3NmszVE9yQmpSOURyOGs5LUNtQko1VDVPcmJSSWZOaV9OSTRsTHFWalhvV1B1aFN3Q1pac2pCLVVhTS1HeEhSc2RIT2NnVmxNQWlvVEtWRDhoSGU1cWtXcDZVSWQ1dUpGTjVFRkFLYjVwRUE1b3R0QUl2VzFxVQ?oc=5",
-      "source": "인베스트조선",
-      "date": "Thu, 03 Dec 2026 22:01:53 GMT"
+      "title": "삼성전자 AI 메모리로 수출 2000억달러 첫 돌파, 국내 기업 최초",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0Wkt6OEdFdFE4clFPWHgtU3FaWXdHZ2NzT1JYXzZPaEtxb1hRWm9vb3VYMzl3Z1BnQ0dZMy1Xay1MTllFOC1Da09lVmMzVEduR3pMZnV0U2xPcWtBeUZYVG1BdHdvQQ?oc=5",
+      "source": "제민일보",
+      "date": "Sat, 05 Dec 2026 11:10:22 GMT"
     },
     {
       "title": "삼성전자 1조6000억 들인 D램 기술 중국 유출 혐의…공소청 “피해만 10조원”",
@@ -65,34 +71,28 @@
       "date": "Fri, 04 Dec 2026 06:37:21 GMT"
     },
     {
-      "title": "여전한 노노갈등 속 새 임단협…삼성전자, 더 커진 보상 딜레마",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4aTM2U2hMLVM3V2JnS3NIOGtuMFFWY0QydHhIZ29fcjNLOWFBbWJfWkNIZDJlR3JGc3BfaGkzY3lXZWdIcWp0d2U0Wk5yYTdMVE9jSkg2R2F4VXhacnE2TkJ1RkN1ckxmVFBnOXk1UVBOVVU?oc=5",
-      "source": "마켓인",
-      "date": "Fri, 04 Dec 2026 09:41:53 GMT"
+      "title": "AI 메모리에 집중하는 삼성·SK…구형 D램 시장 파고드는 中",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzRabjNCMTdNc2JMb1pyaUVYbjhJVlhSZXVuXzNvN2RhWnFWYTlheXN6ZHJGbS1FTGdzLTFrU1NKbUlpSVJRZm52Znd3VTJYVnNBZW1oZDdLZXk2RG9pS0FVVFVxaGMwVE1EVGFUVDZCWU02V0x2dFFXTDJxQ1JfcDlR0gGWAUFVX3lxTE0zanh0ZWk2dWJGTU52VnQ0M0hpYnVBNHZDTk9FNzNhYTlQTktLOUlFN1FnQUFVZ0R4MHhSS2Q1VGV0dG1qMVBKRms1NlBRRDVTenY4blBkeGc0TXUwOHJ5OXI1S1FHaWUzakpFa0tDbnZCNTFfRU43R1JScy1MX2gzbmRIanN0bmc2U2R4VWRZRkxPUUNyQQ?oc=5",
+      "source": "Chosunbiz",
+      "date": "Sun, 06 Dec 2026 02:28:00 GMT"
     },
     {
-      "title": "삼성전자, '구리선 대신 빛으로 연결'…4나노 광엔진 첫 구현",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiYjhDNlduNEQxYVdZdlBUQlJQRlp4cEwwb0VzN1dOOWRDMjR6c0lxV3IyMWRoc3lkT1k1dnF3ME54SllMLXVEZFphRkc5Q18yOUVUUTBzd3FCMWJkNDB4aTBocEs?oc=5",
-      "source": "뉴스1",
-      "date": "Thu, 03 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "title": "\"글로벌 낸드 3분기 매출 23% 증가, 역대 최고…삼성전자 1위\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yRkM4MDY3ZG9panhUb1A2bTBVMnZhelNYSVZaUEJjbmZGSVBrSVBJS3hpdUkzMTQzTmhnTWlJdFZlME50dm5NeXdkNm81bWlrVzhxc0NoYU9LTk3SAWBBVV95cUxQMUhfTHJHN2lOcDZwRmhZQXRESWhoRlhqWDFZVUZ4eTRXWnlzWnFuek9KZ3RrUzJEQzl1aGhJM3RWWkYtaUpUZ210Z2RLa0FPdlJKbFJtLUVMdFN3MFAzQnc?oc=5",
+      "title": "AI 메모리로 쏠리는 삼성·SK…구형 D램 파고드는 중국",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wejE3SzVIeFdUenNFNW1NeXlVOVhlb0RqS2dsZ25PTDN3TEpUQXR2X1YzTlZmTnFuS21lcjJ1Nm9WZnA2R1VKeGstLVU1aXB3NUlRMEdKWUJvLTTSAWBBVV95cUxPcWFkU05XUkxlVkxFWm4wTGx1STU3SDFWNV9ONU5ETk4zeXhMYWhMX1N5NkNCbDRsZHFORnJEdF9qQzlKb2VoZDVkek9zSzI0bU1RLUVuWjgyS3ZQY2pXRjQ?oc=5",
       "source": "연합뉴스",
-      "date": "Fri, 04 Dec 2026 00:16:39 GMT"
+      "date": "Sat, 05 Dec 2026 21:33:00 GMT"
     },
     {
-      "title": "SKT, 삼성전자와 갤럭시 체험 이벤트…30만원 이용권 등 제공",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE11WHFWbnNHSVdvZnR1aTBKQTgzMkY1ZU54QUNvcC10RE9Zb3VMUkZaRFdpMkdhZDhhQ0lYdEd3UVFJbnJ2RnBhQ3BWZnA3QQ?oc=5",
-      "source": "전자신문",
-      "date": "Fri, 04 Dec 2026 01:12:55 GMT"
+      "title": "\"삼성전자 주가, 단기 반등 후 내년 봄 다시 하락할 수도\"…김영익 교수",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UVnZwU2txcjcxRGVEU19LTnNzMS0xZm95c25OdFpRSXFQUlJVX2xlc2oxb05GVkhfU3JtY2x2QnplWmxONDlWNjczVmFYQkpXd1JQSjFFTkcwWTVqTi1UddIBeEFVX3lxTE9WVWxELTltWUJqTVFIYmkybW9HRUlLYzZRUk4yZEhaUjdTT3RrMW5IUWFuOHRULWhFMW1Jc29ROXlCM0JsS2w0bGpnM3Q0UkRoRWZGelhtMFBnWDNQbUNzcFcyVjFsU2QwMUhkeGpDSEJUU2JPUERmTw?oc=5",
+      "source": "뉴시스",
+      "date": "Sat, 05 Dec 2026 15:00:00 GMT"
     },
     {
-      "title": "SKT, 삼성전자와 연말 갤럭시 체험 이벤트…31일까지",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qVnYza0RkSU83ZjRGeXFackFWWmJPTmZXYmpaWUtudDJnMEdJOHdfeWN6cUplcGVzd2NGazIxUGtnVVBfZG9XaE5DdlI2M0ZDdTZ0ZzM4Y1V2R2w5cE9hcTg2dTk?oc=5",
-      "source": "디지털데일리",
-      "date": "Fri, 04 Dec 2026 00:30:10 GMT"
+      "title": "삼성의 가장 오래된 '임시조직' EPC TF는 언제까지 유지될까",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTUlpNUh3NmszVE9yQmpSOURyOGs5LUNtQko1VDVPcmJSSWZOaV9OSTRsTHFWalhvV1B1aFN3Q1pac2pCLVVhTS1HeEhSc2RIT2NnVmxNQWlvVEtWRDhoSGU1cWtXcDZVSWQ1dUpGTjVFRkFLYjVwRUE1b3R0QUl2VzFxVQ?oc=5",
+      "source": "인베스트조선",
+      "date": "Thu, 03 Dec 2026 22:01:53 GMT"
     }
   ]
 }

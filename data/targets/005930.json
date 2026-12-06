@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T03:35:00+00:00",
+  "updated_at": "2026-12-06T03:10:09+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 458182.0,
   "target_high": 526909,
-  "target_low": 370000,
-  "approx_band": false,
+  "target_low": 389455,
+  "approx_band": true,
   "opinion": "매수",
   "opinion_score": 4.0,
   "as_of": "2026-12-03",
@@ -27,12 +27,6 @@
       "target": 444472,
       "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
       "src": "yahoo"
-    },
-    {
-      "firm": "iM증권",
-      "target": 370000,
-      "date": "2026-11-04",
-      "url": "https://finance.naver.com/research/company_read.naver?nid=97570"
     },
     {
       "firm": "야후 하단",
@@ -158,15 +152,6 @@
       "chg": 0.0,
       "opinion": "BUY",
       "prev_opinion": "BUY"
-    },
-    {
-      "firm": "iM",
-      "date": "2026-11-04",
-      "target": 370000,
-      "prev_target": 480000,
-      "chg": -22.92,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
     }
   ],
   "ticker": "005930",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:35:22+00:00",
+  "updated_at": "2026-12-06T03:10:25+00:00",
   "items": [
     {
       "key": "KOSPI",
@@ -40,9 +40,9 @@
     {
       "key": "SOX",
       "name": "필라델피아 반도체",
-      "price": 9362.4824,
+      "price": 9362.4805,
       "prev": 10008.3232,
-      "change": -645.8408,
+      "change": -645.8428,
       "change_pct": -6.45,
       "fmt": "pt"
     },
@@ -85,55 +85,55 @@
     {
       "key": "GOLD",
       "name": "금 선물",
-      "price": 3820.1001,
+      "price": 3783.3,
       "prev": 3770.8999,
-      "change": 49.2002,
-      "change_pct": 1.3,
+      "change": 12.4001,
+      "change_pct": 0.33,
       "fmt": "usd"
     },
     {
       "key": "SILVER",
       "name": "은 선물",
-      "price": 46.5,
+      "price": 45.683,
       "prev": 45.926,
-      "change": 0.574,
-      "change_pct": 1.25,
+      "change": -0.243,
+      "change_pct": -0.53,
       "fmt": "usd"
     },
     {
       "key": "WTI",
       "name": "WTI 선물",
-      "price": 83.07,
+      "price": 83.15,
       "prev": 84.36,
-      "change": -1.29,
-      "change_pct": -1.53,
+      "change": -1.21,
+      "change_pct": -1.43,
       "fmt": "usd"
     },
     {
       "key": "BTC",
       "name": "비트코인",
-      "price": 58265420.0,
-      "prev": 69485952.0,
-      "change": -11220532.0,
-      "change_pct": -16.15,
+      "price": 58222588.0,
+      "prev": 59738680.0,
+      "change": -1516092.0,
+      "change_pct": -2.54,
       "fmt": "krw0"
     },
     {
       "key": "ETH",
       "name": "이더리움",
-      "price": 1830484.625,
-      "prev": 2121623.25,
-      "change": -291138.625,
-      "change_pct": -13.72,
+      "price": 1827729.0,
+      "prev": 1860121.875,
+      "change": -32392.875,
+      "change_pct": -1.74,
       "fmt": "krw0"
     },
     {
       "key": "XRP",
       "name": "리플",
-      "price": 955.5043,
-      "prev": 1120.3917,
-      "change": -164.8874,
-      "change_pct": -14.72,
+      "price": 977.3547,
+      "prev": 966.9733,
+      "change": 10.3814,
+      "change_pct": 1.07,
       "fmt": "krw"
     }
   ]

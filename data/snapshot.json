@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T03:36:01+00:00",
-  "as_of": "2026-12-05",
+  "updated_at": "2026-12-06T03:10:55+00:00",
+  "as_of": "2026-12-06",
   "basis": "close",
   "total_cost": 130265210.28,
   "total_value_close": 191957203.72,
@@ -53,7 +53,7 @@
       "pl_pct_close": 69.66,
       "target_avg": 458182.0,
       "target_high": 526909,
-      "target_low": 370000,
+      "target_low": 389455,
       "opinion": "매수"
     },
     {
@@ -102,7 +102,7 @@
       "pl_pct_close": 79.27,
       "target_avg": 2929091.0,
       "target_high": 3368455,
-      "target_low": 2300000,
+      "target_low": 2489727,
       "opinion": "매수"
     },
     {
