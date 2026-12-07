@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T03:19:56+00:00",
+  "updated_at": "2026-12-07T16:52:46+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2929091.0,
@@ -24,7 +24,7 @@
     },
     {
       "firm": "야후 평균",
-      "target": 2852024,
+      "target": 2823819,
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
       "src": "yahoo"
     },

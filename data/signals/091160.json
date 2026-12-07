@@ -1,13 +1,22 @@
 {
-  "updated_at": "2026-12-07T16:51:44+00:00",
+  "updated_at": "2026-12-07T16:57:36+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "as_of": "2026-12-07",
   "stance": "bear",
-  "score": -3,
+  "score": -4,
   "read": "하락 신호 우위",
   "caveats": [],
   "signals": [
+    {
+      "key": "price_ma",
+      "label": "이평선 아래",
+      "dir": "bear",
+      "strength": 1,
+      "detail": "종가가 MA20·MA60 아래 — 단기·중기 이평선 아래에서 거래 중.",
+      "tier": "core",
+      "guide": "종가가 MA20·MA60 위에 있으면 그 기간 매수자가 평균적으로 이익 구간이라 매물 부담이 적다. 아래에 있으면 반대로 매물벽이 위에 쌓여 있다는 뜻이다."
+    },
     {
       "key": "macd_zero",
       "label": "MACD 0선 아래",

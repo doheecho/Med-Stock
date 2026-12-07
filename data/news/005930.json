@@ -1,74 +1,56 @@
 {
-  "updated_at": "2026-12-07T03:20:01+00:00",
+  "updated_at": "2026-12-07T16:52:50+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
-      "title": "삼성전자, 美 데이터센터 냉각업체 인수 막바지",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rLUZCSzRHSnZFajRGY1BNYmFBVHdSNzF3V2ZibEZTWkVxLUJ4Zk00MGVPSWd6bDNTc3pnMldCdmhUUWt0TDdYQkpWWnVHbE9WelE?oc=5",
-      "source": "매일경제",
-      "date": "Sun, 06 Dec 2026 02:26:38 GMT"
-    },
-    {
-      "title": "\"삼성전자, 美 냉각업체 모덱서스 인수 근접\"...성사 땐 최대 규모 해외 M&A",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbC0wblRMWW5IaWN4QXl3VUp5ZUN0SnZaNi1feU1URTJhaUdienVobGEwY2tvUk92MU9VbXVWQ0hVYXZreUozalBkUXE3NUc5VjgxbkRBV0t3Zng4ekNyUDZFaHhpN3VlcmxNWFFtdms3Z0FtTUR1YWNxb09FQWtKdEVtRQ?oc=5",
-      "source": "조선일보",
-      "date": "Sat, 05 Dec 2026 01:32:00 GMT"
-    },
-    {
-      "title": "삼성전자 현금 20조 '빅딜' 임박했나…일제히 들썩인 종목들",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WOVBMR3RUNUQwdmlHQWl0NEtfck9yZzBkMXg0RExQLXp0X0hJRHYxbXQ4Um02c0VCNmc0aVZ2cGxmakRWX0Nza3RjYy13ekE3MEZ3MHBucHQ3QQ?oc=5",
-      "source": "한국경제",
-      "date": "Mon, 07 Dec 2026 00:21:19 GMT"
-    },
-    {
-      "title": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5",
-      "source": "중앙일보",
-      "date": "Sun, 06 Dec 2026 20:00:02 GMT"
-    },
-    {
-      "title": "‘프린팅 매각·하만 인수’ 10년…삼성 DX, B2B 체질 전환 가속",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0dThUSlB1UGVhbDk0TkRaUzZmT0pnVUw1RExDU0Z2dVJ3T2x2X19hWlkxUFV1dHd3cHpkMWMwQTBPMXdRRU81eHJHamlWQWl1ZHpOOWpJTkR3aGFERnhCNm5kSk0zbHN2X1FrSXlWalrSAXRBVV95cUxPNTVWWHRLS3E4MEdlTllLZHQwVVdlcEpMYlpvajdDUXY1U3FIc3g1cXZob3RwUmw1aUdYckF4bFhvc19faF80OHU5MlZHYWotbzdISE5rVEZiZ2RTeWxVUWtjd2RVV01XRmMtOGRKejRuTDNnbg?oc=5",
-      "source": "IT조선",
-      "date": "Sun, 06 Dec 2026 21:30:00 GMT"
-    },
-    {
-      "title": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15M0FueGk1bEM4SnVfZTMwVGs0c04xaFB6LUV6ei1lX1V2dUxncy1mcnMwMGhpMjBKblRfYmhvSVVfeEVYdGc5ZlNBZzNtdw?oc=5",
+      "title": "삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1wVHdFOWQtdVdJSDMxX3owVW1ITlJHZXo1cFBhQy12aFJwOUh3QkJRcEVxRVZkWGRkaV96amlWSUs0WkNTME81UVBqbmdMZw?oc=5",
       "source": "전자신문",
-      "date": "Sun, 06 Dec 2026 07:00:00 GMT"
+      "date": "Mon, 07 Dec 2026 07:31:00 GMT"
     },
     {
-      "title": "삼성전자·SK하이닉스, AI 메모리 집중…中 구형 D램 시장 공략",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMzU3NWItaEpucTQ4UWNuVzlTWHBWVUYwYlVpNkU5TjM0dzRGT0ZDWFVqczZXa3Y1YkVRVk5NRU83a2F4X3FvNklRdmJFeGs0REg2bmhEcVFmZFNrMnphTlQxaXJzRWl1ZXdKVUpqUkRjTEhrTTJxRTZQTFVqN3A0MTl0Y2g?oc=5",
+      "title": "삼성전자·SK하이닉스, D램 66.5% 쥐고 장기계약 승부…AI 서버 둔화 맞선 단가 방어",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb2dQaTVSSXRFR0UtcVpsWVFYX3JuWEV2X1pYek1ZWTdDdEJHZ1ZJS3hZbkJZWERuQnNJcVZ5MjJTWm9IbV9pMkhmd2hjc2UtZGJtV1FLeVVwTUZ5UjV1eV9rLWtKbHNPQTRJemJaUHUwaFN4ZVhYdjB5VmxzdGIyaWpR?oc=5",
       "source": "글로벌이코노믹",
-      "date": "Sun, 06 Dec 2026 02:08:45 GMT"
+      "date": "Mon, 07 Dec 2026 00:56:07 GMT"
     },
     {
-      "title": "삼성전자 1조6000억 들인 D램 기술 중국 유출 혐의…공소청 “피해만 10조원”",
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQRkszSmtqbGVEVlowZExqbVZqaVBTRHdiVktGVDJYemZmbUlhbTM5ei02WWREcElaNUwwUDN0c0lDdlhtMUNpWU9qMnJBcGNNQ2QtN2lUbXhlWklkbHY3MzJNTjhuSTgzSkNqYUVmaFFaY29hZ0t1V0hnekZkRlNOcktDMGRtaEVqN0FsY1VyQ3BtclpLazQ1Y2xHY0djdzNYYzBXRURwWDJwcWxxRXdjOHpUNm9oN1ZhbnpURlYzWlpFWU95UFMtMlFZSXBRZDFOV2I1ZFllQjBmUWRES1R0anhjcUJOdm9qV3RrRmVjVXh5emlHUW9ER0k5VlZtU1hOVmpaY0pGY0RuRzQ1SWQtem9wMzZVeGRDRVRMNWpmT3FIVkRXS3BvbjdlbXZtbmJi?oc=5",
-      "source": "뉴스필드",
-      "date": "Fri, 04 Dec 2026 06:37:21 GMT"
+      "title": "AI 메모리에 집중하는 삼성·SK…구형 D램 시장 파고드는 中",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzRabjNCMTdNc2JMb1pyaUVYbjhJVlhSZXVuXzNvN2RhWnFWYTlheXN6ZHJGbS1FTGdzLTFrU1NKbUlpSVJRZm52Znd3VTJYVnNBZW1oZDdLZXk2RG9pS0FVVFVxaGMwVE1EVGFUVDZCWU02V0x2dFFXTDJxQ1JfcDlR0gGWAUFVX3lxTE0zanh0ZWk2dWJGTU52VnQ0M0hpYnVBNHZDTk9FNzNhYTlQTktLOUlFN1FnQUFVZ0R4MHhSS2Q1VGV0dG1qMVBKRms1NlBRRDVTenY4blBkeGc0TXUwOHJ5OXI1S1FHaWUzakpFa0tDbnZCNTFfRU43R1JScy1MX2gzbmRIanN0bmc2U2R4VWRZRkxPUUNyQQ?oc=5",
+      "source": "Chosunbiz",
+      "date": "Sun, 06 Dec 2026 02:28:00 GMT"
     },
     {
-      "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrM2N6bnFfeEhFZ3FvOW5nLWEwdmE2RmJSeTgwRDBWaEpMaEYxSGd0ZmZyZ2RsVnFiNDFFeHQtU3FnRkl1OWhWUnpHdXpXSjdWNzlYNkpfQjRiWTTSAWBBVV95cUxOUkxHR0FXaXhDWl96bGVTWGNFWERjdjdNcy1MMXdwbHVVbHNLMVJjX21wS2p4OGJKUHhWZEhhaHUzU0MtRzQwc2I5Q2RRZkttNXYyTG8wUzdsRHg1bFJnUEc?oc=5",
-      "source": "연합뉴스",
-      "date": "Sat, 05 Dec 2026 21:13:00 GMT"
+      "title": "삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정'",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wV1FVRGhMREVUcmlBdC1mdXo0bU1VbmZobmFxS2p1eVdWNjVuNFBPdXA1clFXR1d3bDJmTEdfTFMxTEhoRlowdUJlZUdBT0VpMXNSa3hn?oc=5",
+      "source": "지디넷코리아",
+      "date": "Mon, 07 Dec 2026 06:07:07 GMT"
     },
     {
-      "title": "전삼노, DS 특별성과급 합의 추인 거부…삼성전자 노조 갈등 심화",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5faTJGcncxTkJCMTRMS0luWkxUeWtJemhpQVRMVkhaV3E5YWhMTFZQa3VJZmhUYWMtczN4bW1SWEkxT2tmSXA5Q3pGUmNGUGkwLWVkcDd2TEd6QVhV?oc=5",
+      "title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zYTd5b2JqRmhDOUVDcktHN3lJaUtPT2VrR2tFMzNpQ3NwbVJTVTdORkdCeVc4TWo5aG5tWGtxcDlhZ3R3LTREdGNXdU1aMTBPMDItXzNB?oc=5",
+      "source": "지디넷코리아",
+      "date": "Sat, 05 Dec 2026 12:25:48 GMT"
+    },
+    {
+      "title": "삼성전자, 美 냉각업체 모덱서스 인수설에 \"확정된 사항 없어\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqVU4wV1FXRlFlSmpod2FIQUhzdE85aS1hWDVvUGhnQm5TODFTUVJELWJnQ2RaWnltemdUTXFPSk5CM3hMZEZ1WHNHOV9sLVA4Qkx4RERaYlllc1Jv?oc=5",
       "source": "뉴스핌",
-      "date": "Sun, 06 Dec 2026 22:58:00 GMT"
+      "date": "Mon, 07 Dec 2026 06:58:00 GMT"
     },
     {
-      "title": "삼성전자 ’전삼노’, 반도체 성과급 전면 부정…“법적 대응 나설 것“",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wQ3ZpTHF2aUQzeEVNTGVUYXl5ZHYtbk04d0FDOFA5VXhOdEhSY1I4OFB3Zm93OWJoc2I1dzRIS0JzTVd6WW5iVDdDcW1yZHNmbHFBalVsX1IwaC02UUktbHdLaU1RTzQ?oc=5",
-      "source": "연합뉴스TV",
-      "date": "Sun, 06 Dec 2026 00:20:00 GMT"
+      "title": "모덱서스 솔루션스, 삼성전자 150억 달러 인수설에 '급등'…AI 투자 회의론은 여전",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92NTFxNTlqVkY0cnEwYnE0d29NRG9tQzV6TTNjNGdsWTVucW91UEttLUs1V3M5aUJyMkFBQlJURWd0VGRYUDVmM0JLeXA5WEJ5ekNYb3oxcURpWDJJZ0FhdVY0MmxjeXZaM1o5T096QjNtaGs?oc=5",
+      "source": "마켓인",
+      "date": "Mon, 07 Dec 2026 14:58:45 GMT"
+    },
+    {
+      "title": "\"삼성전자 만드는 게 목표\"라던 로펌 대표, 삼성 기술 유출 가담 혐의로 구속",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUeFVKQjJZX1FwZS1WMHVUcWVJNVRQa1RaX0VfVVJHcVEwcFdaTHUwcUl1RkFMQTh4LWl3bDB3WDBCWUNjX1FOTTZTcG45SUJ1ZWs3MzZWMktkZ19EbUFLM0Fjb0I5MUx5UE40a2dB0gFzQVVfeXFMUF9QSWpaY1NHbnI3bElqLVlMc1FiYVdBWTUtZnFJRmZkM0RnU2VHTlM2R0Q0QXRuMWpNU284cUZSMGp5cHAyRkNqeWNmUTJQWWg5UnlLTE9paENUXzFSVmlzbEFLMVNnWXNNdDRDc25CQUtiOA?oc=5",
+      "source": "한국일보",
+      "date": "Sun, 06 Dec 2026 19:30:00 GMT"
     },
     {
       "title": "[Tech&]﻿갤럭시 경험은 나누고, 고객 혜택은 더하는 삼성전자 ‘갤럭시 연말 페스타’",
@@ -77,22 +59,40 @@
       "date": "Sun, 06 Dec 2026 15:30:00 GMT"
     },
     {
-      "title": "삼성 갤럭시 S26 2033년까지 쓴다…영국선 갤럭시 구매 시 최대 60만 원 환급",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGN0enFRRmFDRU91dHpvV0xaVnJCQUdMRTg5X3pCanp5YWtla2MtcEIzWUxmNGJFZWZFZmVURUlYWlZvTEFabmQyZVppcEkzZ1ZKX0tfbjJBYzFOazZPVE5QTDVTY0dNUkNKLUVrb2pOSHhTQnJCOERMZkM0bDNRWThR?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Sun, 06 Dec 2026 10:19:59 GMT"
+      "title": "아프리카 스마트폰 3대 중 1대는 삼성전자 갤럭시",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kTjNlaVNFM2RtQWVHSndJUUtmcE92dlZsSmZaQzRVVHlucU5scWE4R1dKY28yTUVfLUV1S05mc3BZdTQ2QTZ5ZG9ucExEbzBETVlTV1FxSGPSAVRBVV95cUxNclF3ZGVpTWYwT3dtRFZndEtHM0IwNFlHSTlHWnljY3QyZHY1cXFyVkNYNG9zdV9rMXR6VUVpT0NNR0JXMTA0cnUwbDd3WUdQM1plbEs?oc=5",
+      "source": "세계일보",
+      "date": "Mon, 07 Dec 2026 08:46:17 GMT"
     },
     {
-      "title": "스마트폰 가격 줄인상…삼성전자, 수익성 중심 판매 전략 재정비",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CbUEyczlpLUI5MThqVXF6c1lfdGNqbEd0cXV4T0lUSFB0Qy1mU2lfbThvajlZWE42Ry1zalFpN3ItcDhyaE1GQkRDUjNiUmxzX0d4R0ZDeklrdTBoNUFMNA?oc=5",
-      "source": "메트로신문",
-      "date": "Sun, 06 Dec 2026 06:19:49 GMT"
+      "title": "갤럭시S27, 상위 모델에만 실리콘 카본 배터리 탑재하나",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wU3F4RHFHbGdjeDRZcjBaSzgtSDV6NXNsRUJRNkpkMzI2b1M2SXo0V0RxRnFBRzNnWEdKRW5XZEVyTnQwRGRMTWZNR1VzbWczdEVPYXV3?oc=5",
+      "source": "지디넷코리아",
+      "date": "Mon, 07 Dec 2026 04:19:39 GMT"
     },
     {
-      "title": "[삼성전자 소각의 셈법]㊤ 소각할수록 커지는 오너 측 지분…보험사는 '1주 차이' 줄타기",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nZGs3UE1rT1hDTXRvRHp1ak1JbjZJcERSUHJUSFZaLV9mTGxKSDRHSkdzYW5pUW51ZG1QUm5OSzhoYmlQQkE?oc=5",
-      "source": "Daum",
-      "date": "Mon, 07 Dec 2026 00:49:31 GMT"
+      "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrM2N6bnFfeEhFZ3FvOW5nLWEwdmE2RmJSeTgwRDBWaEpMaEYxSGd0ZmZyZ2RsVnFiNDFFeHQtU3FnRkl1OWhWUnpHdXpXSjdWNzlYNkpfQjRiWTTSAWBBVV95cUxOUkxHR0FXaXhDWl96bGVTWGNFWERjdjdNcy1MMXdwbHVVbHNLMVJjX21wS2p4OGJKUHhWZEhhaHUzU0MtRzQwc2I5Q2RRZkttNXYyTG8wUzdsRHg1bFJnUEc?oc=5",
+      "source": "연합뉴스",
+      "date": "Sat, 05 Dec 2026 21:13:00 GMT"
+    },
+    {
+      "title": "삼성전자 임단협 ‘폭풍전야’···DX직원들 ‘반도체 성과급 지급정지’ 소송 임박",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13eXByLW4yZFp3eENKcnR5RkhKaFdBczRraHZtR0V2aFZ5YXgwSW5WczRybHZlN1VocmZYOEdEZ2p1dkNQYktraDhNMC1ONFJCeGh5cm1QR2pyTjNXOVVBSVlJZ2hSOHEwSW84M3JnNmZUUdIBdkFVX3lxTE9IbzlQSFRsU3NScnlGWndIOUpGU0U2RlFsN29oNjRiMFkxVDYtZkRZRThkMFJLQTI5ZVBzUTJ5clJxSXJ3Z0k2TUZZd1FUODNXdC1tbjBLOXV2b0MwNTVNX0tOTHduaGVXRi0tU0c5dXQ4YTZoZVE?oc=5",
+      "source": "시사저널e",
+      "date": "Mon, 07 Dec 2026 01:18:22 GMT"
+    },
+    {
+      "title": "삼성전자 임단협 판도 바뀌나…DX 노조도 교섭 참여 가능성",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBBU0p5SHhjTm9iUnhxVUdnaElMc3pWdjdPYnBFek8wUkZ0b0R3ODAyQWIxNFNUU0ZZODdaM2FYMjdhN3R0SFBXOXNKWnlUYzg4Tmp2cllnd2ZMeUN2?oc=5",
+      "source": "MTN 머니투데이방송",
+      "date": "Mon, 07 Dec 2026 05:08:26 GMT"
+    },
+    {
+      "title": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5",
+      "source": "중앙일보",
+      "date": "Sun, 06 Dec 2026 20:00:02 GMT"
     }
   ]
 }
