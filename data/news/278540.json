@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:52:57+00:00",
+  "updated_at": "2026-12-07T20:58:16+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "market": "KRX",
@@ -29,22 +29,10 @@
       "date": "Sat, 08 Apr 2023 07:00:00 GMT"
     },
     {
-      "title": "삼성자산운용, 미국 대표지수 환헷지형 ETF 등 7종 보수 인하",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lMzVWN1lMazQ4dWhEWVZfejk2MDRZeVY1d3c2RjJ2Zkhwai14QzNrOUtMQks0c2JyQnVqdExOa0NMMHJxZjZjQUp6UjhlWmxjRmRpaGxwNTlMbkVEeVl2UGdJV1Zlc2ZRNEpDMTdPMmZIQdIBdkFVX3lxTE1fem9YLXVQU2JNNGdEZktzaXRKZzc1YWxNRmYwYjZuOWpRc3ZJdG5pb1pRX0p4Z2dqS0ZkWFFhVXRuVWw2TVNsQzN2RDlFT0c2bkd1SW9scTZrVUM2b21fN0xVc3VEZjlwOWJ0VmhRMzVCX1JtMHc?oc=5",
-      "source": "포춘코리아",
-      "date": "Thu, 06 Oct 2022 07:00:00 GMT"
-    },
-    {
       "title": "[상반기 ETF 결산] ㊦ '20조 블랙홀' KODEX 200의 독주···삼성·미래 양강 속 중소형사 '틈새 공략'",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0Rm4tWFE1b1MzNlJDV1lLYmY0M3dEcTVFcXRIZ0xuckMySUd1eUV3Njhod1Q5Rk9iSHc2LTBpZzhONTluOHg3eDYwNVlXRm9OSHlfZi0tUU5lN2dVOVRYRWxUZTRpWlIybEtVSmc3Q3R6Nk3SAXdBVV95cUxNU2w2Unl0MEphTEdYYkxNU0pfSGpFcUJRSy13WlpkTW1BekdGRmU3OUVwNldXM3JnT0NINXo5aDFMQVRhYmVzb3VLX25lRUNfRHNlT0Q3bzV5NzlIdXctWlVSLUxZQlVqdnloYmJZNmJJdzJoYzJjQQ?oc=5",
       "source": "여성경제신문",
       "date": "Mon, 29 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "title": "ETF 순자산총액 17년 만에 첫 50조원 돌파… 상장종목수 4개→ 449개",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xNWNzYlhPUVdERm9xRExEMm9MZU5ZaXU5RlBVX2tNTXo4RzlZWFBoOEtBTkV2SE1MOHBaNXpJY0x4RGgzQlhfSUN2TEdhZmdEODR6SVRDdGNQeHE4OFhGX0EySUdydC1hVU82WGFGYUpxTWRR?oc=5",
-      "source": "인포스탁데일리",
-      "date": "Tue, 24 Dec 2019 08:00:00 GMT"
     },
     {
       "title": "`팔고 떠나라` 공포지수 꿈틀, `인버스` 몰린 개미…뜨거웠던 4월 증시, 5월엔 쉴까",
@@ -53,16 +41,22 @@
       "date": "Sat, 02 May 2026 07:00:00 GMT"
     },
     {
+      "title": "ETF 순자산총액 17년 만에 첫 50조원 돌파… 상장종목수 4개→ 449개",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xNWNzYlhPUVdERm9xRExEMm9MZU5ZaXU5RlBVX2tNTXo4RzlZWFBoOEtBTkV2SE1MOHBaNXpJY0x4RGgzQlhfSUN2TEdhZmdEODR6SVRDdGNQeHE4OFhGX0EySUdydC1hVU82WGFGYUpxTWRR?oc=5",
+      "source": "인포스탁데일리",
+      "date": "Tue, 24 Dec 2019 08:00:00 GMT"
+    },
+    {
       "title": "'완전히 발 빼기는 좀'…삼전닉스 18조 던진 개미들 몰린 곳",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdU15a1pTZ2hScjljVVRza1VUYVdvY3g2V25OUVJoT1M5N0ZKbk9uVEZoNUg1ZmsyRDdvM1VkdTJna3NQZ2Y1ZXcwVUlzSlQxakd6NE41dDY4QQ?oc=5",
       "source": "한국경제",
       "date": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "삼성자산운용, '핫 종목 편입 코덱스ETF 7선' 발표",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MTnc2ZEd3Zm1CajRETU4yeDRVOG03UGNUZU5Pdk1LRi1KRlF0U3hBUU9hUVpVWFQ1VWJVQk9OTVF4TGs1UWhCZFJqYVNwdXlsNS1ESFotT0g1QXFPWTZZMEpTMlpLMW1NOVJ3?oc=5",
-      "source": "뉴스저널리즘",
-      "date": "Wed, 21 Apr 2021 07:00:00 GMT"
+      "title": "\"순매수 1~10위까지 모두 파란불\"…개미 수익률 '전멸'",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tcUphV0pUYjhnRTN2NGtjRUVIdXNEVG53YnRRaEdCQ3A1T1NtYW93elZ1MWJheXJCQkd0NXdvb0xHZlJFTWh0M2dDeDZaSmJQblZFUzhVWlFMbXpTREQ1TtIBeEFVX3lxTE1nMXNsQTBlaFlOTGQ2NUZTZVpjWVk0ZzJ4bHloODdTRm5Kam5uNkZMaFg5VWo2TDFSOWplM25meVJTZHdmNUtJVG92VkRBTU55YnNQYkNpMlNESEZ5RmpxQk04SXY1ZmlRWk5zU01Danh0aEF4TUg4Ug?oc=5",
+      "source": "뉴시스",
+      "date": "Thu, 26 Nov 2026 01:15:40 GMT"
     },
     {
       "title": "​과세 피하자 外人 KODEX 200 ETF 팔고 KODEX 200TR 사고",
@@ -77,15 +71,15 @@
       "date": "Wed, 20 Nov 2024 08:00:00 GMT"
     },
     {
+      "title": "삼성자산운용, '핫 종목 편입 코덱스ETF 7선' 발표",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MTnc2ZEd3Zm1CajRETU4yeDRVOG03UGNUZU5Pdk1LRi1KRlF0U3hBUU9hUVpVWFQ1VWJVQk9OTVF4TGs1UWhCZFJqYVNwdXlsNS1ESFotT0g1QXFPWTZZMEpTMlpLMW1NOVJ3?oc=5",
+      "source": "뉴스저널리즘",
+      "date": "Wed, 21 Apr 2021 07:00:00 GMT"
+    },
+    {
       "title": "'KODEX 미국S&P500TR ETF' 순자산 5000억원 넘었다",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdG9zd3daZVlKUWlFUHFuMzAtWlAzSkUyUlJFS0RGS20wU2dfWUxYaVhYMGItYmhSUXBCd0dSNzl2b0xNS3p2MDNNRUR2ZzI3Uk1ibjJiYnZDTW5BTHdQelUySU1UazNhOTRjVk9WcnhfejktWTRqaV9tdnZOdTBWT0Fn?oc=5",
       "source": "아시아경제",
-      "date": "Mon, 22 Aug 2022 07:00:00 GMT"
-    },
-    {
-      "title": "[#증권톡톡] 키움증권 '115만원 지급 주식 옮기기 이벤트'·미래에셋자산운용 'TIGER 미국나스닥100채권혼합Fn ETF 거래 이벤트'·삼성자산운용 'KODEX 미국S&P500TR ETF 순자산 5000억 돌파'",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBU0liQzJYdDE3Znl0NWxWcFhDbmw3QzhIZnpicVJneDIyWTM0ckwyd1NiRFcxM2JoZFJBR2NFVXFCX0EyS29lYkdOa3M2Rlp0R1FlQnQwbjF0cWVMMjBUc2lXY3Vnc0hWM2ZuUTVrVdIBc0FVX3lxTE1PcVd0ejFmMUlyYlFTRW84U2J5dy1EUnNBMVA1REZ5bllwTW0yeEJXZUJ2ci1OTkV3cnVPVGJXdndmdHExQ2NWZWU3WERHRVhIbXo2VGFGT2h3YjhGQ1ZJLWNwSHVOajhaT0dMRXRtQXJkNlU?oc=5",
-      "source": "뉴스웍스",
       "date": "Mon, 22 Aug 2022 07:00:00 GMT"
     },
     {
@@ -93,6 +87,12 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnZXQtN3dfT1dQRU40Y3I2QXBILTRoUjNKbXVOYTVwNG1JeDN2YjZOMzNwNzRGTkNNeFNyRlU1WXFuSFRrNGdEUVc1N3pzZFljUWxVZjB3Qm5kb05qdDVYWmZGMVE3a0Nhd3hfZw?oc=5",
       "source": "한국사회복지저널",
       "date": "Wed, 04 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "[11월 ETF 결산] ㊦ 개인 순매수 1~9위 모두 하락···기관은 곱버스 담았다",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyakZPVmF5REdRZElFTktHRFgtc3VCbkdVM1FJdUcyUEl5c1pubHZwbDdaT2JUNWowZGlNb2RrSjllUXFsSWFTNU5TNmgwcEYwdVdLQlY4UHB3MEgxejVESUZPQ0RoQnBqMjF3NGFRcVJGWW_SAXdBVV95cUxQdHpxZFZ6QmU5ZFRWMzFvNHVMTXdRelRqYmRaNUI5V1QxUElFUkZhZnRvM1hUZ1NVeFJXd1Fwb0xMcWhjQko2akZoMjhoM0FPWlFPUXFoSE4wclFBeGdtbEpjdEF4Z1Z3eHhDMGxzODdVX2RDVUJFbw?oc=5",
+      "source": "여성경제신문",
+      "date": "Wed, 02 Dec 2026 23:00:00 GMT"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T16:52:43+00:00",
+  "updated_at": "2026-12-07T20:58:03+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 458182.0,
@@ -37,6 +37,15 @@
   ],
   "consensus_rows": [
     {
+      "firm": "다올투자",
+      "date": "2026-12-07",
+      "target": 300000,
+      "prev_target": 300000,
+      "chg": 0.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
       "firm": "미래에셋",
       "date": "2026-12-02",
       "target": 400000,
@@ -62,15 +71,6 @@
       "chg": 0.0,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "다올투자",
-      "date": "2026-11-24",
-      "target": 300000,
-      "prev_target": 585000,
-      "chg": -48.72,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     },
     {
       "firm": "하나",
