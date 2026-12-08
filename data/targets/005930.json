@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:35:41+00:00",
+  "updated_at": "2026-12-08T19:42:03+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 462857.0,
@@ -91,6 +91,15 @@
       "prev_opinion": "매수"
     },
     {
+      "firm": "LS",
+      "date": "2026-11-16",
+      "target": 450000,
+      "prev_target": 450000,
+      "chg": 0.0,
+      "opinion": "Buy",
+      "prev_opinion": "Buy"
+    },
+    {
       "firm": "NH투자",
       "date": "2026-11-16",
       "target": 530000,
@@ -107,15 +116,6 @@
       "chg": -17.14,
       "opinion": "BUY",
       "prev_opinion": "BUY"
-    },
-    {
-      "firm": "LS",
-      "date": "2026-11-16",
-      "target": 450000,
-      "prev_target": 450000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
     },
     {
       "firm": "유진투자",

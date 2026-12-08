@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:35:52+00:00",
+  "updated_at": "2026-12-08T19:42:11+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
@@ -9,6 +9,12 @@
       "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
       "source": "Yahoo Finance Video",
       "date": "2026-12-08T15:30:32Z"
+    },
+    {
+      "title": "Higher rates weigh on housing, analysts sour on Micron, GAP's comeback",
+      "url": "https://finance.yahoo.com/video/higher-rates-weigh-on-housing-analysts-sour-on-micron-gaps-comeback-150920006.html",
+      "source": "Yahoo Finance Video",
+      "date": "2026-12-08T15:09:20Z"
     },
     {
       "title": "Is Wall Street starting to lose faith in the memory chip trade?",
@@ -29,40 +35,34 @@
       "date": "2026-12-08T11:03:29Z"
     },
     {
-      "title": "Micron Turned $1,000 Into $39,047 in 10 Years, Even After Falling 40% Since June",
-      "url": "https://www.tikr.com/blog/micron-turned-1000-into-39047-in-10-years-even-after-falling-40-since-june?ref=yahoofinance&tlnk=yf-261208-m5wggh9m",
-      "source": "TIKR",
-      "date": "2026-12-08T16:18:10Z"
-    },
-    {
-      "title": "The Fund Remains Bullish on Micron (MU) Despite Slowing Earnings Upgrades",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-remains-bullish-micron-mu-160704896.html",
-      "source": "Insider Monkey",
-      "date": "2026-12-08T16:07:04Z"
-    },
-    {
       "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
       "source": "Yahoo Finance",
       "date": "2026-12-08T13:38:34Z"
     },
     {
-      "title": "It could be time for Wall Street to move on from the AI trade",
-      "url": "https://finance.yahoo.com/video/it-could-be-time-for-wall-street-to-move-on-from-the-ai-trade-152611825.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-08T15:26:11Z"
+      "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pullback-jim-cramer-wanted-micron-184150667.html",
+      "source": "Insider Monkey",
+      "date": "2026-12-08T18:41:50Z"
     },
     {
-      "title": "Higher rates weigh on housing, analysts sour on Micron, GAP's comeback",
-      "url": "https://finance.yahoo.com/video/higher-rates-weigh-on-housing-analysts-sour-on-micron-gaps-comeback-150920006.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-08T15:09:20Z"
+      "title": "Micron Price Target Cut to $1,000 by Stifel",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-price-target-cut-1-183631470.html",
+      "source": "GuruFocus.com",
+      "date": "2026-12-08T18:36:31Z"
     },
     {
-      "title": "Micron Keeps Sliding: Why Mizuho Still Sees 62% Upside After Cutting Its Target",
-      "url": "https://www.tikr.com/blog/micron-keeps-sliding-why-mizuho-still-sees-62-upside-after-cutting-its-target?ref=yahoofinance&tlnk=yf-261208-5jgvmqxq",
+      "title": "Micron Trades Near 10x Earnings. At Its Last Two Bottoms, Its P/E Was Lower. Here’s the Dec. 17 Test",
+      "url": "https://www.tikr.com/blog/micron-trades-near-10x-earnings-at-its-last-two-bottoms-its-p-e-was-lower-heres-the-dec-17-test?ref=yahoofinance&tlnk=yf-261208-5mmq4q2q",
       "source": "TIKR",
-      "date": "2026-12-08T15:06:07Z"
+      "date": "2026-12-08T18:35:23Z"
+    },
+    {
+      "title": "The chip shortage is also putting a squeeze on autos, not just tech",
+      "url": "https://finance.yahoo.com/video/the-chip-shortage-is-also-putting-a-squeeze-on-autos-not-just-tech-181447702.html",
+      "source": "Yahoo Finance Video",
+      "date": "2026-12-08T18:14:47Z"
     }
   ]
 }

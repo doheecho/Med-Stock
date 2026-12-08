@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:35:54+00:00",
+  "updated_at": "2026-12-08T19:42:13+00:00",
   "ticker": "069500",
   "name": "KODEX 200",
   "market": "KRX",
@@ -11,28 +11,22 @@
       "date": "Sun, 06 Dec 2026 07:57:54 GMT"
     },
     {
-      "title": "삼성운용, 퇴직연금 안전자산용 KODEX ETF 5종 제시",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tY1FrRVRmOGVia1NpMUNlWEJqNE1Ta056Qkw4aG9pX2RIR3NhX2xzWGVwYmE2YU10VnFLNVFEUGFPT1hyT2hEMGExeVdZZWE0RzNBN19ZZ0xyOWxLWkh0X0RXaF9LVTJvTVl6elRoN3U?oc=5",
-      "source": "코리아리포트",
-      "date": "Mon, 07 Dec 2026 09:51:52 GMT"
-    },
-    {
       "title": "삼성운용, 'KODEX 200커버드콜액티브' 분배금 121원 지급...삼성전자 특별배당 반영",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FelgxZm9FWFNyZU0zRnBTWXVZeUpZUWd3UHJOWDZVN0FuSlROWXl3eGJWYUZDemF6a0ZXeHJfS2dEU3RFZjUtMk1oazN6aGQ5Y0R3bjA5NG5pSXpQcVBVTXNuMGY?oc=5",
       "source": "매일일보",
       "date": "Wed, 02 Dec 2026 00:33:23 GMT"
     },
     {
-      "title": "삼성운용, KODEX 200커버드콜액티브 ETF 11월 분배금 121원 지급",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDdBX0tnbV9Za01WNm5GaXVVYUtDLVRqdDhJWjJiSFp0bkgzVTFId1JkQ0ZiWVE5T0lGaDZieHR6NWpVQ1Mxd0x0dUJoZzVJdll2RzM1M0dqeDhZZWkwbGhYQXhXOWJQ?oc=5",
-      "source": "fetv.co.kr",
-      "date": "Wed, 02 Dec 2026 08:24:20 GMT"
-    },
-    {
       "title": "'삼전닉스' 특별배당 반영...삼성자산운용, KODEX 200커버드콜액티브 분배금 지급",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzhVNkNYeWF4RUNiNHlTbnRnLVNFTllrdmZIU2RNZ0JpNUpYQmJXS00zbWRKSHNSRWpYdGgyMWdSOGhNUzNSM1d3NUJDcy1zX1IzbU5nbF9Hb0I1MmUxelhNWTdCaVZNNmoweFJlenU3QQ?oc=5",
       "source": "오피니언뉴스",
       "date": "Wed, 02 Dec 2026 04:35:25 GMT"
+    },
+    {
+      "title": "[월간 ETF워치]시장 순자산 25조 감소…개미, 코스닥150 ETF 집중 매수",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNGtHSVhwVlpyZjNtOXRzUmtTY1NWbk50Z2FIc0sxb012c3hkWU1JN1VTTFZMV200bndUYXY2RWJKMktFM2hfOXotb1JGYWtCTUpCUFhNOW9Xc3VPVUtic0ZSN1RZb3BhTmc?oc=5",
+      "source": "비즈워치",
+      "date": "Sat, 05 Dec 2026 00:00:03 GMT"
     },
     {
       "title": "삼성자산운용, KODEX 200커버드콜액티브 11월 분배금 지급 완료",
@@ -47,10 +41,16 @@
       "date": "Mon, 07 Dec 2026 05:36:55 GMT"
     },
     {
-      "title": "[월간 ETF워치]시장 순자산 25조 감소…개미, 코스닥150 ETF 집중 매수",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qNGtHSVhwVlpyZjNtOXRzUmtTY1NWbk50Z2FIc0sxb012c3hkWU1JN1VTTFZMV200bndUYXY2RWJKMktFM2hfOXotb1JGYWtCTUpCUFhNOW9Xc3VPVUtic0ZSN1RZb3BhTmc?oc=5",
-      "source": "비즈워치",
-      "date": "Sat, 05 Dec 2026 00:00:03 GMT"
+      "title": "삼성운용, 퇴직연금 안전자산용 KODEX ETF 5종 제시",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tY1FrRVRmOGVia1NpMUNlWEJqNE1Ta056Qkw4aG9pX2RIR3NhX2xzWGVwYmE2YU10VnFLNVFEUGFPT1hyT2hEMGExeVdZZWE0RzNBN19ZZ0xyOWxLWkh0X0RXaF9LVTJvTVl6elRoN3U?oc=5",
+      "source": "코리아리포트",
+      "date": "Mon, 07 Dec 2026 09:51:52 GMT"
+    },
+    {
+      "title": "삼성운용, KODEX 200커버드콜액티브 ETF 11월 분배금 121원 지급",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YZDdBX0tnbV9Za01WNm5GaXVVYUtDLVRqdDhJWjJiSFp0bkgzVTFId1JkQ0ZiWVE5T0lGaDZieHR6NWpVQ1Mxd0x0dUJoZzVJdll2RzM1M0dqeDhZZWkwbGhYQXhXOWJQ?oc=5",
+      "source": "fetv.co.kr",
+      "date": "Wed, 02 Dec 2026 08:24:20 GMT"
     },
     {
       "title": "삼성 KODEX 200커버드콜액티브, 특별배당 반영해 121원 분배",
@@ -65,16 +65,10 @@
       "date": "Sun, 06 Dec 2026 15:18:58 GMT"
     },
     {
-      "title": "KODEX200커버드콜액티브, '삼전 특별배당 반영' 분배금 지급",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xai1rbVh6U0huWXkyS2F5WjN4UGMyRkUzek5aWnM3U09XTzNjSzR1ZU12a3p3aXJDZ0VTNXU4VVI1S3V3NGZiLUp1azJ0ZEdxMXdrM2llNjY3WFXSAWBBVV95cUxPMGhoWVV0SmladFBhejZkTVVsMnZLSUYtMU05dFZ5QXJDcWhUXzhnWnRZaG81Z1N3VlY1b09SUXV6LVg1eExoOVU2T3lzcVFWVzZaOEFfV3RRbXduajlFUEo?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "삼성운용, 퇴직연금 투자 방안 채권혼합·초단기채권 총 5종 추천",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53WndybG16Q2c3V1hmMmMwWjBiVnFkd1k4a1kyb1VHWWFBRXJSUjU5SUlhWEdWdnBlZ3FmY2hELW45Y2x5ODVfN013V1QzM1d3bEdPRTJScS0tdGxxTWJMSzRRRHJRZ21yNTlpT3Nn0gFuQVVfeXFMTndad3JsbXpDZzdXWGYyYzBaMGJWcWR3WThrWTJvVUdZYUFFclJSNTlJSWFYR1Z2cGVncWZjaEQtbjljbHk4NV83TXdXVDMzV3dsR09FMlJxLS10bHFNYkxLNFFEclFnbXI1OWlPc2c?oc=5",
-      "source": "파이낸셜투데이",
-      "date": "Mon, 07 Dec 2026 02:31:42 GMT"
+      "title": "삼성운용 \"퇴직연금 안전자산 30%, 채권혼합·초단기채 ETF로 운용\"",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIT25RcDVmNnlDQ0lxVFRLZVN1M01uejQwc0IxSUpEczYzNURvblBabTJQdzhmQXFuZWx2U004TURrbmZBNkttUERyano3aVU3UnZ6RXRHVkFGd1drZTdZcmJiWnk4dEhaNTdZbg?oc=5",
+      "source": "뉴시안",
+      "date": "Mon, 07 Dec 2026 00:16:40 GMT"
     },
     {
       "title": "삼성자산운용, 'KODEX 200커버드콜액티브 ETF' 11월 분배금 121원 지급",
@@ -87,6 +81,12 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MTlBjSDdLWFhQQ3BRWThUNm5yWkxhdlQzeXJNalJPbFBUWmpqNHNSVzZxckwzZW9qUXd1bWJ2MU9MWE1ESk1PTElLOGVOQ2RxVXFLMk94UUY1NkY5eURnM3QwRk1KZnNIdnNV?oc=5",
       "source": "마일드경제",
       "date": "Wed, 02 Dec 2026 10:22:00 GMT"
+    },
+    {
+      "title": "커버드콜 ETF, 상승장 약점 뒤집었다…분배금 재투자하면 지수와 '대등'",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9senM4Q1RyMUNFS3hENUNaVklIUXJrT0xIR1RWdzdkYjJaa200Rm1PYklkRW1lSDdUZ1l1SlRnNjFDd3Y4dDI0Mjl1SWtLUXlIRjRuQUprSQ?oc=5",
+      "source": "증권플러스",
+      "date": "Thu, 03 Dec 2026 03:57:15 GMT"
     },
     {
       "title": "KODEX 200 8만1955원…거래대금 1조6247억원",
