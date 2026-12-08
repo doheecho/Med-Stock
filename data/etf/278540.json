@@ -1,63 +1,63 @@
 {
-  "updated_at": "2026-12-08T07:35:42+00:00",
+  "updated_at": "2026-12-08T16:36:51+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "base_index": "MSCI Korea TR Index",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "constituents": [
     {
       "code": "005930",
       "name": "삼성전자",
       "weight": 32.89,
-      "price": 187200.0,
+      "price": 186200.0,
       "prev": 186100.0,
-      "change": 1100.0,
-      "change_pct": 0.59
+      "change": 100.0,
+      "change_pct": 0.05
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "weight": 26.48,
-      "price": 1268000.0,
+      "price": 1261000.0,
       "prev": 1227000.0,
-      "change": 41000.0,
-      "change_pct": 3.34
+      "change": 34000.0,
+      "change_pct": 2.77
     },
     {
       "code": "005935",
       "name": "삼성전자우",
       "weight": 4.68,
-      "price": 155100.0,
+      "price": 154800.0,
       "prev": 154400.0,
-      "change": 700.0,
-      "change_pct": 0.45
+      "change": 400.0,
+      "change_pct": 0.26
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
       "weight": 2.68,
-      "price": 771000.0,
+      "price": 766000.0,
       "prev": 767000.0,
-      "change": 4000.0,
-      "change_pct": 0.52
+      "change": -1000.0,
+      "change_pct": -0.13
     },
     {
       "code": "009150",
       "name": "삼성전기",
       "weight": 2.02,
-      "price": 968000.0,
+      "price": 964000.0,
       "prev": 958000.0,
-      "change": 10000.0,
-      "change_pct": 1.04
+      "change": 6000.0,
+      "change_pct": 0.63
     },
     {
       "code": "105560",
       "name": "KB금융",
       "weight": 1.91,
-      "price": 154600.0,
+      "price": 154400.0,
       "prev": 149700.0,
-      "change": 4900.0,
-      "change_pct": 3.27
+      "change": 4700.0,
+      "change_pct": 3.14
     },
     {
       "code": "055550",
@@ -90,10 +90,10 @@
       "code": "086790",
       "name": "하나금융지주",
       "weight": 1.24,
-      "price": 126600.0,
+      "price": 126400.0,
       "prev": 123600.0,
-      "change": 3000.0,
-      "change_pct": 2.43
+      "change": 2800.0,
+      "change_pct": 2.27
     }
   ]
 }
