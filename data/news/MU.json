@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-08T19:42:11+00:00",
+  "updated_at": "2026-12-09T06:38:52+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "The next big trade may have nothing to do with AI",
+      "url": "https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html",
+      "source": "Yahoo Finance",
+      "date": "2026-12-08T20:00:00Z"
+    },
     {
       "title": "Fed interest rate looms, Nvidia valuation check-in, and why investors are rethinking AI trade",
       "url": "https://finance.yahoo.com/video/fed-interest-rate-looms-nvidia-valuation-check-in-and-why-investors-are-rethinking-ai-trade-153032937.html",
@@ -23,46 +29,40 @@
       "date": "2026-12-08T15:06:24Z"
     },
     {
-      "title": "Why Stifel, Bernstein both slashed their Micron price targets",
-      "url": "https://finance.yahoo.com/video/why-stifel-bernstein-both-slashed-their-micron-price-targets-140632104.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-08T14:06:32Z"
+      "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
+      "url": "https://www.tikr.com/blog/qualcomms-handset-revenue-fell-26-now-phones-will-continue-to-collapse-in-2027?ref=yahoofinance&tlnk=yf-261208-4pf25xq8",
+      "source": "TIKR",
+      "date": "2026-12-08T22:50:35Z"
     },
     {
-      "title": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-      "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html",
-      "source": "Yahoo Finance",
-      "date": "2026-12-08T11:03:29Z"
+      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+      "url": "https://www.fool.com/investing/2026/12/08/prediction-this-artificial-intelligence-ai-memory-stock-will-go-parabolic-after-dec-17/",
+      "source": "Motley Fool",
+      "date": "2026-12-08T22:50:01Z"
     },
     {
-      "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+      "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-declines-while-214502840.html",
+      "source": "Zacks",
+      "date": "2026-12-08T21:45:02Z"
+    },
+    {
+      "title": "Nvidia, Micron, SpaceX, Tesla, Charter, Toll Brothers, and More Stocks That Explain Today’s Market",
+      "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "date": "2026-12-08T21:31:00Z"
+    },
+    {
+      "title": "Nvidia stock posts 5th day of losses as Trump defends company, chip sector rebound fades",
       "url": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html",
       "source": "Yahoo Finance",
       "date": "2026-12-08T13:38:34Z"
     },
     {
-      "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pullback-jim-cramer-wanted-micron-184150667.html",
+      "title": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
+      "url": "https://finance.yahoo.com/markets/options/articles/billionaires-quietly-buying-5-ai-204633499.html",
       "source": "Insider Monkey",
-      "date": "2026-12-08T18:41:50Z"
-    },
-    {
-      "title": "Micron Price Target Cut to $1,000 by Stifel",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-price-target-cut-1-183631470.html",
-      "source": "GuruFocus.com",
-      "date": "2026-12-08T18:36:31Z"
-    },
-    {
-      "title": "Micron Trades Near 10x Earnings. At Its Last Two Bottoms, Its P/E Was Lower. Here’s the Dec. 17 Test",
-      "url": "https://www.tikr.com/blog/micron-trades-near-10x-earnings-at-its-last-two-bottoms-its-p-e-was-lower-heres-the-dec-17-test?ref=yahoofinance&tlnk=yf-261208-5mmq4q2q",
-      "source": "TIKR",
-      "date": "2026-12-08T18:35:23Z"
-    },
-    {
-      "title": "The chip shortage is also putting a squeeze on autos, not just tech",
-      "url": "https://finance.yahoo.com/video/the-chip-shortage-is-also-putting-a-squeeze-on-autos-not-just-tech-181447702.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-08T18:14:47Z"
+      "date": "2026-12-08T20:46:33Z"
     }
   ]
 }

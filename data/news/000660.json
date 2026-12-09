@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-08T19:42:10+00:00",
+  "updated_at": "2026-12-09T06:38:51+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
+    {
+      "title": "[단독] 대구 대학서 반도체 배워 SK하이닉스로…대구시·SK 협업안 살펴보니",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42QVRESzI3aXBVNndDYXFLeXVvNVVvYXRhZjJVWkpFV1NHMzJjWEt6ZzBlQnBjVzlRUlJkVVpEbGxOOUhSUnZzQV92VE1GS1pncFR1dDhHcC1INXpiRjl6Nzd3?oc=5",
+      "source": "매일신문",
+      "date": "Tue, 08 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "title": "SK하이닉스 ADR, 127.75달러 마감…미국 나스닥서 2.47% 반등",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VZkxuWktKdmVPdndBNzJleENoczB0ZjJfSTdNR08tMHNwRnRsME5vaXc4NlJkU2UtaTdlYi0zWklLNEdVUXRvX0dObzFvaXRUZHJwbVI1STZvVmF2RlRCYWJwYU81UQ?oc=5",
+      "source": "제민일보",
+      "date": "Tue, 08 Dec 2026 22:59:15 GMT"
+    },
     {
       "title": "번스타인, 삼성전자·SK하이닉스 목표가 대폭 하향",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHZQZXZGMFBQZ014VWU2bWNReVdjX3pKc2lXbi04VnFDaHNLaWhHX2Nxbi1icjZTaEwxdWx2Y25ZVWFQX2t2QUV6bWFabC00MWpJbHQtNjZfZE9wUDMzczBwWDBxSGstR29DdjRMenEtTVlLQXpESWlIZGhXRkN0MWptSkJFUnhu0gGcAUFVX3lxTE1JWmd1S3VlbUJJbFF3VEhvUzdrWTI3Qmg4WmUwYlRIM0owbFBzY3AwWkxjbjhnd0c1YjNFcDAwYmMxRlZMTExNeDJMQm0zbzdLVmxpdDBYYnUyd1dYbllYQXFXTHllNDl5ci1YdERtQjdSNGVJTGlya2U3QWdVQUE3WmFXTEp1NXU4TVFtN0hHcU9tSUtWdG5LcFRnZw?oc=5",
@@ -11,52 +23,28 @@
       "date": "Mon, 07 Dec 2026 23:27:00 GMT"
     },
     {
-      "title": "마이크론 6.8% 급락, 삼성전자·SK하이닉스가 더 걱정되는 이유",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZXpVR0FtLUw4Zi1sb2xHMXRZcy1LTnktbjZEOE9PYW0zWUdFV0xfaHh4Rm1ZNmV0NjNvTnFiYVhaVlFpZ0I2dEt2U0Exd1NyN2NpclBGb3BScDhRYXc?oc=5",
-      "source": "YTN",
-      "date": "Mon, 07 Dec 2026 21:49:00 GMT"
-    },
-    {
-      "title": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtZlJCcWZ0UVZEYXRtU3BQcEhtdkNpYlkwWVZtWEs4SHA4VnJESzZoS2xXMHB2SFJQcDlMSGlDUEwxdExvMDl6QjNJVFkxNnZjRm10MjB0VUE0dw?oc=5",
+      "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdDdQQmU3V0VYV3RJYkt0TDJBd2E1TkxJc3ExSlFYZHEzVDluMTZLWnBtbHQ2NEV6SDItbXdGTjduT3RpVkh2REhaZjI3cGtJVjRuTVczVllnQQ?oc=5",
       "source": "한국경제",
-      "date": "Tue, 08 Dec 2026 00:54:25 GMT"
+      "date": "Tue, 08 Dec 2026 11:00:01 GMT"
     },
     {
-      "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Q3RGT3pYR2xUQzVCZS1kbTRaTDlTcklIWmJ6THctY3FqdUJrMVg3X3RjdGdmSDBuYU1rS1BTV3JUZ2lWMUhNVktMeTdkNUVMQWo5TjZXcjBDT0pyVWRZTXBtQWFRN2x5WEV6dElWa1JGbjgyZFHSAWZBVV95cUxNeWtBSG1TNTBESDlJMTVZWEppOUVmRnlrSUgtclhnWTRDZFctbUJHaW1SR2syR3g2RFlRNHJLaW9IZXNjdHJqcGVlYjd6SHUtUW54NS1laURpRUUyZmtjVDBKUmh4TlE?oc=5",
-      "source": "동아일보",
-      "date": "Mon, 07 Dec 2026 19:30:00 GMT"
+      "title": "부천 대장산단, SK이노베이션·SK하이닉스 R&D센터 건립 본궤도",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZHNmMXRWU0VHM2FZaklRUEtEMnRfWE0xVTBVXzFxNGllM0pUOXdfOGxBTUtIeDFZR29sVVpQbE5DcjFpYURhaGhWWG1XMjhMV3JNT0NGdXAzYnIydlI2RTB2T1VDb000?oc=5",
+      "source": "녹색경제신문",
+      "date": "Wed, 09 Dec 2026 05:58:47 GMT"
     },
     {
-      "title": "[단독] 이재용·최태원 내달 함께 광주행…메가프로젝트 속도",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42ZW9jeUF5SWQ4T00tVEJhenBneFB6QWI1UDZRSGxnakZ6STJ2d0JGbXp2OWdHNGZVODNUdFlvTVBNa1N1aE9YVkVTTXFoNkZNNTVlay1B?oc=5",
-      "source": "매일경제",
-      "date": "Tue, 08 Dec 2026 08:48:09 GMT"
+      "title": "SK이노·하이닉스, 부천에 9만8000㎡ R&D센터 짓는다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XcWJManV5WGVJMU5jU1hiMjA3WVlNNjIzQVdnTDJHMVJmdjR2bVQ1MFlaazhrdWtFUE5GZUZLcHdjNmNOYXdSYzg2STNodkQzTTIzdzJnZnZDdw?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 09 Dec 2026 05:38:59 GMT"
     },
     {
-      "title": "용인교육지원청, SK하이닉스 용인FAB 방문…산학협력",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUYVVXRWdtUTlmeHlqQWl4MGh2bVY2Q0hLVUNaT2RRT0VVb2tRd0FiOW1rMlNQNlphUlh0Ny1LMWVOYW9wNDRURV83X2VVdDZQbjVGanNjek42WU1FUVNYeNIBeEFVX3lxTE5LQVBPODdHQmg0YnRvaFI0SE1lQUlyOWxlNEROY2Q0VzZYRHY3MnZaTnUtZHMzZnB5MEllcUd5SkNYMW9JTEthY2tIWHFFejdNV3hpX0tEX1JUaFlIX3VhbFR0R0JNRy1DVUZBUW1PWThJZWdHVEN6Nw?oc=5",
-      "source": "뉴시스",
-      "date": "Tue, 08 Dec 2026 06:15:34 GMT"
-    },
-    {
-      "title": "SK하이닉스, 협력사 '자금 숨통' 틔운다…저리 대출부터 납품대금 지원까지",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oSFpPUHJzX1VpZXlWWjA4Mzc1a2ptdU81bVZHTlNXTGdoUFhPN1VaM1dKQ1V6Xzc4ZVRNeHVjVEhGR0JpcnNtdGhpNHFmSTRpbzVtYmxVcDVVZw?oc=5",
-      "source": "파이낸셜뉴스",
-      "date": "Tue, 08 Dec 2026 06:23:51 GMT"
-    },
-    {
-      "title": "SK하이닉스, 협력사 수출 보증·납품대금 펀드 지원 확대",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KMVpqaXBGVksxZ211TkRJelQyT19SbHdEWUxTZjVJVk9paTVfajZNMVBzNGFxTlBxQ1ZrOUUyeVZMUi1DdDhxTFEwUjFLWGtSaExmSXRMcEhaVElhUl9IR2tiTThpRjVlRktMT0kydk_SAXRBVV95cUxPaV9XbVZIcFR4VVdjakI2bnQ5QzdPWEEyWHA2RzdvQU1sZnJJanM2eDRaZ1dmRVFuX0lJR2lDOFBteEtVa1M2dEVfdUF4cXpwNzNhaE1xNWRDUFBreGg0X3V0WVdfMzhnZDNjZEl4VEd1SFItUA?oc=5",
-      "source": "IT조선",
-      "date": "Tue, 08 Dec 2026 05:18:54 GMT"
-    },
-    {
-      "title": "[We Do Together] 좋은 기술이 세상에 나올 수 있도록… SK하이닉스가 협력사의 ‘자금 숨통’을 틔우는 법",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gb0V5cnZQWFNnSF9vOVRBOUlHZmkzc3lyckFqRV9sUC0xbzJYTkN5X1hodko5T25mVE8xblgybHJuWThDNlJqQXFGRGdRSU5jdmx4aWFDU1kzZw?oc=5",
-      "source": "SK hynix",
-      "date": "Tue, 08 Dec 2026 00:00:12 GMT"
+      "title": "부천시, 대장산단 입주 'SK이노베이션·하이닉스' 연구센터 허가",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wUS1DWWZpM1NYMjdVZ2p1eHY5N3dEUkNDY05xdFRocnp3RVdHay1LbWtwQTFyd3c0bTVEekJXZVlzNFh0aDJfM2E0YkRQdzdxYThYLQ?oc=5",
+      "source": "뉴스1",
+      "date": "Wed, 09 Dec 2026 00:43:21 GMT"
     },
     {
       "title": "[연금] SK하이닉스 자사주 매입 12월 15일 종료예정... 75% 매입완료, 매일 8천8백억 사는 중",
@@ -65,10 +53,16 @@
       "date": "Tue, 08 Dec 2026 11:18:00 GMT"
     },
     {
-      "title": "中매체 \"SK하이닉스 美공장 계획 철회, 대중국 기술통제 부작용\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WenZfM3YzMnJxTkJPS2dkOFVaYmlES0RjNUFQbFJ5VEFYN2JuNWItSTZYLXRVbDZnYkdzS0poV2hGcXRXbjJ3Z1BiTVFsR1NRd0JzQVVTQW53NzTSAWBBVV95cUxNRzdvZWhObndUV0V2c1AwMjRhWEZvVFAwejlvTXBwUTI3NnAxM19GSm9FMkNSQVZybTY4SFRJb0wzc3NSaUkxVnpRUnNuSXpSeENFX08yX2tmYm5iMTh6b2I?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 08 Dec 2026 01:35:36 GMT"
+      "title": "삼성·SK하이닉스·현대차 등 17곳, 딥테크 스타트업 77곳과 협업",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQ0xnbGRXcE90UHFSSHlIOVdMRjFoM181dmlzR1JOYnpVaGpmMkNLRjI0MDcydDI0MWZFUzFudHNsQ0t0ZUo0RTllejhPRTdFUzJ6R3ZSUUluX05lWVg4QnJFY3ZRV2hUV3fSAW9BVV95cUxOR2RzcFExc0E1Q3M4Y2hWMk5TQXcteUVxTFQyZmludFdBMVNCa2VtV0pHc3dXc29qZXZfQTJfMGdKTW5WdXJSX1pmTUhsdlVEaDJENFJfZlMxaDFLZzUwS1pRR01iZ3hqSDJWYUNWcEk?oc=5",
+      "source": "머니투데이",
+      "date": "Wed, 09 Dec 2026 01:30:00 GMT"
+    },
+    {
+      "title": "SK하이닉스 재직자, 일하며 반도체 공학사 딴다···고려대 세종캠, 학부 계약학과 추진",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43MmpjQkU1OGMzNlV2TVlYLUc5Uk5tVUFYaFB6Rm9Rbmo1SC0tY3dLMGVqS2V3MEhpMl81OWtoODBHbnFPdlh3YlBxemVwaUdMN0V3ekNEdEx2UQ?oc=5",
+      "source": "경향신문",
+      "date": "Wed, 09 Dec 2026 01:00:00 GMT"
     },
     {
       "title": "한기평, SK하이닉스 신용등급 전망 '긍정적' 상향…AI 호황에 실적 급증",
@@ -77,22 +71,28 @@
       "date": "Tue, 08 Dec 2026 04:58:15 GMT"
     },
     {
-      "title": "중국 CXMT HBM3E '수율 40%' 경제성 이미 확보, 삼성전자·SK하이닉스 독과점 수성 쉽지 않다",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wVnM3emJVVzRma3J4cGlvUlFkbTU4d2dVNTdISjV1NjdOcFpxS1JXM2VYQ3VselpJSndob3RpZFVaRUVvLTRTb0VxVXJYUGtoSXVfSFlpZ2RrZ0pwcVdRZWxzdWJzNmszcUNTOFBMU2pFSkU?oc=5",
-      "source": "비즈니스포스트",
-      "date": "Mon, 07 Dec 2026 08:09:59 GMT"
+      "title": "SK하이닉스 300만원 VS 160만원 반도체 전망 극과 극, 무엇을 믿어야 할까",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCbVYybld2Y0o1QWZ2a21iZnVpVkhGSVJmNlpVQUtQYUtCYlNHdEdPZllZT3JOcTRidlYyZ25XQmJObDZJZjU2VG1qUU1Ndk9JRFF5TTBOV2xRcE5HSDFhYzZmS3NURjJuaEpHQ21Bd3rSAXRBVV95cUxOYnZqa0xWdGVQY2lhTDRqNGhSVUw0d01jTGV6N0NVVnZNNVFnVTIyN0F0Y01MU3pxSXlveEZCNHlIRXFzMFBKV1dPeUY5TVp5VkFya3JNZTVjWldpZ2djU25aMDI0VElIUWFHNXVTM0lkVmZMMg?oc=5",
+      "source": "연합인포맥스",
+      "date": "Tue, 08 Dec 2026 23:48:07 GMT"
     },
     {
-      "title": "SK하이닉스, 아마존 차세대 AI 칩 HBM 공급 협상…엔비디아 넘어 고객사 다변화 시동",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dmJ6Z1J3dWxmRjVHaFlqbkhVQkwxVm43VDVoREVjNmUyLWxKMjRnYThiVkQ3UWN4SnhfTG5SOU9iNlZuc1V4Nk4xZ3B1Q3VsQ0dCY1h3OVprc3pWOEdvNEFxeHh0Zw?oc=5",
-      "source": "제민일보",
-      "date": "Tue, 08 Dec 2026 05:21:20 GMT"
+      "title": "SK하이닉스, 中충칭공장 매각설 4개월 만에 부인…\"지분 매각 계획 없어\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41M0JSN2o1YTBxOGlyZzdSdU1LX1ZUclJEY3FsRWRqVjVVb0k3bVRUNWZsSDVYWTBKaWtMZnh3TmRjVjlQTEFUc0pLeXU5Vm1yMUF2bHFUYU9qa2lyQWJtb9IBeEFVX3lxTE0yQlAwWmxfallYamhBTnhWSjRqYmhMU0REYWt3N1oyOVg3emk0bUdZX2NmOEJrcU9jVFlJRjhVVk03Z1N5VmkwT3l3UXEtTmdPVEtlbzl1VW4yRmJ0UUZGay1mT19wbFJQNXVKbVdRLU53NXZsNGktcQ?oc=5",
+      "source": "뉴시스",
+      "date": "Tue, 08 Dec 2026 08:01:32 GMT"
     },
     {
-      "title": "CXMT, HBM3E 양산 추격⋯삼성전자•SK하이닉스, ‘HBM4E’ 초격차 시험대",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PeW9kTTgtNWx1S2FBTjhjdjY0dmFCLU11WFlIZUV3UFZZRENZU09DbVBsUjYzd0lfSE5YMWl3MUkwdVAzNEt2TzhhV1FFeWVQVS0zbjNoTVYtZw?oc=5",
-      "source": "브릿지경제",
-      "date": "Tue, 08 Dec 2026 04:47:00 GMT"
+      "title": "SK하이닉스 \"中충칭공장 지분 매각 계획 없어\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4ZkNUclQtZkR4UkRVU2tqa1dwQVROaGNFQW1Lbnd6azI5LTc2SEprQVBjbW1uVFVac1FvbzVTbzJlbTVaU0EwMXRCbkJXOTdpUUZMM0NJVm8xZ1JXWlRjLU84eXVkSWRWNG1BLXkyMGs?oc=5",
+      "source": "연합인포맥스",
+      "date": "Tue, 08 Dec 2026 07:48:48 GMT"
+    },
+    {
+      "title": "SK하이닉스 “中 충칭법인 지분 매각 계획 없어”",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52V1h2YjJRNEh0blhsblJMX2g1UEFMdzhpWTNlbngtTWhEYkpXT2o0V01Gc05mQ0NhbUt4N0J4MVoxYS1OcjJFLW5iSE5xMlI5RnVVQnk1Rm1yZVBENWZ5eFd3TE1sNkluMGFLNEFTOG_SAXRBVV95cUxQOFNxbTFYVzI1NmtUWEh0Sk1uLUJoQlhOekt5VWZJY01DVnBIRlNLTUVEQVhXaUJKT0tDUEZacm04TUw2U3htVFgwa25XRXdIRHp0RFZrYWg2eDg1aVlVUFJPLUt1ZTdGTWctZWxVZERibDV2cQ?oc=5",
+      "source": "IT조선",
+      "date": "Tue, 08 Dec 2026 08:10:19 GMT"
     }
   ]
 }
