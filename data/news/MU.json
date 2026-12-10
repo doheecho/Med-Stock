@@ -1,68 +1,68 @@
 {
-  "updated_at": "2026-12-09T22:42:37+00:00",
+  "updated_at": "2026-12-10T10:19:33+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
     {
-      "title": "Micron stock surges as lockup for stock repurchases expires",
-      "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html",
-      "source": "Yahoo Finance",
-      "date": "2026-12-09T16:06:51Z"
+      "title": "More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories",
+      "url": "https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR",
+      "source": "Stocktwits",
+      "date": "2026-12-10T09:13:58Z"
     },
     {
-      "title": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-      "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-09T15:40:05Z"
+      "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html",
+      "source": "Zacks",
+      "date": "2026-12-10T05:25:00Z"
     },
     {
-      "title": "Dow Jones Futures: Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+      "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
+      "source": "Investing.com",
+      "date": "2026-12-10T05:05:54Z"
+    },
+    {
+      "title": "Take-Two Interactive and Sprouts Farmers have been highlighted as Zacks Bull and Bear of the Day",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-sprouts-farmers-highlighted-045900481.html",
+      "source": "Zacks",
+      "date": "2026-12-10T04:59:00Z"
+    },
+    {
+      "title": "Asia stocks rise as tech shares rebound; Fed’s hawkish outlook in focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-tech-shares-042127472.html",
+      "source": "Investing.com",
+      "date": "2026-12-10T04:21:27Z"
+    },
+    {
+      "title": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
       "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
       "source": "Investor's Business Daily",
-      "date": "2026-12-09T22:37:56Z"
+      "date": "2026-12-10T04:08:54Z"
     },
     {
-      "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/",
+      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+      "url": "https://www.fool.com/investing/2026/12/09/3-ai-stocks-to-buy-with-usd1-000-right-now-before-2027-arrives/",
       "source": "Motley Fool",
-      "date": "2026-12-09T22:09:41Z"
+      "date": "2026-12-10T01:02:02Z"
     },
     {
-      "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-nasdaq-gains-as-micron-soars-11-despite-fed-s-warning-of-more-rate-hikes/",
-      "source": "Motley Fool",
-      "date": "2026-12-09T22:01:02Z"
+      "title": "Micron Technology (MU) Soars Ahead of This Multi-Billion-Dollar Move",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-soars-ahead-003331084.html",
+      "source": "Insider Monkey",
+      "date": "2026-12-10T00:33:31Z"
     },
     {
-      "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
-      "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?siteid=yhoof2&yptr=yahoo",
-      "source": "Barrons.com",
-      "date": "2026-12-09T21:39:00Z"
-    },
-    {
-      "title": "US Equity Markets Mixed After Federal Reserve Raises Interest Rates",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-federal-213541390.html",
-      "source": "MT Newswires",
-      "date": "2026-12-09T21:35:41Z"
-    },
-    {
-      "title": "Sandisk Sees Data Center at “Probably 60% of the Market” Within Two Years. Phones Matter Less and Less",
-      "url": "https://www.tikr.com/blog/sandisk-sees-data-center-at-probably-60-of-the-market-within-two-years-phones-matter-less-and-less?ref=yahoofinance&tlnk=yf-261209-3xpxf65m",
+      "title": "Opinion: Sandisk Is 68% Below Its High. 8x Fiscal 2028 Earnings Would Take It Back to $292",
+      "url": "https://www.tikr.com/blog/opinion-sandisk-is-65-below-its-high-8x-fiscal-2028-earnings-would-take-it-back-to-292?ref=yahoofinance&tlnk=yf-261209-x3wcmfr7",
       "source": "TIKR",
-      "date": "2026-12-09T21:20:23Z"
+      "date": "2026-12-10T00:06:08Z"
     },
     {
-      "title": "3 AI Stocks With Revenue Growth Over 20%",
-      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-revenue-growth-201419788.html",
-      "source": "Simply Wall St.",
-      "date": "2026-12-09T20:14:19Z"
-    },
-    {
-      "title": "Opinion: Sandisk Is “Already Baking in Pretty Close to the Worst Case,” per Mark Newman. It’s at 2.9x Earnings",
-      "url": "https://www.tikr.com/blog/sandisk-stock-bernstein-worst-case-forward-earnings?ref=yahoofinance&tlnk=yf-261209-2vjg6wp7",
+      "title": "Micron, Sandisk or Western Digital? Only One Memory Stock Gets My Money Through 2027",
+      "url": "https://www.tikr.com/blog/micron-sandisk-or-western-digital-only-one-memory-stock-gets-my-money-through-2027?ref=yahoofinance&tlnk=yf-261209-37mg9h6q",
       "source": "TIKR",
-      "date": "2026-12-09T19:50:48Z"
+      "date": "2026-12-09T23:45:59Z"
     }
   ]
 }
