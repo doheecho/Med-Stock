@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:19:27+00:00",
+  "updated_at": "2026-12-10T20:45:50+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2959048.0,
@@ -36,6 +36,15 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "삼성",
+      "date": "2026-12-09",
+      "target": 2200000,
+      "prev_target": 3000000,
+      "chg": -26.67,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
     {
       "firm": "미래에셋",
       "date": "2026-12-02",

@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-10T10:20:10+00:00",
+  "updated_at": "2026-12-10T20:46:24+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "base_index": "KRX 반도체",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "constituents": [
     {
       "code": "005930",
       "name": "삼성전자",
       "weight": 19.1,
-      "price": 186300.0,
+      "price": 186700.0,
       "prev": 182400.0,
-      "change": 3900.0,
-      "change_pct": 2.14
+      "change": 4300.0,
+      "change_pct": 2.36
     },
     {
       "code": "000660",
@@ -27,46 +27,46 @@
       "code": "042700",
       "name": "한미반도체",
       "weight": 11.4,
-      "price": 169200.0,
+      "price": 169300.0,
       "prev": 170600.0,
-      "change": -1400.0,
-      "change_pct": -0.82
+      "change": -1300.0,
+      "change_pct": -0.76
     },
     {
       "code": "036930",
       "name": "주성엔지니어링",
       "weight": 7.44,
-      "price": 150700.0,
+      "price": 151600.0,
       "prev": 150500.0,
-      "change": 200.0,
-      "change_pct": 0.13
+      "change": 1100.0,
+      "change_pct": 0.73
     },
     {
       "code": "222800",
       "name": "심텍",
       "weight": 4.24,
-      "price": 105700.0,
+      "price": 106000.0,
       "prev": 103700.0,
-      "change": 2000.0,
-      "change_pct": 1.93
+      "change": 2300.0,
+      "change_pct": 2.22
     },
     {
       "code": "403870",
       "name": "HPSP",
       "weight": 4.17,
-      "price": 41000.0,
+      "price": 40850.0,
       "prev": 40150.0,
-      "change": 850.0,
-      "change_pct": 2.12
+      "change": 700.0,
+      "change_pct": 1.74
     },
     {
       "code": "058470",
       "name": "리노공업",
       "weight": 4.11,
-      "price": 53800.0,
+      "price": 54300.0,
       "prev": 52000.0,
-      "change": 1800.0,
-      "change_pct": 3.46
+      "change": 2300.0,
+      "change_pct": 4.42
     },
     {
       "code": "039030",
@@ -81,19 +81,19 @@
       "code": "000990",
       "name": "DB하이텍",
       "weight": 3.7,
-      "price": 79800.0,
+      "price": 79900.0,
       "prev": 76600.0,
-      "change": 3200.0,
-      "change_pct": 4.18
+      "change": 3300.0,
+      "change_pct": 4.31
     },
     {
       "code": "240810",
       "name": "원익IPS",
       "weight": 3.69,
-      "price": 70800.0,
+      "price": 70600.0,
       "prev": 70400.0,
-      "change": 400.0,
-      "change_pct": 0.57
+      "change": 200.0,
+      "change_pct": 0.28
     }
   ]
 }

@@ -1,15 +1,9 @@
 {
-  "updated_at": "2026-12-10T10:19:32+00:00",
+  "updated_at": "2026-12-10T20:45:54+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
-    {
-      "title": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVHdPZndkeE9McWtMazhDRk9pbUVIZGhPZ1BJUVFDdDdmZXVVdVdoQm5NcTFnY2dxb3YxTzM1VEFYZzJ5VzVUYXFKVDVYY05qQlpYVVdoeV9uTGtUbGRJWUhBeEExa05iM1VONm5UVlJmcjJ50gF0QVVfeXFMUFJLOFh0LURKeWtUN2hOZjgtVzdHMjRfZjd6XzlMc1ZkTFZWRmp6Z3ZiWFIwTVhTemdzQ2VOdC1YZkZQMUtKZHB1S253b1NDWVF3N3BvaktyV0RMT3Q0dXFCUkFoWVplRUdKWEFFT1hmU2xkRWc?oc=5",
-      "source": "MBC 뉴스",
-      "date": "Wed, 09 Dec 2026 00:45:12 GMT"
-    },
     {
       "title": "삼성전자 19조 빅딜 소식에…3분 만에 상한가 찍은 '이 회사' [종목+]",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhRS11LXNuZEIxQ1ZPM3Y1S3ZteDFaMl9ZVUJ4TS1VcjJOQk9La0pobEhyNWJ1SjMteU5tWFY2V1VVZkVjMGhlbDZvRnduNC13RjlPY2NtdlZPUQ?oc=5",
@@ -17,58 +11,52 @@
       "date": "Wed, 09 Dec 2026 21:30:04 GMT"
     },
     {
-      "title": "삼성전자 ‘갤럭시 Z폴드8’, 소비자 평가서 ‘아이폰 듀오’ 앞서",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hdWZES3FXSmJ5YXI3S2JCYUVLSjZ6NVdkUUxkMDVnNGptVWJZNW5tdE1HcjgzWklqT3gtRFNoTDk0QmlUMHliVWhnWmM3c0poTXc2a0hpM1ZVQQ?oc=5",
-      "source": "경향신문",
-      "date": "Thu, 10 Dec 2026 06:48:00 GMT"
+      "title": "'19조 빅딜' 삼성전자-모덱서스 M&A…무산되면 위약금만 7000억",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wTnVPcldLQ2hfTGhXdmRaajJXM1JUOHBmM2ZkU1I5bmN1MU5EREcwUU9fUG5IZ21QSVVzMTlialIyN1BTNHQ4NkFON0RPekZ4eDVVODJPc3VRMHNod2NrTXNtYkFGekdhR2xVMdIBckFVX3lxTE9MVVJKQmxadjFkNUtQcTdVRHoxZEREY2ZpaEhQc0NCWDBrZVJ6NllrMDBHQk5kZjFpcEhBQjVCT01yNkhmV3JyQzFHZmJuVW5ZY3k2NzlEVFFTcVdwZUFsNlRIUkE5d1BpcFp2VHdVZFh4QQ?oc=5",
+      "source": "머니투데이",
+      "date": "Thu, 10 Dec 2026 06:47:34 GMT"
     },
     {
-      "title": "삼성전자 ‘갤럭시Z 폴드8’ 이용자 평가서 애플 앞서",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAwT1JLcXU0LXdwX3NzdzZOVnNkb2RrTnZHT1lUb0JjUFpVTVp4QWR1YkFqb05PLVNGLTU0bUExR1paaEY1eFJiZzY1cnZUVHJh?oc=5",
-      "source": "문화일보",
-      "date": "Thu, 10 Dec 2026 03:07:15 GMT"
+      "title": "삼성전자, 美 모덱서스 19조 원에 인수‥AI 냉각 기술 확보",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XVHdPZndkeE9McWtMazhDRk9pbUVIZGhPZ1BJUVFDdDdmZXVVdVdoQm5NcTFnY2dxb3YxTzM1VEFYZzJ5VzVUYXFKVDVYY05qQlpYVVdoeV9uTGtUbGRJWUhBeEExa05iM1VONm5UVlJmcjJ50gF0QVVfeXFMUFJLOFh0LURKeWtUN2hOZjgtVzdHMjRfZjd6XzlMc1ZkTFZWRmp6Z3ZiWFIwTVhTemdzQ2VOdC1YZkZQMUtKZHB1S253b1NDWVF3N3BvaktyV0RMT3Q0dXFCUkFoWVplRUdKWEFFT1hmU2xkRWc?oc=5",
+      "source": "MBC 뉴스",
+      "date": "Wed, 09 Dec 2026 00:45:12 GMT"
     },
     {
-      "title": "아이폰 사용자도, 아이폰 듀오보다 갤폴드8 손 들었다",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWF6TUdjaUFxR2hlbjBhdHVRZEdaOGw0WjRPU0RaZk5MQlVJRE13LUc5UlVxc1RkY2liSWVSRlhFRDY5cFZRZTc5X1FlSWxQUVBybWxKZ2lxejMzaUxwM2tpaUJUOXVIX0w2eHU3eWxvaUxHejJLZ2Y2Zl9WUk1MWDBoMA?oc=5",
-      "source": "조선일보",
-      "date": "Thu, 10 Dec 2026 01:55:09 GMT"
+      "title": "'두분기 연속 적자' 삼성전자 DX, 19조 들여 모덱서스 인수한 이유는",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBucHhIZlFNa0VkRmlWX2dDcTM1Y3hQejVQRGFhZjZFblkwNU1qeTdSRm1MQUVZaUdycEhFc2pEQUtjcU1KM3JVSm5LbTNTTkZYcGRlOFc3aXcyMzBRaVBNQ2tkRGNxQWhNbURHRzBRdjI?oc=5",
+      "source": "연합인포맥스",
+      "date": "Wed, 09 Dec 2026 04:52:00 GMT"
     },
     {
-      "title": "파운드리 시장 역대 최대…더 벌어지는 삼성전자·TSMC 격차",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aQzhJa21kZmo4Qk9hXzY1bVE0R19kSWs1UWNRSGFULW5UUFdfa2xnN2JZZE9YT0xwN2xzMUY3akdVV0NYOVZUNFR1dmM4dlZ4VHNSRm1YX3NDemhfLWlZNERlMVdJWGR2ajk2Sl9iWk50SjA?oc=5",
-      "source": "마켓인",
-      "date": "Thu, 10 Dec 2026 09:45:39 GMT"
+      "title": "삼성전자, 휴머노이드 2030년에 3천대 투입…빈 부품 공급망 누가 채우나",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xeDVPR19MVGd5YlgwZVdMZHl3R0RIbkxROUpXMnF5alJyYzVkcnd5bDRRTG9mcFd3SUo4SGIwbjljTzZaNHF0dy1MTEE0NnBmWG1QSjU1dGdjYl9qcV92RU5pZG5VTDB2MHc?oc=5",
+      "source": "중기이코노미",
+      "date": "Thu, 10 Dec 2026 05:00:00 GMT"
     },
     {
-      "title": "전세계 파운드리 매출 14%↑…삼성·TSMC 격차 68.6%p로 확대",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hdGxIdjM0Um5MYUNLUEpfLVBfVE5GVDl2RVZsNFA3Y3lmbFJCOVpPVWpJZklUX19zRmlVX2dqV3JBNlcxOVRBSXdVSnBlNThmTHF2TWR6aXNTeEnSAWBBVV95cUxOSnotNVB1VWFzdkxVc1RSZUpVczhQVEtLc3hxLThoQjN1Y0prTTByVVRvcVdoUjJpR2hiUFZfLUNmT2RhZXdHUnMzSDhZcnFIbHdjN0lWTktndG0tM3BSbV8?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 10 Dec 2026 07:30:16 GMT"
-    },
-    {
-      "title": "삼성전자 파운드리, 매출 늘었지만 점유율 뒷걸음… 中 SMIC와 0.3%p 차이",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlg1R1pGbFNsTlVqUVJHS1ZubTEzVTFfOUFUbnZCMzcySUdxVnRhLXVTR2ZzZl9mRW9iTWxFQmRrVWk3V1Y1dlI2S3VpbDJaSXl0d2EyVjhvOURTQjVGekJpN1Y0OEVTTG9qODRyb0xGbDhPc0JrYnQxU1NLczlzanNB0gGWAUFVX3lxTE1la3JwSHZQdVdSWnhrYkJwcGxsNVppaFZoNU00bzMyOUEtakptWHFOc0JFTUdmbkNqbkplZXpCdTktU1NQR0wxbnFjaUJVcnRkOW10SGh4VVp3SHhWd00yZzNfdzRnR3RQSHJROWFlVWpZZXEzQldsdXFTTHBlVUNXTkhGR0pUb20wb2tBUlJ5V1ZWOWpnUQ?oc=5",
-      "source": "Chosunbiz",
-      "date": "Thu, 10 Dec 2026 07:55:00 GMT"
-    },
-    {
-      "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HRWhrQWV5WTVqMkpnTkdyMERvdEJUY1hvNDA5N0RKcFNfdl92UERwWERvaFpzZnE4a0VheTdQdDBGTW1sa19Tbm14aXlsQQ?oc=5",
-      "source": "전자신문",
-      "date": "Thu, 10 Dec 2026 07:26:09 GMT"
-    },
-    {
-      "title": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VmZNQjMzNzdHQVM3MHNJd0NhU3FoR3VSZUdzZzR6SzFub3VFX0xTeWg3aEdCMW9BUGQ2VG9BRjRleXVkMzdCTzQ2c2JjRTZkVjZvSzZnUnhiQQ?oc=5",
+      "title": "[단독] 삼성 휴머노이드 참전에…로봇 협력사 쟁탈전 가열",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSmU2UkVWMnFkd0F1MFRXMS10RXk1VVN3N0JUUmpFQTFKY3MtNlZBd05kbE1VTU9MamlCUWo0dGljdXJfTlMtblFfZ1JlQ2lTZmRWN1dmaXpCQQ?oc=5",
       "source": "한국경제",
-      "date": "Thu, 10 Dec 2026 02:20:08 GMT"
+      "date": "Tue, 08 Dec 2026 09:03:48 GMT"
     },
     {
-      "title": "美반도체주 강세에 삼전 2.4%·SK하닉 3.1% 상승 마감(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbjkxclo5bjgyVU1mYmFIR3hmbEVNOFJaZWJ1N1BBZzI5ejBqS1U5UG9uMTB3UWliLXNweUpJWU1YdGRiRFhpU2tacnFGd3AyRU1TRlBlUDEzSlnSAWBBVV95cUxOWDlZOEtWNEhEZFk0YkZMZXVmWllXXzJYei05S0pfR2k2b3ItRS1oZGIwSFVTd1JKWGRxWFhLbkw0aDBWaDFESmRFdVlmUHhMTjU5UjBtZ2RYcUJreUh1eVU?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 10 Dec 2026 06:55:36 GMT"
+      "title": "삼성 휴머노이드 예고에 로봇주 '들썩'…\"급등주 추격은 자제해야\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwaGZxWGN0eVZZSEczWVhKN1VTVkloT1o4STd2QnRGMktGaHdvOWNRUC0tR1BSTmlkOG9BTC1OZWpTM3B0a0xUd3BnejRHRC1KYkhNRnZjb0JoVzlYNi1iSdIBeEFVX3lxTFBrRXhGZF9kLWpxNkRrMXZFWmRVYmJjZjYyeV9QX2RSaTRvUnhxTXpTTHQ1QS1hWnEtUmw3dURxak92ZXhKbDBTRUlNd3ZJVWVpMmt2UzNpd1UySC1oTkxJLXp3TktvUDhLTmhHY0xReEVFMXdzWlVvag?oc=5",
+      "source": "뉴시스",
+      "date": "Thu, 10 Dec 2026 16:15:00 GMT"
+    },
+    {
+      "title": "역대급 실적에도 삼성전자 주가가 맥 못추는 이유는?",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZWNUOE8xYjBfRHZ6WVhQQk5sZ2x0cHdXZURfRTF3RHp2WndQUmQ2WGhHbGFqQl84czF2bE0zcDFIbk5xTWQ4MkZ1T2FrVGtuUG1tUUVESWVlT21mRWRvc1RlSHdvYUt5TFNidjBLRmREbndzT3hrd1N1bm13QWZ5YVBrcWFZdw?oc=5",
+      "source": "조선일보",
+      "date": "Thu, 10 Dec 2026 18:00:00 GMT"
+    },
+    {
+      "title": "AP값 치솟자… 삼성 엑시노스 '귀한 몸'",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fblpMMzEyMlQyemhhb3lPbmUwd3VSQk0yLUJTdUFGSEFISFM4bHdwX0szNnFkX3pBUW8xdUFsZ2VKcWFqTUxuamE3dEIzRV92TnY0Y2tVSzMtLUV4UmpOdEptN1hkOFVFTmhOWtIBckFVX3lxTE1uVEJmeURHVmF1RnVHUVI2RmUzR01wMnljYjJ5aXR4TDhER1NxaEtkMkU3Z3MxaUF2ZzVZS0dHaTdreFA4bzFpVVpjTExjd0pzLXlaTTBKU0s2dFB6T3lkWXhiR29DLTIwWWs4NmsxdnJWUQ?oc=5",
+      "source": "머니투데이",
+      "date": "Thu, 10 Dec 2026 18:42:00 GMT"
     },
     {
       "title": "로봇이 위험지역 순찰하고 협소공간 용접…삼성전자, 피지컬AI 서비스 실증",
@@ -77,22 +65,34 @@
       "date": "Wed, 09 Dec 2026 06:37:00 GMT"
     },
     {
-      "title": "\"연준 금리 얼마야?\"…삼성전자 AI 안경에 물어보니",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zUXppbVFyOXpwMktPaFVHamxTUmQ2R0F3VlE1MFB4akx5eXJCN2dkeGttdU5Dc3oyaFFRWFhKVVdyaE9mMHVGZkxRTFF0OUo1eHcxTEFrTGwzaC04UXpjc2hHdU9WbjF4NVRxWjhoQjc?oc=5",
-      "source": "연합인포맥스",
-      "date": "Wed, 09 Dec 2026 04:31:00 GMT"
-    },
-    {
-      "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 효과에 28%대 급등",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSzhjQ04yWG9pUXNvXy1MOGM1bjhHTHJsNlpYS1FTcnU0V1U1NXVWUzlwUkFQd3Y4WEROM21FaWRLQnh1QmRhcnExRkQxekdtemJZTDV6WU1fTk5xVUQ2b3FVazY3Q2t3bnFWdlFqNG1qUnR0ZlRqQUZ3c0JxNVo1cXVkLUZzRWYt0gGcAUFVX3lxTFBUR0NUX1ZjRGlSN0tYYmk4QTZaOXJEaDRlYjBLdllTVHNUQnZ0cUpYUEk4R0pROVpxZWdBYm9qQnBJdEx0RHRJUnQ5ZlItbXU3VEZfakpVR1VGQVUxaEJvX19IXzE4cUMyczlVLTJRQTh1TGl4aGEyS1ZUQlE0R1l5dzR5NWJhbkRWQUJRNmdhTERNWXBiejFiVUFrUQ?oc=5",
-      "source": "Chosunbiz",
-      "date": "Thu, 10 Dec 2026 00:37:00 GMT"
-    },
-    {
-      "title": "\"책 내용 요약해서 갤럭시Z로 보내줘\"…'삼성 AI 안경' 써보니",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRFU4OWFtR1BTMVNvMmNVNG9ZaGlSOFY2a1NkYUVSYVpBU29MZ2wwckliUmtvZ0NxTWFORGhVLS05a2VvRzgxUHpHRVRoeElsUzBTZV9wWHZsQQ?oc=5",
+      "title": "초고수들, 오전에 반도체 엇갈린 선택… 삼성전자 이틀째 사고, SK하이닉스 '팔자' 선회",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VmZNQjMzNzdHQVM3MHNJd0NhU3FoR3VSZUdzZzR6SzFub3VFX0xTeWg3aEdCMW9BUGQ2VG9BRjRleXVkMzdCTzQ2c2JjRTZkVjZvSzZnUnhiQQ?oc=5",
       "source": "한국경제",
-      "date": "Wed, 09 Dec 2026 00:24:26 GMT"
+      "date": "Thu, 10 Dec 2026 02:20:08 GMT"
+    },
+    {
+      "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HRWhrQWV5WTVqMkpnTkdyMERvdEJUY1hvNDA5N0RKcFNfdl92UERwWERvaFpzZnE4a0VheTdQdDBGTW1sa19Tbm14aXlsQQ?oc=5",
+      "source": "전자신문",
+      "date": "Thu, 10 Dec 2026 07:26:09 GMT"
+    },
+    {
+      "title": "삼성전자 AI 빅딜…SK하이닉스는 글로벌 CVC로 전략적 투자",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JZzRPREtrUFNnSWpqY3RVaUdBQXNzcTZhMklfUnZlQkptUVVneUVRMFBjT2F5blZmOENrb01qTzU4NXd1aFRRRUxMRkg5Z2Q3TmRBTnlIRVhia1ZOTkdKRHd5NjlkQ3dWTlp3Y01ycTY?oc=5",
+      "source": "연합인포맥스",
+      "date": "Thu, 10 Dec 2026 05:09:55 GMT"
+    },
+    {
+      "title": "전세계 파운드리 매출 14%↑…삼성·TSMC 격차 68.6%p로 확대",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hdGxIdjM0Um5MYUNLUEpfLVBfVE5GVDl2RVZsNFA3Y3lmbFJCOVpPVWpJZklUX19zRmlVX2dqV3JBNlcxOVRBSXdVSnBlNThmTHF2TWR6aXNTeEnSAWBBVV95cUxOSnotNVB1VWFzdkxVc1RSZUpVczhQVEtLc3hxLThoQjN1Y0prTTByVVRvcVdoUjJpR2hiUFZfLUNmT2RhZXdHUnMzSDhZcnFIbHdjN0lWTktndG0tM3BSbV8?oc=5",
+      "source": "연합뉴스",
+      "date": "Thu, 10 Dec 2026 07:30:16 GMT"
+    },
+    {
+      "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9EaDRiRDRQQndXYTVuYWtQTU9vSld4SHJ0M2dTSXVDRGcxeGtzb3JuakJyU1g3eGVqUmpGZ3k5RnZFQk0wUlE?oc=5",
+      "source": "Daum",
+      "date": "Thu, 10 Dec 2026 05:33:44 GMT"
     }
   ]
 }

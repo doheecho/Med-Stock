@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:19:24+00:00",
+  "updated_at": "2026-12-10T20:45:48+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 462857.0,
@@ -36,6 +36,15 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "삼성",
+      "date": "2026-12-09",
+      "target": 360000,
+      "prev_target": 400000,
+      "chg": -10.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
     {
       "firm": "다올투자",
       "date": "2026-12-07",
