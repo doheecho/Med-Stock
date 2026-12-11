@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:31:35+00:00",
+  "updated_at": "2026-12-11T21:53:23+00:00",
   "source": "yfinance",
   "target_high": 3000.0,
   "target_low": 361.0,
@@ -8,7 +8,7 @@
   "num_analysts": 45,
   "opinion": "strong_buy",
   "opinion_score": 1.3674,
-  "current_price": 709.77,
+  "current_price": 756.75,
   "analyst_targets": [
     {
       "firm": "최고",

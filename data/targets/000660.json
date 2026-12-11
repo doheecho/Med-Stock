@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:31:33+00:00",
+  "updated_at": "2026-12-11T21:53:21+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2920952.0,
@@ -161,15 +161,6 @@
       "chg": 0.0,
       "opinion": "매수",
       "prev_opinion": "매수"
-    },
-    {
-      "firm": "DS투자",
-      "date": "2026-11-10",
-      "target": 2640000,
-      "prev_target": 2640000,
-      "chg": 0.0,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     }
   ],
   "ticker": "000660",

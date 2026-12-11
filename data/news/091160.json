@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:31:41+00:00",
+  "updated_at": "2026-12-11T21:53:29+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -59,16 +59,16 @@
       "date": "Tue, 10 Feb 2026 08:00:00 GMT"
     },
     {
-      "title": "[ETF 열전] 'AI 공포' 일주일 만에 반전…반도체 소부장 32% 질주",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MGNJNGpwNG1zOTVwbGJHNTVSVDdwQ0VHZVBJRHBJYjVBOEp2cVVMX1Q5dnRTdzdVVUtVRk5oU1JtY3pDOXZTNG1GUFhWV0w5Q1lkYVNfaVd5OF9MbTZRcl9YVmZmRjhYTFpHX1d6OA?oc=5",
-      "source": "뉴스웍스",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "[단독] \"결국 삼전·하닉\"…KODEX AI 반도체 ETF 대수술 나선다",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSkFsZzBSbTJ5N0hiRUxfWlBwMnFIczJZU01TRHF4RjJxSWlCSS1uRTZJY1FnUUVpMVc1aXVEeEM4dXVyT250enRLQWNnMmRMVmxudmgwOFZ6QQ?oc=5",
       "source": "한국경제",
       "date": "Thu, 07 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "[ETF 열전] 'AI 공포' 일주일 만에 반전…반도체 소부장 32% 질주",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MGNJNGpwNG1zOTVwbGJHNTVSVDdwQ0VHZVBJRHBJYjVBOEp2cVVMX1Q5dnRTdzdVVUtVRk5oU1JtY3pDOXZTNG1GUFhWV0w5Q1lkYVNfaVd5OF9MbTZRcl9YVmZmRjhYTFpHX1d6OA?oc=5",
+      "source": "뉴스웍스",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "'반도체·월배당' 둘 다 잡는 'KODEX반도체타겟위클리커버드콜' 출시",
