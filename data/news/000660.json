@@ -1,9 +1,57 @@
 {
-  "updated_at": "2026-12-10T20:45:55+00:00",
+  "updated_at": "2026-12-11T00:32:47+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
+    {
+      "title": "[단독]‘日 독점’ 반도체 유리병…SK하이닉스가 국산화",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PY0YtNUwzWGxWb0l4WWt2eFFYVnkwQnIySVdmbElqSWV2cXJOYWNzWEI2TDFoM3I0WDVLa29mMWQtRGtkTGVLdDlkUTlWSkhUSnfSAVNBVV95cUxQT0V1ZXpyTnlOVTc3dk1TWVQtSzlHYWpoQmIwNW1rZm1tMG8yTTktb0FObGxVb2FrQ29EMkp2WlJldHh1c0lRTk04NzFqMTRiTmtzSQ?oc=5",
+      "source": "서울경제",
+      "date": "Thu, 10 Dec 2026 08:47:38 GMT"
+    },
+    {
+      "title": "반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWmF2UXozalJFQ211T0FkanNrMHZ3N0lHbGl6RWJ5TFJoZ0ltbmpOc21IYkpHZWctQzJxMDlCOHU0V0I0a2l6N1pGTjRrZ3NGclZuOXJkanVGSW1x?oc=5",
+      "source": "뉴스핌",
+      "date": "Thu, 10 Dec 2026 01:23:00 GMT"
+    },
+    {
+      "title": "KB證 \"美 장비 규제에 中 메모리 증설 차질…삼성·하이닉스 수혜\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YdTZ1Vy13STRhRk92S21QcDFzWG9jelhhMzBKX1RremxVNWxOREQwSEttT0JzZGNtVlh1X0lCWndYeHNaSk1URjJEMkZnNmx5YjFuTGJJLU16VnJUanVZdk1fVG9MMXZtNnJxLVVGa2M?oc=5",
+      "source": "연합인포맥스",
+      "date": "Thu, 10 Dec 2026 23:07:29 GMT"
+    },
+    {
+      "title": "[특징주] AI 인프라 투자 우려에 반도체주 급락⋯삼성전자 4%↓·SK하이닉스 6%↓",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YQk5kM0VoeWhnbERObXZ1R0JNdjNXdF9aRG9QX3o1YzNNYTVBRThhRnpWOTltd3JxSnFBS0NBNmkxUnM3X3o5clhpYW5rSUhrejVmTWpSbEp3dw?oc=5",
+      "source": "브릿지경제",
+      "date": "Fri, 11 Dec 2026 00:22:00 GMT"
+    },
+    {
+      "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HRWhrQWV5WTVqMkpnTkdyMERvdEJUY1hvNDA5N0RKcFNfdl92UERwWERvaFpzZnE4a0VheTdQdDBGTW1sa19Tbm14aXlsQQ?oc=5",
+      "source": "전자신문",
+      "date": "Thu, 10 Dec 2026 07:26:09 GMT"
+    },
+    {
+      "title": "코스피 장초반 3.95% 급락, 삼성전자 4.82%·SK하이닉스 6.31% '와르르'",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSVDRsS05LeTlmbkRNY3Rrc1VTVnhOVmdYczVjLWJ5c2Y2LWJvMmU2S180a0txdllpVXJucVZrSThaaHpWQ2t0OU5GdjZ3d0kzYngyclYxdUV5cEh6enlQX0lpUVJZLV9UdWpDdW9B?oc=5",
+      "source": "국제뉴스",
+      "date": "Fri, 11 Dec 2026 00:05:33 GMT"
+    },
+    {
+      "title": "[속보] 코스피 급락에 '매도 사이드카' 발동",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81Y0tiNVh3c3VQSHpEZkhkYWVidnhiNzhjTzkxbmtrb043X2gzNXhvYUhYZnc4Q1AxbW5OLVc3ZDBqUFBCSnVXa3RkbHRnczNraXpqeks5eG5fOVBK?oc=5",
+      "source": "뉴스핌",
+      "date": "Fri, 11 Dec 2026 00:08:00 GMT"
+    },
+    {
+      "title": "SK하이닉스, 자기주식 처분 결정...주식매수선택권 행사로 최대 3만1,019주·약 27억7,000만 원 규모",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wdmFkYTRKeFRCanhMQ1JRelNIUU1JTWtZOUk0Sy1EUGFrenc0WlE0XzdUWml6aDRoR0ZFZFpGUnM1T0w2SzMwMkQ3ZXQtZThTdTROU1BjU0JnMVBHZHNhVHY0UGltRVg4QkhNZ01PQ0ZzRE0?oc=5",
+      "source": "Investing.com 한국어",
+      "date": "Thu, 10 Dec 2026 09:31:00 GMT"
+    },
     {
       "title": "SK하이닉스, 말레이시아에 범용 메모리 패키징 거점 구축한다",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IM2F0Y0NaVFU2bTBOcUs4QXltQWZzY2xaR3ozZDVTS2ZNby1vTGk2NW44dlVvaXpJemJ3VVQ0Zkx2VlY1UnA4aV8yS3g2bnhBaF9EbjQ5cnRQbzDSAWBBVV95cUxPRHlPand2MVRQcm9CeWNUaVhKbEg5cXRaWVFXNnBvaWR4XzlOUnJZbFAtWXNXUXBuc2xBYnl5ajM1Tmt6a2FQNDM5dXgtZU52Q0UtZmVWWldtangxUlZRaW8?oc=5",
@@ -17,28 +65,10 @@
       "date": "Thu, 10 Dec 2026 07:49:00 GMT"
     },
     {
-      "title": "SK하이닉스, 말레이시아에 대규모 후공정 거점 짓는다",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kY3BGd0I1bGZfdDhoRk4yVkpabmZ2bXNrVnNZamNraDliVlgzeHZaRl82Z0N3NFZZMFB2aGhRcy1JU0ZCQU01N212blcyZ01zUzJzUzMyM05CdHlCY3hDSnhHNlRXQQ?oc=5",
-      "source": "디일렉",
-      "date": "Wed, 09 Dec 2026 14:34:39 GMT"
-    },
-    {
-      "title": "반도체 겨울 오나…\"2029년 SK하이닉스 이익 91% 급감할 수도\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KWmF2UXozalJFQ211T0FkanNrMHZ3N0lHbGl6RWJ5TFJoZ0ltbmpOc21IYkpHZWctQzJxMDlCOHU0V0I0a2l6N1pGTjRrZ3NGclZuOXJkanVGSW1x?oc=5",
-      "source": "뉴스핌",
-      "date": "Thu, 10 Dec 2026 01:23:00 GMT"
-    },
-    {
-      "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdDdQQmU3V0VYV3RJYkt0TDJBd2E1TkxJc3ExSlFYZHEzVDluMTZLWnBtbHQ2NEV6SDItbXdGTjduT3RpVkh2REhaZjI3cGtJVjRuTVczVllnQQ?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 08 Dec 2026 11:00:01 GMT"
-    },
-    {
-      "title": "삼전닉스 목표주가 줄하향…2028년 공급 확대 경고",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9raEttQXNxc044c01jeHJrSHhqQ2hKUXA0QXZkSTd2U0dSc25ydjhTdzhieEgzMk5wUkp2RmNyMlhSQkNVMUZWZ2RlUHJ1WXM?oc=5",
-      "source": "딜사이트",
-      "date": "Wed, 09 Dec 2026 03:42:53 GMT"
+      "title": "SK하이닉스, 말레이시아에 반도체 후공정 팹 조성",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oajh2NFdLN2xWSFpadk81NnRnNENHX1VFOWdiU2U4cnZac2t1UFpFVnM2OFRSTUxZRzZVaVo2SktueE1pN0tRTHBlVjVjcnpJSTFHbzlpUlJ4Zw?oc=5",
+      "source": "경향신문",
+      "date": "Thu, 10 Dec 2026 10:12:00 GMT"
     },
     {
       "title": "삼전·하이닉스 목표주가 줄하향...2027년 증시 반전 가능성은? [몇층이세요]",
@@ -47,52 +77,22 @@
       "date": "Thu, 10 Dec 2026 06:57:00 GMT"
     },
     {
+      "title": "'44만전자·270만닉스' 간다더니…새 보고서에 개미들 '술렁' [분석+]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XdDdQQmU3V0VYV3RJYkt0TDJBd2E1TkxJc3ExSlFYZHEzVDluMTZLWnBtbHQ2NEV6SDItbXdGTjduT3RpVkh2REhaZjI3cGtJVjRuTVczVllnQQ?oc=5",
+      "source": "한국경제",
+      "date": "Tue, 08 Dec 2026 11:00:01 GMT"
+    },
+    {
+      "title": "\"삼전닉스 여윳돈 363조… 배당 늘릴 유인책 필요\"",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92ZFo1U0tnNlVwQUg4OWhxSS1GeWhjcmpnRXFFdFlsNlhWVE1Ca3hhVUVtQmJ4UUN6WENNbmZHUUNMN0IwcThxc0tHTlRMaUFOU0dvbg?oc=5",
+      "source": "매일경제",
+      "date": "Thu, 10 Dec 2026 08:38:40 GMT"
+    },
+    {
       "title": "SK하이닉스, 日도쿄대서 첫 테크세미나…韓日 첨단기술교류 확대",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5cHNBZEROUTRDM0JGTDduQkNZVkRreW9UclpiZHlCRlFGSDctUnVpZTJ1b3pmMXBYdGNCXzBjNUJ6eEcxaGdYbkdWUjE0ekF0aHc?oc=5",
       "source": "매일경제 마켓",
       "date": "Thu, 10 Dec 2026 04:25:20 GMT"
-    },
-    {
-      "title": "SK하이닉스, 日도쿄대서 첫 기술 세미나…일본 학계와 교류 확대",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoS0ZwNnVLWlhLeExiTTRQcDdYaG9wWjAzR0hVdFVwVHVndmR2SlA3YlVQbXVTYTNQWV9qeUFfWWh6cVVOOFNzc2x4dWhZclFISDBfVEwyWllxWlo3S1RqaDlVeGRwSWM?oc=5",
-      "source": "연합뉴스TV",
-      "date": "Thu, 10 Dec 2026 04:46:00 GMT"
-    },
-    {
-      "title": "SK하이닉스, 한일 반도체 협력 학계로 확장..도쿄대서 첫 세미나",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4OHBkb2pWc0d5N19zMHRvLV82aW5XNVJGTF80VnpCbXZ6RkNoOWZpYWV1Ql9DWTc5SGxnUVphMy13UU1uVVk1TE1pTngtTHRzOEE?oc=5",
-      "source": "한국정경신문",
-      "date": "Thu, 10 Dec 2026 06:31:33 GMT"
-    },
-    {
-      "title": "삼성·SK하이닉스 700조 벌면 뭐하나…기업에 갇힌 돈",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYy01aHVRWTFCYzVyWTRMNV9Db2NMTDBmWnV2T0t4UFV2NkE4a3lRd1VEVWNPZDllVVRpXzYtWXNkbFlqLXMwLXRWcW1fUXluVnhkZFFTSWgyLUZuZ00tWnN2ZWNZWVVhSHZB0gFwQVVfeXFMTllLVFg5cVN4XzRvMDh0Tm1qbjZ2Ym5YVTZxM3lMbndOa3hPZFZMVG5OWDM3eVgwTkxldWdBZjRJeTl4cTYxTVlEQnRoRU5NWWNrblMyQmVlZ3RqN3BQdEdoTVlZdjktdUc0Q1ROOWpVZA?oc=5",
-      "source": "머니투데이",
-      "date": "Thu, 10 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "title": "코스피 5,351선 탈환…삼성전자·SK하이닉스 급등에 반도체주 랠리",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hMVdjaWlvYW8yUkNNUG1hbkQ1MEplcFRVRV9hazFvTHNtdGNOZ25yS2tmZVBhR1JZaG1qaVZHcXo5NnVjeklfY2VnUkhiZDBqV2U1bUxVdkkza1ljNU5FdHZhVWhQZw?oc=5",
-      "source": "제민일보",
-      "date": "Thu, 10 Dec 2026 07:44:44 GMT"
-    },
-    {
-      "title": "코스피, 반도체주 강세에 1.7% 반등…삼성전자 2%·SK하이닉스 3%↑",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HRWhrQWV5WTVqMkpnTkdyMERvdEJUY1hvNDA5N0RKcFNfdl92UERwWERvaFpzZnE4a0VheTdQdDBGTW1sa19Tbm14aXlsQQ?oc=5",
-      "source": "전자신문",
-      "date": "Thu, 10 Dec 2026 07:26:09 GMT"
-    },
-    {
-      "title": "미 연준 금리 인상에도 코스피 3% 상승 출발‥삼성전자 4%↑·SK하이닉스 5%↑",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JWXd4MEJjWUVCRWdYYXVyaGdaMDdVUHZFRUFfU2RVTUpublJuYS0welhzUTMxQmRpazdMLXUxWkc4dkhVRWNtdmktXzFoUnIwanBid0VWU3FIdnNNX3JnMHVPa2xSX2NybzlVQlVUZDVYUTVJ0gF0QVVfeXFMUFAxeFdLRDNVcm5rMWJjSlI2NUdGZW9yNXZaQkZENVFOd1dRZFZmNjhJRm56c3lRQkZ5U004OGtENkZBQVlmOE81TWRyTlJVNUdQZU1tSXVMNnZBUmk0blB6R055N3hDZi1JUGZFRk5FZTRNRzg?oc=5",
-      "source": "MBC 뉴스",
-      "date": "Thu, 10 Dec 2026 00:23:55 GMT"
-    },
-    {
-      "title": "李대통령, 청주 먹자골목 깜짝 방문…SK하이닉스 직원들과 '셀카'",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HUExjeWs3RkJoU1VZSnBER0FEbHBrOEJKZnJyc0JNR3IxTVd3MU9SdVhVTlk4UGZoYlU2NGRESjBnRmxoSXg3YWNNVEtZU0hlWGJScE9jQk1Ld2h4WkJ1QtIBeEFVX3lxTE53MUc4RVhKQm9oLUprYWpqTk9mVldaR0o2azJDWENjUHBuRHZZQ3NJMlZadG5fMU50M1FfVm1xOTM1d2RGUkZRc2FxTXBvLUhFNzBnWWpEMmVHRXpwSEtMeHZTQmFla1c1UGJfd1cxZ2VRQkJxb1NMNQ?oc=5",
-      "source": "뉴시스",
-      "date": "Thu, 10 Dec 2026 11:15:32 GMT"
     }
   ]
 }

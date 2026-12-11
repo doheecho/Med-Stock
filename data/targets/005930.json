@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-10T20:45:48+00:00",
+  "updated_at": "2026-12-11T00:32:38+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
-  "target_avg": 462857.0,
-  "target_high": 532286,
-  "target_low": 393428,
+  "target_avg": 460952.0,
+  "target_high": 530095,
+  "target_low": 391809,
   "approx_band": true,
   "opinion": "매수",
   "opinion_score": 4.0,
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "analyst_targets": [
     {
       "firm": "야후 상단",
@@ -18,8 +18,8 @@
     },
     {
       "firm": "컨센서스 평균",
-      "target": 462857,
-      "date": "2026-12-09",
+      "target": 460952,
+      "date": "2026-12-10",
       "url": "https://finance.naver.com/item/coinfo.naver?code=005930"
     },
     {
