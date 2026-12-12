@@ -1,9 +1,39 @@
 {
-  "updated_at": "2026-12-12T00:44:51+00:00",
+  "updated_at": "2026-12-12T11:49:25+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "Citi Cut Its Lam Research Target to $335 From $435. It Still Sees 88% Upside",
+      "url": "https://www.tikr.com/blog/citi-cut-its-lam-research-target-to-335-from-435-it-still-sees-88-upside?ref=yahoofinance&tlnk=yf-261212-j384mh9f",
+      "source": "TIKR",
+      "date": "2026-12-12T11:14:04Z"
+    },
+    {
+      "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
+      "url": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/",
+      "source": "Motley Fool",
+      "date": "2026-12-12T06:20:02Z"
+    },
+    {
+      "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
+      "url": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
+      "source": "TIKR",
+      "date": "2026-12-12T04:19:33Z"
+    },
+    {
+      "title": "Investing.com’s stocks to watch in the week ahead: December 14–18, 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investing-com-stocks-watch-week-033415943.html",
+      "source": "Investing.com",
+      "date": "2026-12-12T03:34:15Z"
+    },
+    {
+      "title": "Review & Preview: Baby Bounce",
+      "url": "https://www.barrons.com/articles/stocks-today-review-preview-f3a87f46?siteid=yhoof2&yptr=yahoo",
+      "source": "Barrons.com",
+      "date": "2026-12-12T00:55:00Z"
+    },
     {
       "title": "Micron Is Down 36% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by the End of 2027.",
       "url": "https://www.fool.com/investing/2026/12/11/micron-is-down-36-from-its-high-history-suggests-a-5000-investment-now-will-be-worth-this-much-by-the-end-of-2027/",
@@ -33,36 +63,6 @@
       "url": "https://www.tikr.com/blog/barclays-288-target-says-sandisks-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261211-pxmc7j9f",
       "source": "TIKR",
       "date": "2026-12-11T22:10:14Z"
-    },
-    {
-      "title": "Stocks to Watch Recap: Nvidia, GameStop, RH, Stellantis",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/stocks-to-watch-nvidia-gamestop-stellantis-31rr3GrY9pCcvDCyU7oQ?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "date": "2026-12-11T21:35:16Z"
-    },
-    {
-      "title": "Investors seek balm in tech earnings after bruising week",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-seek-balm-tech-earnings-101012779.html",
-      "source": "Reuters",
-      "date": "2026-12-11T21:29:55Z"
-    },
-    {
-      "title": "Stocks Are Mixed Despite Crude Oil's Collapse: Stock Market Today",
-      "url": "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today",
-      "source": "Kiplinger",
-      "date": "2026-12-11T21:14:28Z"
-    },
-    {
-      "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early",
-      "url": "https://www.tikr.com/blog/samsung-reportedly-lifted-q4-dram-contract-prices-about-20-bernsteins-memory-peak-call-looks-early?ref=yahoofinance&tlnk=yf-261211-qrf84c6f",
-      "source": "TIKR",
-      "date": "2026-12-11T20:21:21Z"
-    },
-    {
-      "title": "Where Will Micron Stock Be in 3 Years?",
-      "url": "https://www.fool.com/investing/2026/12/11/where-will-micron-stock-be-in-3-years/",
-      "source": "Motley Fool",
-      "date": "2026-12-11T20:02:01Z"
     }
   ]
 }

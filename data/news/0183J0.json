@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:44:52+00:00",
+  "updated_at": "2026-12-12T11:49:26+00:00",
   "ticker": "0183J0",
   "name": "TIGER 미국우주테크",
   "market": "KRX",
@@ -41,16 +41,16 @@
       "date": "Fri, 26 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "‘대장주’ 스페이스X 변동성에 휘청이는 우주항공 ETF...한 달 수익률 -30%",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUy0wVHItdGhqZmxhaUFHVlJEWkRMVlRtZFJSVjBZNFlMVXItRlVjaVhaNWNKVVpKdEhWNjRGNEtQRzZ3Z0FDSTJLQVRpZ01mWVJnczV0T0FVd3VON1M1ZU91MFc1enRsUU44aTlUalJzQUNzZC1tenk2bkpMNThTRw?oc=5",
-      "source": "조선일보",
-      "date": "Thu, 25 Jun 2026 07:00:00 GMT"
-    },
-    {
       "title": "스페이스X 기껏 담았더니…美우주ETF 한달새 8000억 썰물",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QdGY0X0VFWUx0Q3VfWFRlTE9ocEY1LVhGaWdmelh3XzI1cXJhSHJMWEIzUlNhM0R3Mk93TllIVkJwUU8xanNXTGdQZlNkcTd0d3M4cWVSN3RXQQ?oc=5",
       "source": "파이낸셜뉴스",
       "date": "Tue, 21 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "‘대장주’ 스페이스X 변동성에 휘청이는 우주항공 ETF...한 달 수익률 -30%",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUy0wVHItdGhqZmxhaUFHVlJEWkRMVlRtZFJSVjBZNFlMVXItRlVjaVhaNWNKVVpKdEhWNjRGNEtQRzZ3Z0FDSTJLQVRpZ01mWVJnczV0T0FVd3VON1M1ZU91MFc1enRsUU44aTlUalJzQUNzZC1tenk2bkpMNThTRw?oc=5",
+      "source": "조선일보",
+      "date": "Thu, 25 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "스페이스X, ‘그록’으로 재평가…우주ETF도 출렁",
@@ -71,12 +71,6 @@
       "date": "Wed, 24 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "규제 풀리고, 달 화물 운송 … 우주ETF 주가 20%대 '쑥'",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcmFodzJ5WThWTVNIeXpGUTFXT0ZHYVlNc1pCXzRvbmM2UTd1QS14UjhGVkl2R1A0NUV3aU8wM0JUNW15NERqMGg4aDVqRWswOWc?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Sun, 15 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "+10% vs -12% '극과 극'…우주 ETF 수익률 벌어진 이유",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOREZsLTVrM3hLUklTYjcxY1A4UWl0YWNXSVZzdUdyOUpZRmVmbVQ4WDRSaWdwbXV1YTRNY3J6ZV9fcTF5N2p1MFUtRENxSjBCdFNuR3dnRFZjOXdEdUlLU1VEQTN1RHpxR1lqTW9qR3kyTTUwOERCaXN6MzJLbU5iTQ?oc=5",
       "source": "이데일리",
@@ -89,9 +83,15 @@
       "date": "Sun, 28 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "스페이스X 열기 식자, 우주ETF 6000억 이탈",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90aTctX1lUeWd0T3hIYy1ZbEhVTVhlU2pDX2NKUEhnY1JyMm8xcFczNFE3SXFHN0cwbFpGYmtNNlUtUFotZEE2N21VaEdmS0tLeEp0eG1KNDNFSUZyYnpzMl8wWlpheXZy0gFuQVVfeXFMTXhwZXBha1dTb0ZVTzNRYlBjdEFLR2lNb3o4V0prT3ZlWjFjR0xzeVROZTNoRWgwX092Ym1GeHhLLXJyTDhfYXBtWC1BNVJWZllzM1NpYV9YOG9yTWNGQ2FFTTZqSmlucXpXNk1ZQnc?oc=5",
-      "source": "머니투데이",
+      "title": "규제 풀리고, 달 화물 운송 … 우주ETF 주가 20%대 '쑥'",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TcmFodzJ5WThWTVNIeXpGUTFXT0ZHYVlNc1pCXzRvbmM2UTd1QS14UjhGVkl2R1A0NUV3aU8wM0JUNW15NERqMGg4aDVqRWswOWc?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Sun, 15 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "스페이스X 급락에 우주 ETF '휘청'… 월가는 장기 성장 낙관",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Cd2tFTjVSR1M3alNSMW11aXl3RlpwbkdPVXhiNFhjTEZlNkp5djJCdXBnOHp4UVQyOUdJWGNCQjN3bGNxS3RUSmpiYTgzMGVsMEdlLURGcXFYTF9mOWVWMkprQ2dtVEFmUVkycFo5bVI2LVJvNVE?oc=5",
+      "source": "인포스탁데일리",
       "date": "Tue, 14 Jul 2026 07:00:00 GMT"
     }
   ]

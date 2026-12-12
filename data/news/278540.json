@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:44:55+00:00",
+  "updated_at": "2026-12-12T11:49:29+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "market": "KRX",
@@ -47,12 +47,6 @@
       "date": "Tue, 24 Dec 2019 08:00:00 GMT"
     },
     {
-      "title": "국장엔 없어서…코스피 3배 ETF 美증시서 산다",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RWlJkUUc1NE9tTUVRSThTWTNhU2Qzb0dvOVBpbWZVdVQ0c1ZqR3MyMHQzRkNDWU5jWVNMQzdyQTlWRko5blA5bUpKQ0huY1ZE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Wed, 20 Nov 2024 08:00:00 GMT"
-    },
-    {
       "title": "삼성자산운용, '핫 종목 편입 코덱스ETF 7선' 발표",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MTnc2ZEd3Zm1CajRETU4yeDRVOG03UGNUZU5Pdk1LRi1KRlF0U3hBUU9hUVpVWFQ1VWJVQk9OTVF4TGs1UWhCZFJqYVNwdXlsNS1ESFotT0g1QXFPWTZZMEpTMlpLMW1NOVJ3?oc=5",
       "source": "뉴스저널리즘",
@@ -71,6 +65,12 @@
       "date": "Sun, 10 May 2026 07:00:00 GMT"
     },
     {
+      "title": "국장엔 없어서…코스피 3배 ETF 美증시서 산다",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RWlJkUUc1NE9tTUVRSThTWTNhU2Qzb0dvOVBpbWZVdVQ0c1ZqR3MyMHQzRkNDWU5jWVNMQzdyQTlWRko5blA5bUpKQ0huY1ZE?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Wed, 20 Nov 2024 08:00:00 GMT"
+    },
+    {
       "title": "'KODEX 미국S&P500TR ETF' 순자산 5000억원 넘었다",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdG9zd3daZVlKUWlFUHFuMzAtWlAzSkUyUlJFS0RGS20wU2dfWUxYaVhYMGItYmhSUXBCd0dSNzl2b0xNS3p2MDNNRUR2ZzI3Uk1ibjJiYnZDTW5BTHdQelUySU1UazNhOTRjVk9WcnhfejktWTRqaV9tdnZOdTBWT0Fn?oc=5",
       "source": "아시아경제",
@@ -83,16 +83,16 @@
       "date": "Mon, 02 Jun 2025 07:00:00 GMT"
     },
     {
-      "title": "코스피 7000선 근접 속 변동성 재점화…개인 곱버스에 6454억 베팅",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PSl9nclk4djhmb0ZfaEcwNktXZ2prdGhUVHFWSHRPZi1SYi0xaG5hMkQyblcwbUxZMGtVal9IQnNMaF9GTnFKSmVrbHFjZ1htLXpiVlVucXZ3UzFFN1RXWW9NUUw?oc=5",
-      "source": "베타뉴스",
-      "date": "Fri, 01 May 2026 07:00:00 GMT"
-    },
-    {
       "title": "[11월 ETF 결산] ㊦ 개인 순매수 1~9위 모두 하락···기관은 곱버스 담았다",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyakZPVmF5REdRZElFTktHRFgtc3VCbkdVM1FJdUcyUEl5c1pubHZwbDdaT2JUNWowZGlNb2RrSjllUXFsSWFTNU5TNmgwcEYwdVdLQlY4UHB3MEgxejVESUZPQ0RoQnBqMjF3NGFRcVJGWW_SAXdBVV95cUxQdHpxZFZ6QmU5ZFRWMzFvNHVMTXdRelRqYmRaNUI5V1QxUElFUkZhZnRvM1hUZ1NVeFJXd1Fwb0xMcWhjQko2akZoMjhoM0FPWlFPUXFoSE4wclFBeGdtbEpjdEF4Z1Z3eHhDMGxzODdVX2RDVUJFbw?oc=5",
       "source": "여성경제신문",
       "date": "Wed, 02 Dec 2026 23:00:00 GMT"
+    },
+    {
+      "title": "코스피 7000선 근접 속 변동성 재점화…개인 곱버스에 6454억 베팅",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PSl9nclk4djhmb0ZfaEcwNktXZ2prdGhUVHFWSHRPZi1SYi0xaG5hMkQyblcwbUxZMGtVal9IQnNMaF9GTnFKSmVrbHFjZ1htLXpiVlVucXZ3UzFFN1RXWW9NUUw?oc=5",
+      "source": "베타뉴스",
+      "date": "Fri, 01 May 2026 07:00:00 GMT"
     }
   ]
 }

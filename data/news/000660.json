@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-12T00:44:50+00:00",
+  "updated_at": "2026-12-12T11:49:24+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
     {
-      "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JNWV1d18zMDI0RW11aU5lcVdwR1U4X1Vsb04zMDF2UTduWDdTdkhYc1pFQ1J2XzVTNlNuSVowd0RCTk5HY3dPeHkzS0ZjNHgyaU1MM1NlVWJGbGZ4cTZaQVJpTFIyUk9ObFU5Qzhtem1TZw?oc=5",
-      "source": "한겨레",
-      "date": "Fri, 11 Dec 2026 12:21:00 GMT"
+      "title": "코스피 4% 급락해 개장 7분만에 매도 사이드카…SK하이닉스 6.7% 하락",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LbGhtMVVCbUhILXNYVGh1Um42WDZTT0VoVDB1VHRxUW9CVnMxQm1IQTcwM2tOTENyVnRwUm1qNTZtM1FHTUxCLTRHa2tKQQ?oc=5",
+      "source": "전자신문",
+      "date": "Fri, 11 Dec 2026 00:42:40 GMT"
     },
     {
       "title": "삼성 3900억 투자한 기술 빼돌려 SK하이닉스 납품 시도…반도체업계 '술렁'",
@@ -17,39 +17,45 @@
       "date": "Fri, 11 Dec 2026 02:37:06 GMT"
     },
     {
-      "title": "삼성 반도체 기술 빼낸 로펌 대표, 中 진출까지 노렸다",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85Y1REWkFsQks0OEdrcjNvT3ByYUtGYnhWVldhTUJaSHNYRlc2NGJYMHY5cmtWcEJiLW1nSDB1OGEzNndiaXRZRVJCNFJGVlhaZWJmWk9RNUs0N3NC?oc=5",
+      "title": "강남 르메르디앙 부지 점찍은 SK하이닉스, 이번 달에 매매계약 체결 - SPI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53M2djZGtOQ3VrQS1zVlMwSWN5OV9WaVRDYVRDVk0ycHBuRE5MekpMbUd0TzE1X2ExemRiZmlzMkQyZUw0UkYyMnNmOGVkcFljVW1BeHRWZEpXUTg?oc=5",
+      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
+      "date": "Wed, 09 Dec 2026 23:07:49 GMT"
+    },
+    {
+      "title": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYUQ3VnFRUDVDaC1fZW85eDZpM19qMkZFZHBSVW45dGtIXy1yMURUX2s3ZTU1R0FVd3FwSUxtNlotYkJ1Yk5fREZLblpHNVVJSWhQQXFBVDhYUjBM?oc=5",
       "source": "뉴스핌",
-      "date": "Fri, 11 Dec 2026 02:22:00 GMT"
+      "date": "Fri, 11 Dec 2026 01:01:00 GMT"
     },
     {
-      "title": "삼성 반도체 기술 빼돌려 SK하이닉스 납품 시도…대륙아주 前대표 구속기소",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16dDUxa2dxdTlsNkYwNTdNVVdWOXl2QmVYOElUMFFoc2FoOVpyVkxEaEtJWVV6X3BCaU1ISVRXdDkwV3JxNjFfUmFOTHZWSjducXBWR25HLUtabzlINVU3Ug?oc=5",
-      "source": "아시아경제",
-      "date": "Fri, 11 Dec 2026 02:07:48 GMT"
+      "title": "中 밖으로 눈 돌리는 반도체 기업들…인텔·SK하닉이 주목한 이곳?",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iSjNjbUtzUm9wVjNpZ0M0dkFIQmVzMVA4VFRVM2VXZl9QY2drNzVOSUlfYWhsakoyYzdiXzZ2SHVSVk9yOXJOS1J3Sm1oV2ZtMi1CZXpveF8ydnVzbXRz?oc=5",
+      "source": "조세일보",
+      "date": "Fri, 11 Dec 2026 23:00:00 GMT"
     },
     {
-      "title": "오라클·마이크론 실적 주간, AI 반도체 바닥을 가를 숫자 4개… 하이닉스 −59% 자리에서 제가 먼저 볼 것",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclJfTHFYU2lHOEVZWUJuS1ExMXE3TG5uY0hIUUJhejlTUDFJNmxodkd5WG5lZW8tdXBxNTBtdmpJMlo0TmlFdS14TXhUUklsOTNmZThDX3hjQkc2NGlPVElqd3pjb1dYMUVvTDAxX2R2Z3NlVE9WN3pPVXZSR3ZLOThONzZRYkxsS3NCencwQkNpUFZM?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "date": "Sat, 12 Dec 2026 00:32:00 GMT"
+      "title": "미국도, 중국도 아니었다…메모리 수요 폭발에 SK하닉 '결단'",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TS1lEZHV4MHpvT1NzeU5IR1J4RUxLT1RFYnllbFVLNENHQnpITWY0STJlS2N4QTJ3VFR6LXJfampTc0pUemVOdjN5UEFwNjZOM1hTWUpCSDZsUQ?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 10 Dec 2026 09:24:38 GMT"
     },
     {
-      "title": "SK하이닉스, 자기주식 처분 결정...주식매수선택권 행사로 최대 3만1,019주·약 27억7,000만 원 규모",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wdmFkYTRKeFRCanhMQ1JRelNIUU1JTWtZOUk0Sy1EUGFrenc0WlE0XzdUWml6aDRoR0ZFZFpGUnM1T0w2SzMwMkQ3ZXQtZThTdTROU1BjU0JnMVBHZHNhVHY0UGltRVg4QkhNZ01PQ0ZzRE0?oc=5",
-      "source": "Investing.com 한국어",
-      "date": "Thu, 10 Dec 2026 09:31:00 GMT"
+      "title": "‘7만전자’ 외쳤던 전문가, 이젠 ‘4만전자’?…직접 밝힌 이유가",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfcUZEdUNyV0ZvQVIwaEtwaThnQ2VOSnZFRkRNNFAzb05QRm9zRDI2M09vLVVkN1lVVWU5Z19hWGVwb1JpRWZJZzNMd1FDQkJJVHdQcWtQNEZTcEZTNDNuNTNtaXg1eDhIT2xTeFlJWDNBLVE?oc=5",
+      "source": "마켓인",
+      "date": "Fri, 11 Dec 2026 12:31:49 GMT"
     },
     {
-      "title": "\"3억 투자금 날리고 사흘간 울었다\"…'삼전닉스' 손절 말린 이유",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUtnZDYyVWZLaEpGZ2k3UEp4anVtd1VnSGZsT1g5Tlk3U0t5cWxyd2pDY1BJaTRacDZ0b1dKYUtJZUU3WHJENFgtS3Q3bUNtOHA5VXlTelF2a0JpbVNEbDJnQ21xYmJVVlY3WXNidzJDT29rTlcwU3ZNcGxIazQxNw?oc=5",
-      "source": "이데일리",
-      "date": "Thu, 10 Dec 2026 09:57:51 GMT"
+      "title": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5",
+      "source": "뉴스핌",
+      "date": "Fri, 11 Dec 2026 07:01:00 GMT"
     },
     {
       "title": "삼전닉스 시총 장중 100조 증발…반도체 수출 244% 늘었는데 이달 상승분 다 반납",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GNE9NS2lOV1lrSTRhSlJjdE5DZ3laSXJhcWEta3VHaDAxUE50V29kako2TmdTVmVkRTBQZ0hyMHM2c3dVbUItek1tdkpVX3cyeFE?oc=5",
-      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KZFdOQmNwSHdmZDg3d1JPMGxCdXloY1I5SlQ2TUZiZFNIUTZaRUg0XzQtVXJlei1LNjc2dDY3ZW1JMjkwdUlpb24yQlU0R1VQT0E?oc=5",
+      "source": "매일경제",
       "date": "Fri, 11 Dec 2026 01:00:36 GMT"
     },
     {
@@ -59,40 +65,34 @@
       "date": "Fri, 11 Dec 2026 11:07:39 GMT"
     },
     {
-      "title": "SK하이닉스, 말레이시아 후공정 기지 신설…국내 증설 맞춰 공급망 재편",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iajN1OVdHMzhyUkllVlJoeFBIMmk5c0RqOVZwcXVRWnZmVmE5dnVFNVdzenItdEVrbWZjZ3pGb0d6dTlxQklVZElaVElfZ3phaXBGeDFjTTFOWUs2bEdUSHkwTkNzdzhw?oc=5",
-      "source": "녹색경제신문",
-      "date": "Fri, 11 Dec 2026 05:07:29 GMT"
+      "title": "\"3억 투자금 날리고 사흘간 울었다\"…'삼전닉스' 손절 말린 이유",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOUtnZDYyVWZLaEpGZ2k3UEp4anVtd1VnSGZsT1g5Tlk3U0t5cWxyd2pDY1BJaTRacDZ0b1dKYUtJZUU3WHJENFgtS3Q3bUNtOHA5VXlTelF2a0JpbVNEbDJnQ21xYmJVVlY3WXNidzJDT29rTlcwU3ZNcGxIazQxNw?oc=5",
+      "source": "이데일리",
+      "date": "Thu, 10 Dec 2026 09:57:51 GMT"
     },
     {
-      "title": "HBM은 韓·美, 범용은 동남아…삼전닉스, 메모리 생산지도 다시 그린다",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PQzJJbW9RZS11WE1yUDRxb180a3ZyeWNucDRsYzZqRk1uZnhTQmJ0a3ZDU21iNHFsU1YzWXZ1b0hHOVduaXNJekpZNEhzTHZGSUh2ajdpbldXNVE?oc=5",
-      "source": "에너지경제신문",
-      "date": "Fri, 11 Dec 2026 01:49:43 GMT"
+      "title": "SK하이닉스, 자기주식 처분 결정...주식매수선택권 행사로 최대 3만1,019주·약 27억7,000만 원 규모",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wdmFkYTRKeFRCanhMQ1JRelNIUU1JTWtZOUk0Sy1EUGFrenc0WlE0XzdUWml6aDRoR0ZFZFpGUnM1T0w2SzMwMkQ3ZXQtZThTdTROU1BjU0JnMVBHZHNhVHY0UGltRVg4QkhNZ01PQ0ZzRE0?oc=5",
+      "source": "Investing.com 한국어",
+      "date": "Thu, 10 Dec 2026 09:31:00 GMT"
     },
     {
-      "title": "HBM 넘는 반도체 호황…SK하이닉스, 범용 메모리 공장도 말레이에 건설",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVYUQ3VnFRUDVDaC1fZW85eDZpM19qMkZFZHBSVW45dGtIXy1yMURUX2s3ZTU1R0FVd3FwSUxtNlotYkJ1Yk5fREZLblpHNVVJSWhQQXFBVDhYUjBM?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 11 Dec 2026 01:01:00 GMT"
+      "title": "中 굴기에도 HBM은 여전히 삼성·SK…'양산 격차' 뚜렷",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51bmxpa3JWYVUxeldXQXVmRi1Db1pWZlY0U0dCb1JieXdRazkxUkNmbHMyaFpPRTlFSkM1MGFHNmhUREVkbkE?oc=5",
+      "source": "Daum",
+      "date": "Fri, 11 Dec 2026 02:42:56 GMT"
     },
     {
-      "title": "강남 르메르디앙 부지 점찍은 SK하이닉스, 이번 달에 매매계약 체결 - SPI",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53M2djZGtOQ3VrQS1zVlMwSWN5OV9WaVRDYVRDVk0ycHBuRE5MekpMbUd0TzE1X2ExemRiZmlzMkQyZUw0UkYyMnNmOGVkcFljVW1BeHRWZEpXUTg?oc=5",
-      "source": "SPI - 상업용 부동산 콘텐츠 & 데이터 애널리틱스",
-      "date": "Wed, 09 Dec 2026 23:07:49 GMT"
+      "title": "SK하이닉스·삼성전자 2조 폭탄 매도한 외국인! 대형주 던지면서 몰래 사들인 종목은? (12.11)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbHd0c1M4b3d4MWpQalc4Rk5jeWhzQW1xU0JPaFJnSThNSDdnMURmeGVPcmR0RkhlZFNwX0JYZ0MwRkk5WVRTbG0yZkVtSVp2aVdacHJWb1UtUUx6ZGR5NkprNEljaTZWQkV3Y1lmTHNoZzZmaVZMTTNHSlVrVmlHYzlpazBJbXVBQ0E?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "date": "Fri, 11 Dec 2026 10:32:00 GMT"
     },
     {
-      "title": "[ETF 시황] ETF도 직격탄…SK하이닉스 레버리지 16%↓",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JRnJ1NElCX3I1dXliU3M4MF8zYlZHWS1nN2NWaTVDWjFtWEVnbHUxeGcwSW42MG5VdG5yalZCR0U4NkxFbVFrUE9BdEc1Y3lvRXV0eHgxWWp6eTl1?oc=5",
-      "source": "뉴스핌",
-      "date": "Fri, 11 Dec 2026 07:01:00 GMT"
-    },
-    {
-      "title": "삼성전자·SK하이닉스 특별배당에…KODEX 커버드콜 ETF 분배율 2% 돌파",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Qa2FjdGhWV052Y2pNY3IwQXYydXA0TFc5SE5qa2tQMnFRRndiNTF5RGVHQXZlUThvc3huODJ6a0dpN1puQURHdmVSTXF0SmdRNlIta00ybmY4dw?oc=5",
-      "source": "브릿지경제",
-      "date": "Fri, 11 Dec 2026 00:37:00 GMT"
+      "title": "SK하이닉스, 말레이시아에 대규모 후공정 거점 짓는다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kY3BGd0I1bGZfdDhoRk4yVkpabmZ2bXNrVnNZamNraDliVlgzeHZaRl82Z0N3NFZZMFB2aGhRcy1JU0ZCQU01N212blcyZ01zUzJzUzMyM05CdHlCY3hDSnhHNlRXQQ?oc=5",
+      "source": "디일렉",
+      "date": "Wed, 09 Dec 2026 14:34:39 GMT"
     }
   ]
 }

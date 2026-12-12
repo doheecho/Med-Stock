@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:44:42+00:00",
+  "updated_at": "2026-12-12T11:49:15+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 460952.0,
@@ -11,28 +11,10 @@
   "as_of": "2026-12-10",
   "analyst_targets": [
     {
-      "firm": "야후 상단",
-      "target": 690000,
-      "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
-      "src": "yahoo"
-    },
-    {
       "firm": "컨센서스 평균",
       "target": 460952,
       "date": "2026-12-10",
       "url": "https://finance.naver.com/item/coinfo.naver?code=005930"
-    },
-    {
-      "firm": "야후 평균",
-      "target": 429056,
-      "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
-      "src": "yahoo"
-    },
-    {
-      "firm": "야후 하단",
-      "target": 213000,
-      "url": "https://finance.yahoo.com/quote/005930.KS/analysis",
-      "src": "yahoo"
     }
   ],
   "consensus_rows": [
