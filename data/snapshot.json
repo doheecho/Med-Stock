@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T11:50:18+00:00",
-  "as_of": "2026-12-12",
+  "updated_at": "2026-12-13T09:36:35+00:00",
+  "as_of": "2026-12-13",
   "basis": "close",
   "total_cost": 130265210.28,
   "total_value_close": 180400630.75,
@@ -129,7 +129,7 @@
       "eval_value_close": 6810.75,
       "pl_close": 4354.47,
       "pl_pct_close": 177.28,
-      "target_avg": 1431.6888,
+      "target_avg": 1420.5778,
       "target_high": 3000.0,
       "target_low": 361.0,
       "opinion": "strong_buy"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:49:18+00:00",
+  "updated_at": "2026-12-13T09:35:44+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2920952.0,
@@ -11,10 +11,28 @@
   "as_of": "2026-12-10",
   "analyst_targets": [
     {
+      "firm": "야후 상단",
+      "target": 4300000,
+      "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
+      "src": "yahoo"
+    },
+    {
       "firm": "컨센서스 평균",
       "target": 2920952,
       "date": "2026-12-10",
       "url": "https://finance.naver.com/item/coinfo.naver?code=000660"
+    },
+    {
+      "firm": "야후 평균",
+      "target": 2734076,
+      "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
+      "src": "yahoo"
+    },
+    {
+      "firm": "야후 하단",
+      "target": 1350000,
+      "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
+      "src": "yahoo"
     }
   ],
   "consensus_rows": [
@@ -125,24 +143,6 @@
       "chg": 0.0,
       "opinion": "STRONG BUY",
       "prev_opinion": "STRONG BUY"
-    },
-    {
-      "firm": "메리츠",
-      "date": "2026-11-11",
-      "target": 3200000,
-      "prev_target": 3200000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
-    },
-    {
-      "firm": "신한투자",
-      "date": "2026-11-11",
-      "target": 3000000,
-      "prev_target": 3000000,
-      "chg": 0.0,
-      "opinion": "매수",
-      "prev_opinion": "매수"
     }
   ],
   "ticker": "000660",

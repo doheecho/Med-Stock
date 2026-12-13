@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:49:29+00:00",
+  "updated_at": "2026-12-13T09:35:53+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "market": "KRX",
@@ -41,6 +41,12 @@
       "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "외국인, 올해 코스피 199조 팔고도 ETF는 매달 샀다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QzlrY3VGaXRGLUdPR2N1cXROaDgyWGdVQXVISGdfZGlzb2ZhUUhzYllBV1ljc0ZYNU9UZjdaUmZGeFlrcEoyeDdXWmxramZTVmFwaUFUT2h0eVlkVHQwX2dzdmk?oc=5",
+      "source": "서울경제TV",
+      "date": "Tue, 13 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "ETF 순자산총액 17년 만에 첫 50조원 돌파… 상장종목수 4개→ 449개",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xNWNzYlhPUVdERm9xRExEMm9MZU5ZaXU5RlBVX2tNTXo4RzlZWFBoOEtBTkV2SE1MOHBaNXpJY0x4RGgzQlhfSUN2TEdhZmdEODR6SVRDdGNQeHE4OFhGX0EySUdydC1hVU82WGFGYUpxTWRR?oc=5",
       "source": "인포스탁데일리",
@@ -65,16 +71,16 @@
       "date": "Sun, 10 May 2026 07:00:00 GMT"
     },
     {
-      "title": "국장엔 없어서…코스피 3배 ETF 美증시서 산다",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RWlJkUUc1NE9tTUVRSThTWTNhU2Qzb0dvOVBpbWZVdVQ0c1ZqR3MyMHQzRkNDWU5jWVNMQzdyQTlWRko5blA5bUpKQ0huY1ZE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Wed, 20 Nov 2024 08:00:00 GMT"
-    },
-    {
       "title": "'KODEX 미국S&P500TR ETF' 순자산 5000억원 넘었다",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdG9zd3daZVlKUWlFUHFuMzAtWlAzSkUyUlJFS0RGS20wU2dfWUxYaVhYMGItYmhSUXBCd0dSNzl2b0xNS3p2MDNNRUR2ZzI3Uk1ibjJiYnZDTW5BTHdQelUySU1UazNhOTRjVk9WcnhfejktWTRqaV9tdnZOdTBWT0Fn?oc=5",
       "source": "아시아경제",
       "date": "Mon, 22 Aug 2022 07:00:00 GMT"
+    },
+    {
+      "title": "국장엔 없어서…코스피 3배 ETF 美증시서 산다",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RWlJkUUc1NE9tTUVRSThTWTNhU2Qzb0dvOVBpbWZVdVQ0c1ZqR3MyMHQzRkNDWU5jWVNMQzdyQTlWRko5blA5bUpKQ0huY1ZE?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Wed, 20 Nov 2024 08:00:00 GMT"
     },
     {
       "title": "ETF CHECK, 5월을 이끈 ETF는 양자컴퓨팅 ETF, 자금유입은 KODEX 머니마켓 액티브로",
@@ -87,12 +93,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyakZPVmF5REdRZElFTktHRFgtc3VCbkdVM1FJdUcyUEl5c1pubHZwbDdaT2JUNWowZGlNb2RrSjllUXFsSWFTNU5TNmgwcEYwdVdLQlY4UHB3MEgxejVESUZPQ0RoQnBqMjF3NGFRcVJGWW_SAXdBVV95cUxQdHpxZFZ6QmU5ZFRWMzFvNHVMTXdRelRqYmRaNUI5V1QxUElFUkZhZnRvM1hUZ1NVeFJXd1Fwb0xMcWhjQko2akZoMjhoM0FPWlFPUXFoSE4wclFBeGdtbEpjdEF4Z1Z3eHhDMGxzODdVX2RDVUJFbw?oc=5",
       "source": "여성경제신문",
       "date": "Wed, 02 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "title": "코스피 7000선 근접 속 변동성 재점화…개인 곱버스에 6454억 베팅",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PSl9nclk4djhmb0ZfaEcwNktXZ2prdGhUVHFWSHRPZi1SYi0xaG5hMkQyblcwbUxZMGtVal9IQnNMaF9GTnFKSmVrbHFjZ1htLXpiVlVucXZ3UzFFN1RXWW9NUUw?oc=5",
-      "source": "베타뉴스",
-      "date": "Fri, 01 May 2026 07:00:00 GMT"
     }
   ]
 }
