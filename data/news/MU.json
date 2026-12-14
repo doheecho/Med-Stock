@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-14T09:59:09+00:00",
+  "updated_at": "2026-12-14T22:19:35+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "Futures rise after the worst December start since the 1980s",
+      "url": "https://finance.yahoo.com/video/futures-rise-after-the-worst-december-start-since-the-1980s-135558297.html",
+      "source": "Yahoo Finance Video",
+      "date": "2026-12-14T13:55:58Z"
+    },
+    {
+      "title": "AI trade set for 2 key rebuttals, Lutnick heads for Congress, G20 kicks off: What to watch this week",
+      "url": "https://finance.yahoo.com/markets/article/ai-trade-set-for-2-key-rebuttals-lutnick-heads-for-congress-g20-kicks-off-what-to-watch-this-week-101735555.html",
+      "source": "Yahoo Finance",
+      "date": "2026-12-13T11:00:00Z"
+    },
     {
       "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
       "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html",
@@ -11,58 +23,46 @@
       "date": "2026-12-14T02:57:39Z"
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver with AI trade in focus",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html",
+      "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
+      "source": "Motley Fool",
+      "date": "2026-12-14T22:14:23Z"
+    },
+    {
+      "title": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "date": "2026-12-14T22:06:10Z"
+    },
+    {
+      "title": "Stock Market Today: Dow Skids But Oracle Rallies; Cathie Wood Buys This Stock Amid 56% Dive",
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-anthropic-stock-ant-ipo-lockup-expiration/?src=A00220&yptr=yahoo",
+      "source": "Investor's Business Daily",
+      "date": "2026-12-14T21:41:10Z"
+    },
+    {
+      "title": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-5-stocks-sell-213315192.html",
+      "source": "Insider Monkey",
+      "date": "2026-12-14T21:33:15Z"
+    },
+    {
+      "title": "Why Did Micron Stock Pop Today?",
+      "url": "https://www.fool.com/investing/2026/12/14/why-did-micron-stock-pop-today/",
+      "source": "Motley Fool",
+      "date": "2026-12-14T21:27:12Z"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html",
       "source": "Yahoo Finance",
       "date": "2026-12-14T09:00:00Z"
     },
     {
-      "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
-      "url": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "date": "2026-12-14T09:28:00Z"
-    },
-    {
-      "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach",
-      "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-anthropic-ipo-lockup-expiry-to-keep-tech-investors-busy-as-holidays-approach/cN5vnZfR9C8",
-      "source": "Stocktwits",
-      "date": "2026-12-14T07:50:24Z"
-    },
-    {
-      "title": "Asian Equities Rise as Tech Stocks Rebound",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd?siteid=yhoof2&yptr=yahoo",
-      "source": "The Wall Street Journal",
-      "date": "2026-12-14T06:56:00Z"
-    },
-    {
-      "title": "Asia stocks rally into rate decisions, Nvidia test",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html",
-      "source": "Reuters",
-      "date": "2026-12-14T04:43:53Z"
-    },
-    {
-      "title": "Caris Life Sciences And 2 Other AI Stocks To Watch",
-      "url": "https://finance.yahoo.com/technology/ai/articles/caris-life-sciences-2-other-042335233.html",
-      "source": "Simply Wall St.",
-      "date": "2026-12-14T04:23:35Z"
-    },
-    {
-      "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
-      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-      "source": "Investor's Business Daily",
-      "date": "2026-12-14T04:05:48Z"
-    },
-    {
-      "title": "MU, SNDK, SKHY In Focus: Memory Stocks Could Rally 40% Even As Chip Prices Cool, JPMorgan Reportedly Says – BofA Sees $2 Trillion Market",
-      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-memory-stocks-could-rally-40-even-as-chip-prices-cool-jp-morgan-reportedly-says-bof-a-sees-2-trillion-market/cN5vK9zR9C9",
-      "source": "Stocktwits",
-      "date": "2026-12-14T03:54:45Z"
-    },
-    {
-      "title": "Micron Stock Is Down 28% Since June. Should You Buy the Dip?",
-      "url": "https://www.fool.com/investing/2026/12/13/micron-stock-is-down-28-since-june-should-you-buy-the-dip/",
-      "source": "Motley Fool",
-      "date": "2026-12-14T03:20:02Z"
+      "title": "Key earnings reports for the week of Dec 14–18, 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-week-dec-211121578.html",
+      "source": "Investing.com",
+      "date": "2026-12-14T21:11:21Z"
     }
   ]
 }
