@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:35:44+00:00",
+  "updated_at": "2026-12-14T09:59:03+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2920952.0,
@@ -8,7 +8,7 @@
   "approx_band": true,
   "opinion": "매수",
   "opinion_score": 4.0,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "analyst_targets": [
     {
       "firm": "야후 상단",
@@ -19,7 +19,7 @@
     {
       "firm": "컨센서스 평균",
       "target": 2920952,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "url": "https://finance.naver.com/item/coinfo.naver?code=000660"
     },
     {
@@ -134,15 +134,6 @@
       "chg": -14.29,
       "opinion": "BUY",
       "prev_opinion": "BUY"
-    },
-    {
-      "firm": "유진투자",
-      "date": "2026-11-12",
-      "target": 3700000,
-      "prev_target": 3700000,
-      "chg": 0.0,
-      "opinion": "STRONG BUY",
-      "prev_opinion": "STRONG BUY"
     }
   ],
   "ticker": "000660",
