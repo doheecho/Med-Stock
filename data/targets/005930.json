@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-14T22:19:27+00:00",
+  "updated_at": "2026-12-15T03:58:34+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
-  "target_avg": 460952.0,
-  "target_high": 530095,
-  "target_low": 391809,
+  "target_avg": 460000.0,
+  "target_high": 529000,
+  "target_low": 391000,
   "approx_band": true,
   "opinion": "매수",
   "opinion_score": 4.0,
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "analyst_targets": [
     {
       "firm": "야후 상단",
@@ -18,8 +18,8 @@
     },
     {
       "firm": "컨센서스 평균",
-      "target": 460952,
-      "date": "2026-12-11",
+      "target": 460000,
+      "date": "2026-12-14",
       "url": "https://finance.naver.com/item/coinfo.naver?code=005930"
     },
     {
@@ -36,6 +36,15 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "키움",
+      "date": "2026-12-14",
+      "target": 270000,
+      "prev_target": 290000,
+      "chg": -6.9,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
     {
       "firm": "삼성",
       "date": "2026-12-09",
@@ -116,15 +125,6 @@
       "chg": 0.0,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "키움",
-      "date": "2026-11-16",
-      "target": 290000,
-      "prev_target": 350000,
-      "chg": -17.14,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     }
   ],
   "ticker": "005930",
