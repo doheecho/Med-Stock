@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-16T01:02:32+00:00",
+  "updated_at": "2026-12-16T03:05:24+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+      "url": "https://www.fool.com/investing/2026/12/15/micron-reports-on-thursday-history-says-what-sandisk-stock-usually-does-the-day-after/",
+      "source": "Motley Fool",
+      "date": "2026-12-16T02:20:02Z"
+    },
+    {
+      "title": "Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-stock-gets-020832616.html",
+      "source": "Simply Wall St.",
+      "date": "2026-12-16T02:08:32Z"
+    },
     {
       "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
       "url": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off",
@@ -51,18 +63,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-rise-2-23-185620098.html",
       "source": "GuruFocus.com",
       "date": "2026-12-15T18:56:20Z"
-    },
-    {
-      "title": "Micron At Four Times Earnings Is Still A Buy",
-      "url": "https://cdn.jwplayer.com/previews/dl3umH6B",
-      "source": " TheStreet",
-      "date": "2026-12-15T18:37:17Z"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
-      "url": "https://www.fool.com/investing/2026/12/15/not-nvidia-not-broadcom-if-i-could-buy-and-hold-only-1-artificial-intelligence-ai-chip-stock-through-2030-it-would-be-this-one/",
-      "source": "Motley Fool",
-      "date": "2026-12-15T18:35:01Z"
     }
   ]
 }
