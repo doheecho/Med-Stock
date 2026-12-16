@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-15T16:01:55+00:00",
+  "updated_at": "2026-12-16T01:02:30+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
+    {
+      "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVTBkNTNrN2dlMk54RFRzeXYwNF94emJKV1V5RDd1OUJsbWJNVVF2cGZlSUEwdVJIMUx2UE5INjB1RldlV01NR1h6WGNLZw?oc=5",
+      "source": "전자신문",
+      "date": "Tue, 15 Dec 2026 05:33:09 GMT"
+    },
     {
       "title": "[단독] 삼성전자, HBM4E 내년 3월 양산…공급도 늘린다",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11WEV2S0tiVllEUlZlbVNjX2V5VFIzVjZ2LXlKMkwxYVVod3VqUTBvdEg5bDBTc3RaQmhiYWw3cUF4NzlWZHpIdExoZ2c5a0MwcGfSAVNBVV95cUxPTTAxY1ZhNjhrbWk1c0QtbGVhcnVDc0gwOWxfM0EwTnJtMExDU1VjZnU2UjFrOFc2T3NvRkNvbzdqVnNZVk8wWVJwZEpmVTljaGtUQQ?oc=5",
@@ -11,88 +17,82 @@
       "date": "Mon, 14 Dec 2026 08:20:00 GMT"
     },
     {
-      "title": "[단독] 삼성전자 파운드리, 구글 차세대 추론용 호스트 CPU 설계·생산 후보 부상",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JM3kwZWkzS0diTWxFU2gxbzZmSWhITzMwcjZPTXB4SGxCQVhlcDhSZzhpRVg1OEtyc25CSUlrMy1JeEx6cTR1M3RKZ0gxZ0dzdDVoRXoySkFka0kxYVdMV3dzMEdFZlpNRTFvWXZfVGhWWVowWVZN?oc=5",
-      "source": "이코노미트리뷴",
-      "date": "Tue, 15 Dec 2026 00:00:00 GMT"
+      "title": "삼성전자, 美 5위 주택건설사에 가전 독점 공급",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2MlM0Z0ZqS2xnNmpFWFNfR0hGX09zTVk0WUF6Z2UwRjFTMUdEUmRaaGVXc3Jib21vTTBxM09ORjQ2eExvRVFzYVFJd1BYTnJRZ2RTX0FR?oc=5",
+      "source": "지디넷코리아",
+      "date": "Tue, 15 Dec 2026 23:48:21 GMT"
     },
     {
-      "title": "삼성전자 “점유율보다 수익”… 스마트폰 물량 줄이고 값 올린다",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hUVBkSmFVTHcyc3gwTDhycGR2ZTlWZW1tNGZ2a2p2eTAwZkF3MmVzNWtEWXppR0FueVgyVVY4VTJKczRzZXRYTENURm40elFfc1ZYdFhXdWRUZVhndGdGMGp5Zl9PdHJqM2VhWjZ2YXljSWRHelHSAWZBVV95cUxQTlBudnNHa3BVeGVjX1NTek1wT2VTanluVjVGYy1CanQ4R3E2NFNVcTA0bm91VEtMN3ZkbFF3TWlQejJUSlNkLURnVFlHbjJaWVUxR2ZkNWNTWHRvbUc2U0NqajNRNXc?oc=5",
-      "source": "동아일보",
-      "date": "Tue, 15 Dec 2026 15:30:00 GMT"
+      "title": "삼성전자, 美 대형 주택 건설사 ‘메리티지 홈즈’에 가전 독점 공급",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmTVR5MWNwYUFqOUFieUVvWWVNWlAwcEYtU25YS1lTOWhNajJ3c1l3am9RV1lCYnBpNXlMcGVkMlFxb21jc2twYU9JVUxvT0N4TTBNaUtUWkwzQ2ZfbUF2ajRkZnN3U2w1N25scTNyZw?oc=5",
+      "source": "기호일보",
+      "date": "Wed, 16 Dec 2026 00:42:57 GMT"
     },
     {
-      "title": "삼성전자, 2027년형 AI TV 스포츠 모드 8종목으로 확대",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Rc3Q4R1p2WHp0OFNWTE1LZUNiMDNRTm9RMk9saENoWEtWN1dVUjN2NWJOUnU2NUFxSjVZUkk5ZDdxNUpzQXk2bG1GNHRXRGljQzE4Mg?oc=5",
+      "title": "삼성 가전, 美 5위 건설사 '오랜 파트너' 밀어냈다…승부수는 연결성·보험료",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkkydnFsLXdEUVJjaGg0NmF4QjZNYkYtWXJnd1FacTVKdHhTcDlJekwtay1fN21jZ1JJX2dzbTZyQl92V3JES2JZQ2RFeVdZakxoRFNBdXQ1NXI5N1VBWVRXNUtYd1RDYlRYNEVCVi1MZGxZTDB5ZmFEdk5XR2d5YXh0N3dmWnpPd2lnTzNSTzFiWG5ZSTd3TGY5X29SMjBWRG1jRHJnSUtpSzlfN3JPZzc2bFl6WXVXR3VBQU5DbnhEWGZuOG9zd1NZU19mUm9NQnpiVWNGdw?oc=5",
+      "source": "전자신문",
+      "date": "Tue, 15 Dec 2026 23:08:27 GMT"
+    },
+    {
+      "title": "고점서 반토막 난 삼성전자, 배당수익률 10% 넘본다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8ya2dHcEdfRXNpTzlwZVRNSGNiWGdjbWhfY1ExZVZmbExKTGhCWldZbjQtbGtiZjRlZmFCVTVaMVFDYk1OcEZEOFdSUkVNWGJuRXR1WEdPQkdKUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "Tue, 15 Dec 2026 22:25:53 GMT"
+    },
+    {
+      "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeUZ3RmU1a3REWGZ3ZG56LVh5QWNuVGdrakVubXlyRzNraVRDWDloeWpMb1J4ZlhxMnpndmhiRWtVbDNwQV9ic01FdXFid2ZQQVkzNGFtQTVYaHEybWZRRTgzbUsyM1ZRV18zdWhJNFQ1S1Y2S1FPemdJeDlkU2F1THpPMXFtTmo40gGcAUFVX3lxTE9pYW9CNUF4MW4xdC1LNk5wTWt0OERyOWltS3cwOGRVRm9uVWJNcFllWW1DVXZmV0Y0ZTlOUVVlOFlGeXJud1JhaDhGWnU5eHQ0Umc4ZGhCZEE4VDJlb1gxTGJiQllnVm9FRHlYdkNrVFdzSzRYZHhDNldxc09BUXRxUkZXNHQ2UHZQc0YzV1BHYlVNQnIwLWRuLXZPVg?oc=5",
+      "source": "Chosunbiz",
+      "date": "Tue, 15 Dec 2026 23:53:00 GMT"
+    },
+    {
+      "title": "한 달간 주가 반토막 난 삼성전자...\"저평가 구간\"-KB",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GZTNablFQSzNwYnh0VXYxemVPbHpMZFI3Q0hzVW1kaGZ1bFJRd01hNVhIZjZVbmprUVMtbklkUlprMHhMRFlqU1RaVjZZMW0xcENUeDVsbTVuXzYyTFJZMEU0TlM1blZqeXBXTWJUSHZBNDA?oc=5",
+      "source": "마켓인",
+      "date": "Tue, 15 Dec 2026 22:50:26 GMT"
+    },
+    {
+      "title": "삼성전자 최광표 마스터·이석준 연구원, IEEE 펠로우 선정… 모바일 영상·카메라 기술 혁신 성과 – 삼성전자 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPS2xPRkpDVnp5X2YxZWlYOEZDWlpCX0xjTVBUT2YzSzdBZXp1cF9nNGk2c1NZemVjenJPMWZibVBwQ1pncmxSQ2l4dENQU2hVb21rd25FWlB0MS1CTTY4Y3JzTERrOU5PbnppQmdxRFdvTndUUi1fMjN0azc1QldLU1JYMFd2YjVZdDQzS0dXSTJaQzJuVFd6Q0ZnMEptckk0ZkZsbjRFRm52bzNxcnBMandIRDhIRFZQTEhmT3o4VERPbTJhZG9RSGNBUkdqVEI2bnhNT0JSZG91U2lDU0p0QU5pbDFhRzJkdW9TdU10amQydFJ1SXpqT1Y5aVFIVm9FTjRaem9nQUhwOEhsY1BoM0FOZFNDTG5Fem1saVhZZ25DTW9obW50YUJrdl9ncGJQdHhLZVU1T1V2cmZwTjRFSmNzY3Awd2M?oc=5",
+      "source": "samsung.com",
+      "date": "Tue, 15 Dec 2026 23:00:00 GMT"
+    },
+    {
+      "title": "삼성전자, 국제전기전자공학회 최고등급회원 2명 배출",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03SllCanlxV0h0dDVYdF9mM0tjbFQwNlFVbUdVMURtaVdLaGNGWTRabU9uaGtSakkyQlJXZ3U1UWJRaGNqRVVYUEZkQ19LSW02SzdHNlhvV2s5aGsxZjhleUZNMlZlQjBmU2tuMXk1WQ?oc=5",
+      "source": "기호일보",
+      "date": "Wed, 16 Dec 2026 00:42:57 GMT"
+    },
+    {
+      "title": "삼성전자 최광표·이석준, IEEE 펠로우 선정…영상·카메라 기술 공로",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KZy1VMC15cXJTZE5nSzNtTjNndERNLURVelRPZHlmanlZVUs4SXljQ2tHQl9BSzRGN0M1bGs5dVNraVI1enBRd25FY2N6MkVjNjA2Ug?oc=5",
       "source": "이투데이",
-      "date": "Mon, 14 Dec 2026 23:42:00 GMT"
+      "date": "Wed, 16 Dec 2026 00:23:00 GMT"
     },
     {
-      "title": "삼성전자, 2027년형 AI TV 스포츠 모드 강화…종목별 화질·사운드 개별 조절",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54bzgxb3VycG9yaFdwdE1ZdlRCQkJIQlFWazlFWkN3T2FoRE1rUG1nQzBSV0JqeElIWWJDTmtYTW5weGlVekI4VHNfME1YemNFek9JMzRadEFDUFlxeU1DOFRkVXJIeU5OeDhESWlReFpUdGvSAXdBVV95cUxPaXJLOHVRVGs5WldwREhweUJtdk5qWnRmaTFBdjdCckt4VVRmTGRUaHlvWmw4dzd3bXd5MzFpVnotMlNpNjRDbWlnT210aFZrcV9HdEVta2lkOUpScTdCOU56OVJvc0ppWHNtdG5jRlIwMHZ3eVpXMA?oc=5",
-      "source": "스트레이트뉴스",
-      "date": "Tue, 15 Dec 2026 00:43:11 GMT"
+      "title": "엔비디아發 규제 불똥 튀나…\"삼성전자·SK하이닉스도 사정권\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02UjAzNGctd2VBdk1Jc2t0YzNhakhHeFdqUGk4Nkt2SWF5S2U2dnBXOXo0WW03SmRkX3laWkF4ZGZjbjNGOU1iSDVVWDROVzRScnVGbVMtVUFVdw?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 16 Dec 2026 00:36:31 GMT"
     },
     {
-      "title": "삼성 AI TV, 야구-골프 등도 스포츠 모드로 본다",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fMjRUbjlOdlNGWUNRT3RJSEM2bFk3TWc3SE40MDZ2Z1pxQ3F1SW9TOVQyc3hpZFlzQ3dkX295bmdmNE91MUZ3dloyc1hhQTFORlE2akZ0b3hzX1lHaUR1ak1XalVuNDlSVmxxZXlKUnJ2el84UVHSAWZBVV95cUxPemdkdk5MaDZ6T2VoM1RKU042YmxFT3JJYTE1UjhnVWNSQkVNRGF0Y0dYa1FlcTlWY2ZWcUoxd28wdEFsSW9LWkQ4N1Z1MGV1TGNZZld5XzBGWEpjVDZPWGRkTFNFNWc?oc=5",
-      "source": "동아일보",
-      "date": "Tue, 15 Dec 2026 15:30:00 GMT"
+      "title": "입사하고픈 기업 1위 '삼성전자'...하이닉스·현대차 순",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfWjd0UXNPTEV0dmwzRTQtU3A0LW9jUVF3UVhZNTRhTk1kcUpNb3g3N05Vci02VHBTcFlKQkJ1NTlDemM5Y0ZKQ2JPVml2TWZNeUUyaUFB?oc=5",
+      "source": "지디넷코리아",
+      "date": "Mon, 14 Dec 2026 23:46:09 GMT"
     },
     {
-      "title": "삼성전자 내년 승부수는? 에이전틱 AI...HBM 반격도",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNmNDNkVfUi1Bbkt4LVBZQVRMM0tVYTI4aVIwYzBhMXJ6aGR2clF0b1lDVFFUV1pfbmZKbXpmT1lheDRJdnJqM1lKUGgxczZadmMwZWplWXhaQ2ZVLTN2dXBUbV9ZdDhjV1kydWZMamt3M0EyakJSLVFfaGNCS1ZCNXlpQkdkY3Rudkt4WQ?oc=5",
-      "source": "YTN 사이언스",
-      "date": "Tue, 15 Dec 2026 02:00:35 GMT"
-    },
-    {
-      "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPY0NaT1N3Q0xtZGRkVmU2MGU2ZVR4QU5mWnR1cFRDc0NpQTdIckRzR3ZMY3M2RVlXR0h3R3RiRWdfZGJMMy1yNk5LczlsOFlwSk5yTm01YVg1T0lGS0NNWTlmTGNub05mejJtd3NHOGVZODhCdUHSAWZBVV95cUxQZzJGV3A4cENNN1VOMUhBZVlIeVc3M3NGaFZBVkgtZUJMRktUaDloQjZmTVNYZ04yYk1VMmU3VE1hSGdKdFNtSHNDWWt2azBhOXNNUldJRUxOQjlDNzNGdXFzTTdjM2c?oc=5",
-      "source": "동아일보",
-      "date": "Mon, 14 Dec 2026 23:26:41 GMT"
-    },
-    {
-      "title": "\"개미 다죽겠네\"…삼성전자 시총 장중 1천조원 붕괴, SK하이닉스도 6%대 급락",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03RDhiSXFtVVVhcks5UUhndVc0NTE0OV9meWtISmh6Z2otdFpVUzdxWE1yWDBvdHNackZmYkN4cWhlZVdieHNHX25QQkZTb1Q5V0cxWUxFM2VoTnBGa2FCQWtR?oc=5",
-      "source": "매일신문",
-      "date": "Tue, 15 Dec 2026 04:24:57 GMT"
-    },
-    {
-      "title": "삼성전자 2106조·SK하이닉스 1100조 국내 베팅 vs TSMC 해외 다변화 By FinancialPost",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hUkItOUJqQWViam9UcjItTkFiX2tyNFRqVWlIYlpweG1FT1VpdkEyUW83OXBWMWRTYkZjSFBtWU0yTjdKaG9Jcm41ZThRcE1Ebm5xeEVjU2x5TElyODRFdG1zYlJpNG9tTnZrYnlBM1k?oc=5",
-      "source": "Investing.com 한국어",
-      "date": "Tue, 15 Dec 2026 00:29:48 GMT"
+      "title": "“외국인 삼전·닉스 이달 6조 팔았다”…20조 버팀목 사라지는 증시, 앞날은",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VR0hSMndKU3hGU1JNdmtxVXdYREhEX3hHVlhQNk9zelJBdGhwQ0otUUtNQkZXLUVKU3hSOGplZVVxcjVDX3ptVDRXZGJFUTE0UGc?oc=5",
+      "source": "매일경제",
+      "date": "Tue, 15 Dec 2026 23:26:43 GMT"
     },
     {
       "title": "삼성전자 | HBM4 점유율 확대와 메모리 초과수요, 2027년 실적 성장에도 업황 정점 우려",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUFo5UUlsM2ZzdEQwOUVHLTRfRkJRaHFkWldtX2p6NkM0aXF6djl6VmVfSWlqTmd4QlJaV09kMkVwWmJINl9leWlob2lKN1pQb01pU3pHcEdFQUdSdEF2bUJqMXNUV0VWNGxYcjNYNXBhbzNSTVVHd1ZFaXJfWjg3ZmxjcHNCNnlP?oc=5",
       "source": "네이버 프리미엄콘텐츠",
       "date": "Tue, 15 Dec 2026 07:06:00 GMT"
-    },
-    {
-      "title": "삼성전자, 4분기 실적 기대치 밑돌 듯… 목표가 ‘27만원’으로 하향",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HTGExQmwyaGRlakEwX0NwQWwtaDNnRzRvXzcwdzZ3Y01tQUotTGxWc19oUWhpeERxc3pVRExvdnNRWC1jMERzZ3dDVXQxeHNTQmtnVjdIZGs?oc=5",
-      "source": "세계일보",
-      "date": "Sun, 13 Dec 2026 22:57:05 GMT"
-    },
-    {
-      "title": "PC·스마트폰 부진에 메모리 가격 하락… 삼성전자 4분기 매출 전망치 밑돌 듯",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuMWJ3b1NueUljQjJaTDlBd2pUOHF4bDBzY1hjUXZlbmNPbl8xbWlYeHltTmZkUGlnbFBfZWlZc0paSEtqWlhYakxscFRMd0FWOG5RSUstQ3VVeU5RVFJ0clBlaFY4clZ6?oc=5",
-      "source": "주간동아",
-      "date": "Tue, 15 Dec 2026 01:55:13 GMT"
-    },
-    {
-      "title": "삼성전자가 19조 통 크게 질렀는데…정작 LG전자에 쏠린 눈 [분석+]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jVnRzc2NGQkQySElJSkV5UW9FWjVwWHBwaHJURGR3U2NQQW9Rb3dBakItVFNMTi1TaDNESFo2RmhyeFphS1JqWDdjM0I1V3lWYzUtNV9IREhEQQ?oc=5",
-      "source": "한국경제",
-      "date": "Mon, 14 Dec 2026 21:30:02 GMT"
-    },
-    {
-      "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVTBkNTNrN2dlMk54RFRzeXYwNF94emJKV1V5RDd1OUJsbWJNVVF2cGZlSUEwdVJIMUx2UE5INjB1RldlV01NR1h6WGNLZw?oc=5",
-      "source": "전자신문",
-      "date": "Tue, 15 Dec 2026 05:33:09 GMT"
     }
   ]
 }
