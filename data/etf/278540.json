@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T09:48:21+00:00",
+  "updated_at": "2026-12-16T15:59:13+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "base_index": "MSCI Korea TR Index",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "constituents": [
     {
       "code": "005930",
@@ -18,10 +18,10 @@
       "code": "000660",
       "name": "SK하이닉스",
       "weight": 26.22,
-      "price": 1182000.0,
+      "price": 1179000.0,
       "prev": 1150000.0,
-      "change": 32000.0,
-      "change_pct": 2.78
+      "change": 29000.0,
+      "change_pct": 2.52
     },
     {
       "code": "005935",
@@ -36,10 +36,10 @@
       "code": "402340",
       "name": "SK스퀘어",
       "weight": 2.51,
-      "price": 709000.0,
+      "price": 706000.0,
       "prev": 673000.0,
-      "change": 36000.0,
-      "change_pct": 5.35
+      "change": 33000.0,
+      "change_pct": 4.9
     },
     {
       "code": "009150",
@@ -54,19 +54,19 @@
       "code": "105560",
       "name": "KB금융",
       "weight": 1.81,
-      "price": 135700.0,
+      "price": 136000.0,
       "prev": 134300.0,
-      "change": 1400.0,
-      "change_pct": 1.04
+      "change": 1700.0,
+      "change_pct": 1.27
     },
     {
       "code": "005380",
       "name": "현대차",
       "weight": 1.43,
-      "price": 266000.0,
+      "price": 265500.0,
       "prev": 268500.0,
-      "change": -2500.0,
-      "change_pct": -0.93
+      "change": -3000.0,
+      "change_pct": -1.12
     },
     {
       "code": "055550",
@@ -90,10 +90,10 @@
       "code": "006400",
       "name": "삼성SDI",
       "weight": 1.15,
-      "price": 485000.0,
+      "price": 485500.0,
       "prev": 475500.0,
-      "change": 9500.0,
-      "change_pct": 2.0
+      "change": 10000.0,
+      "change_pct": 2.1
     }
   ]
 }
