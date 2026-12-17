@@ -1,14 +1,20 @@
 {
-  "updated_at": "2026-12-17T11:36:10+00:00",
+  "updated_at": "2026-12-17T14:34:15+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
-      "title": "삼성전자, 美 180조원 베팅…반도체 생산부터 패키징까지",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HUVJaRlFtcl9EVVhUU0h6Nzh5Y3Q3LVplanpvOEZoY3lHSUdNRHdnNThKSEJ3U21QRlRqTExGVS1zemxCSlAtT1YxOA?oc=5",
-      "source": "아이뉴스24",
-      "date": "Wed, 16 Dec 2026 21:55:06 GMT"
+      "title": "삼성전자, 텍사스 반도체 투자 181조 원으로 확대...트럼프 행정부 \"투자 확대 환영\"",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM21BWGhzMURidF9zQ0prUEp6UjEtT0o3RlpfMTZBZGU2eWtwTUh3Q0hqSmI3VVRTTXJyWUN2TDhjN3RscjVIblQ4NEk5MVhlMDY4R0QtdFR1N0Q4ajg2clFYcm14X084ZE93N1JCSU1xSld3UHpfRHhRLWZveFA5Ylk5RzRzUnE4QWdFVw?oc=5",
+      "source": "YTN 사이언스",
+      "date": "Thu, 17 Dec 2026 02:02:18 GMT"
+    },
+    {
+      "title": "삼성전자, 내년 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGVTBkNTNrN2dlMk54RFRzeXYwNF94emJKV1V5RDd1OUJsbWJNVVF2cGZlSUEwdVJIMUx2UE5INjB1RldlV01NR1h6WGNLZw?oc=5",
+      "source": "전자신문",
+      "date": "Tue, 15 Dec 2026 05:33:09 GMT"
     },
     {
       "title": "'삼성전자 로봇회사 인수' 내부자 정보로 24억 챙긴 임직원 등 기소",
@@ -17,70 +23,16 @@
       "date": "Thu, 17 Dec 2026 06:05:30 GMT"
     },
     {
+      "title": "삼성전자·레인보우로보틱스 임직원 등 12명, '미공개 정보 이용 혐의' 기소",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pSUxIVFR2WWZOYTZHYncxSXJGQmpVeno2cWRMaGVEZU5UdVNiV2szN2hiQUJVNnNEa2lmam1OY2FtOGRsUklEaGhYWVU4Zw?oc=5",
+      "source": "전자신문",
+      "date": "Thu, 17 Dec 2026 07:23:03 GMT"
+    },
+    {
       "title": "‘미공개 정보로 24억 부당이득’…삼성전자 임직원 등 12명 기소",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9waExRal91UmdTWDFJZ2wxeTBsT19BR2RyVWlOR2Utb0pKaHRLWEhkWGVHT251WVlWcUlYXzhYcDh5S1gwQlNwc1VQVXhvb082UjlWNzB0TUF5UEE?oc=5",
       "source": "KBS 뉴스",
       "date": "Thu, 17 Dec 2026 10:02:00 GMT"
-    },
-    {
-      "title": "삼성전자의 로봇회사 인수 정보로 주식거래 前직원 등 12명 기소",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wMWVjVHhvRTlmQk1fWldVUDNXNW5FeTBza2MxVHJfcEszUmVpQVJQcDdWNkl6cjJ2MDVXOGFMNk5KQk9jeFhsYzBHRENwaENtT2xRcDJhOGFVYnE2VkpWQzd4V1FCNjFSMFgzTGlaUlcwVlRuRXV2alN6bw?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 17 Dec 2026 06:39:32 GMT"
-    },
-    {
-      "title": "“삼성전자, 100조 주주환원이 주가 하단 지지…40만원 간다”",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ29uVEQxaUVrRW1UckFRUHgyamkzMXVqd2VnVDR2dW1nb3JTZ3Z3dFNjRlZpcEF5VVV6OWduSUw0blZTMlNGZXg4SXBDMjNTbUY2RnhsTnFVOUwyNnQ1TTRkaWxpS1FzMVRVdWJESlZFOHdab0RqdVFFNkY2Zi1Odw?oc=5",
-      "source": "이데일리",
-      "date": "Wed, 16 Dec 2026 22:57:28 GMT"
-    },
-    {
-      "title": "하나증권 “삼성전자, 올해 주주환원 100조원 넘을 것”",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wUU4wN1hoQ1ZncHdXajhfTkZRNWJnMXZqYTM1R3kydndyQ1RiS1JVSmxsNzdfOXhKY0o1elh6MFhmcjAtQnZ4ckFXVmxQOXI5X3c?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Wed, 16 Dec 2026 23:56:39 GMT"
-    },
-    {
-      "title": "“삼성전자 주식 다시 오를까”…반토막 난 주가에도 ‘과도한 조정’ 나오는 이유",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQSGhRUUh1eFprbWl1WEkzUTdyUlJzMm5xWUZKZmY0TTNSWTZ4dnR2RWY2UWJ2RldzZGZpYU1tODQyTFpHdlFIdkJMbjlsOFBiaElWRlJrNF9mSjg?oc=5",
-      "source": "경기일보",
-      "date": "Thu, 17 Dec 2026 00:08:32 GMT"
-    },
-    {
-      "title": "배당 기대감에 삼성전자 담는 초고수...SK하이닉스는 매도세 [주식 초고수는 지금]",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DTFNTa2dDN1B5QWprdWV5V1FIZmV3R3NJeWZVT1JzcEZHZmxzNmF6T3ViUmMweXFwUXlNSHhzZlJTWDZrOERVQ1owUzBBYVcxWmc?oc=5",
-      "source": "매일경제",
-      "date": "Thu, 17 Dec 2026 04:31:07 GMT"
-    },
-    {
-      "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kcjRiUHJuY01RUDZoRmpuZVpHdmhtVlBMWElfNVFwX0dHaWZwdU10VWh4VVFnQTItcEJWLXBXWEhnb3c1ZVBuRmJHdXZyTFJObENJNWlsWWdrUQ?oc=5",
-      "source": "파이낸셜뉴스",
-      "date": "Wed, 16 Dec 2026 15:03:00 GMT"
-    },
-    {
-      "title": "초고수들 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRUtoUlRPMzZwTWpkeDBtVzNQU1hFOTF1UGpxRkxnT0c3ekhqTmkwUHdfRDMwODZLaUNpTnQwRGhWdUkybGk2YXRDYmg2TUkya3lTQlkteUdNdw?oc=5",
-      "source": "한국경제",
-      "date": "Thu, 17 Dec 2026 02:07:03 GMT"
-    },
-    {
-      "title": "삼성전자, 日호리바 MFC 대체품 찾는다…전 공정서 평가",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93bUhfRGJmdF80Wi1zLVpSX0FodFVLTFYzTHVPRGMzR25fVHBHSkhINDNLa0ZlUU1pN005SUJ2U2tCWjNkaUYwYXJBSzlxbG9NYjl5LUFjWmIyRjdzdmp5UEJvNWk2QQ?oc=5",
-      "source": "디일렉",
-      "date": "Thu, 17 Dec 2026 07:21:56 GMT"
-    },
-    {
-      "title": "삼성전자, 글로벌 전략회의로 수익성 개선 고삐…AX 성과 점검",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nd1hKM25JUnk5OHFvRzVlNlJVcWZpVkFNQmpMZi1OelBBNkJpTi03c0xHUUFqZktPSXhnTkNYRUd5R1FVVGRGNVhmRlY5MEkyWVE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Thu, 17 Dec 2026 00:07:15 GMT"
-    },
-    {
-      "title": "韓 반도체 기술 유출 국정원에 제보…삼성전자 출신 기술자, 中서 징역 8년",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qcVFSYlZhbkFBc09sQjQzVEVyRlpaWGxDb185VUd5UnB4UkxOXzF1SjZiSlItMmx0bnY2VThiLWUyUzJRMHN2UEktT1oyUQ?oc=5",
-      "source": "전자신문",
-      "date": "Thu, 17 Dec 2026 01:24:47 GMT"
     },
     {
       "title": "출퇴근·밥값·감기약까지 공짜… 삼성전자 20대 직원이 퇴근까지 쓴 돈은",
@@ -93,6 +45,54 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DcjNfQTAybXRJNVZPcHBjN19mb1ZtZmpvcnE3VmUzd240eVN3b3ozZ1lBNmlpNEpXYkVhRWRsZG9mY0VkaVozb3ZFU0RsN05NdHl0SEtjelRiQTQ?oc=5",
       "source": "경기일보",
       "date": "Wed, 16 Dec 2026 04:07:01 GMT"
+    },
+    {
+      "title": "\"이래서 대감집 머슴 하라는구나\"…삼성전자 직원의 '2100원 하루'",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91VHUtX05xaHg1eUFJTEhadjBScUg3b0cxSHlNdUlYWHNDSUVNTk1kbXUzekIzVFJrUzJrYjBaRUQyS2FVN0Y0ZkJ3d0R1WF9aVFdGc0xfc2ktUFRoS202dNIBeEFVX3lxTE01REhPNUl4UUZlM2FYY3VadjlJaENqOW9YcDVGWHB0R3dsSXA1U05jVTQtTXpVVld5X0kySy0wUkg1M1BJV05xUXlVeVVmV1psUHh4TWZtWVBobUU2V2NPcDhXLVkxVXJ5b1MzLWd6YlRjdmlucmZTNQ?oc=5",
+      "source": "뉴시스",
+      "date": "Tue, 15 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "초고수들 엇갈린 선택…삼성전자 이틀째 사고, SK하이닉스 매도 전환",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrRUtoUlRPMzZwTWpkeDBtVzNQU1hFOTF1UGpxRkxnT0c3ekhqTmkwUHdfRDMwODZLaUNpTnQwRGhWdUkybGk2YXRDYmg2TUkya3lTQlkteUdNdw?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 17 Dec 2026 02:07:03 GMT"
+    },
+    {
+      "title": "배당 기대감에 삼성전자 담는 초고수...SK하이닉스는 매도세 [주식 초고수는 지금]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DTFNTa2dDN1B5QWprdWV5V1FIZmV3R3NJeWZVT1JzcEZHZmxzNmF6T3ViUmMweXFwUXlNSHhzZlJTWDZrOERVQ1owUzBBYVcxWmc?oc=5",
+      "source": "매일경제",
+      "date": "Thu, 17 Dec 2026 04:31:07 GMT"
+    },
+    {
+      "title": "원익IPS | 삼성전자 P5·SK하이닉스 Y1 신규 투자 확대, 2027년 이익 성장에도 업황 정점 우려",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmxXR2hZYW55X1RrQkItMndiZEZ4bnpOblgyTU9tNHVuUnpvZ05yQ29nVmFpQmFxNm9BczQ3ekFGOG1fVDQ2M3FzQUQyOE5OdmExaXJZdllJYmhLM2c1OXJlei1VcTNXNnNQSlZ0bmZxaHVkQTNFaDhVQ285UjdPU1VrTVRvaTVU?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "date": "Thu, 17 Dec 2026 07:08:00 GMT"
+    },
+    {
+      "title": "삼성전자, 日호리바 MFC 대체품 찾는다…전 공정서 평가",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93bUhfRGJmdF80Wi1zLVpSX0FodFVLTFYzTHVPRGMzR25fVHBHSkhINDNLa0ZlUU1pN005SUJ2U2tCWjNkaUYwYXJBSzlxbG9NYjl5LUFjWmIyRjdzdmp5UEJvNWk2QQ?oc=5",
+      "source": "디일렉",
+      "date": "Thu, 17 Dec 2026 07:21:56 GMT"
+    },
+    {
+      "title": "하나증권 “삼성전자, 올해 주주환원 100조원 넘을 것”",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wUU4wN1hoQ1ZncHdXajhfTkZRNWJnMXZqYTM1R3kydndyQ1RiS1JVSmxsNzdfOXhKY0o1elh6MFhmcjAtQnZ4ckFXVmxQOXI5X3c?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Wed, 16 Dec 2026 23:56:39 GMT"
+    },
+    {
+      "title": "“삼성전자, 100조 주주환원이 주가 하단 지지…40만원 간다”",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ29uVEQxaUVrRW1UckFRUHgyamkzMXVqd2VnVDR2dW1nb3JTZ3Z3dFNjRlZpcEF5VVV6OWduSUw0blZTMlNGZXg4SXBDMjNTbUY2RnhsTnFVOUwyNnQ1TTRkaWxpS1FzMVRVdWJESlZFOHdab0RqdVFFNkY2Zi1Odw?oc=5",
+      "source": "이데일리",
+      "date": "Wed, 16 Dec 2026 22:57:28 GMT"
+    },
+    {
+      "title": "“삼성전자 주식 다시 오를까”…반토막 난 주가에도 ‘과도한 조정’ 나오는 이유",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQSGhRUUh1eFprbWl1WEkzUTdyUlJzMm5xWUZKZmY0TTNSWTZ4dnR2RWY2UWJ2RldzZGZpYU1tODQyTFpHdlFIdkJMbjlsOFBiaElWRlJrNF9mSjg?oc=5",
+      "source": "경기일보",
+      "date": "Thu, 17 Dec 2026 00:08:32 GMT"
     }
   ]
 }
