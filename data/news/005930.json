@@ -1,26 +1,14 @@
 {
-  "updated_at": "2026-12-18T11:10:19+00:00",
+  "updated_at": "2026-12-18T14:16:59+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
-      "title": "삼성전자의 '반격'…하이닉스에 내줬던 왕좌 되찾는다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMTRCTE84R1RRNzA5dTlXUXN0NFFDQ2ZBNG1WTE5hZmJFemh4a256NzYwNjFwaVY2bWZ4bzRqOTdIX1hSN2czZ0JpS3VWV2NmOVdMeU0tS3BZQQ?oc=5",
-      "source": "한국경제",
-      "date": "Fri, 18 Dec 2026 07:07:12 GMT"
-    },
-    {
-      "title": "삼성전자, 2026년 D램 시장 1위.. 1년만에 탈환",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBZ01HRjNJdDNETXZNWGszTzlfRXFYTnlxbU9Ud0t4VHdWd0lMdmJKYjNYa1k2aDlkNmRZT1BfLXB0OUJVZkVNNmI2am01STdpR2RNeVFn?oc=5",
-      "source": "매일경제",
-      "date": "Fri, 18 Dec 2026 09:15:29 GMT"
-    },
-    {
-      "title": "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2E1My1ZbTRJOW9MT0l5cjZNUndHRGg2emQ3d2haeDF1a2ZQcGN0bjUxTGttLWtXYlRMeWFGSHhKckp0NldodGg5VlJRQU52c2M5S0RzX1dlWUdYRmZGNjl3cDk4Zmdsb09kd1dEWFhGNE04cnJlYm9VRUJrdXA4OV9B0gGWAUFVX3lxTE8yN3VkWnNIT3NvM2ZNcWJwdWFHTnNVc19UOWdVMTZZS1FQX1ZlRHRYSGFfckpNWFFkSG5LR2hhN0NqTkNKMFJYZEU1aVg3WlY3ZXM0bXlhbmZCV21OMXpYUUxETmpWZmc2MGxsZVZKZ2pIUG1iNUFxYnVwa3Ywbm51bXhhdzR5b1luWGsyUnFBaHc1QkpPZw?oc=5",
-      "source": "Chosunbiz",
-      "date": "Fri, 18 Dec 2026 08:29:00 GMT"
+      "title": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlZxNW5MQk1MTVpXVnM1d1o0ZjdSV0N3dDE2Rm1sM21BUXYxOGxhNmRvYXlVa2t1NmNRMTFTR1JCUkxNY0Z3aUNTSkVGZFJuNzNGNWNPTWl0U2ZuMHhTVk9KaWJYcEIzSXVGRlhzbUwwOWdlWkhRZ1hWbWhocFVKTUwxNA?oc=5",
+      "source": "조선일보",
+      "date": "Fri, 18 Dec 2026 05:08:58 GMT"
     },
     {
       "title": "삼성전자, 텍사스에 반도체 공장 3개 추가‥한미정상회담 앞두고 181조 원 투자 확정",
@@ -41,22 +29,10 @@
       "date": "Fri, 18 Dec 2026 02:06:52 GMT"
     },
     {
-      "title": "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVRUV0tOTkxwMS1oZDg1NmFzOUR6d21haFVwUElOaHN5ZTU1QmRGNnFIcnZDaVF6NVRPUlBfUkZQTkVidDlaLTZBUmNNNGU3X3NKQ3JEOVBGem5xZEFfS0g4aDdhTXJaTWF5ZkYwNXF1WDVSV1NYQzRxY1FHdnNXMjN30gGWAUFVX3lxTE5Ca2VEc2ZzeU9aOEo0dnRsWHZDd2prZkUyNzB6UE9kWWlSNUdKenRTVm5zOUxjN0dLU0htZVlXYUVqQk9FS0k3QWFmeWZLU3AtTElQNGtWY0xHejd4R1Y3Smp1akx1WkpuN0VoWmxtWW1FT2tucVR0UUIycXM0ZTJXa3NGVkhBemNMSmpmOHVEdjB2Nm1ldw?oc=5",
-      "source": "Chosunbiz",
-      "date": "Fri, 18 Dec 2026 08:36:25 GMT"
-    },
-    {
-      "title": "“삼성전자, 멕시코 오븐 생산 중단⋯신규 투자도 전면 재검토”",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpM2MxTV8wUzFnTERzUXFqWlBpN3BtTlZDTWFqZkN5X21kLVNVTGg3ZVBmMHFQdk1CSjRBNFZXNndLQjNwSndtdkRNMHhxNVBvai1Pbg?oc=5",
-      "source": "이투데이",
-      "date": "Fri, 18 Dec 2026 07:21:00 GMT"
-    },
-    {
-      "title": "삼성전자, 멕시코서 오븐 생산 중단…\"글로벌 생산 재배치\"",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83dkVXTGxiOHdTN3o3bkQyT3c3WlZNZzhGZU5IeGlOQjdDU3B1ZzQtQmVZUmotb2EtSTlNZEFiN1JCQ01GZDhkOHh2QnlKa1A0dEU1Q1lWV2JYcEdodk9HVjh5TEdBS19xeE1mT1YxcUc?oc=5",
-      "source": "연합인포맥스",
-      "date": "Fri, 18 Dec 2026 02:07:03 GMT"
+      "title": "\"삼성보다 이랜드가 편해요\"…돈 안써본 대기업이 피곤한 금융사들",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlloZF9udGZ0aGpYX2Q4UjZ0Rl9uVldaWjV4UDljZ0w3ZmYzdC1sTmVhaTlwd0lLYkV5WXVKcmRiaDhoeGJKbERoLTQ2N1ZCTmMxa1ZhNkxRS0VsU1ZwZTB5NnRNRTlFY1Y0enFlMW9IWldseEtYanFGXzNEM25oa1FnQQ?oc=5",
+      "source": "인베스트조선",
+      "date": "Wed, 16 Dec 2026 22:02:58 GMT"
     },
     {
       "title": "삼성전자, 엔비디아 ‘지포스 나우’에 HDR10+ 2종 기술 적용",
@@ -71,28 +47,52 @@
       "date": "Fri, 18 Dec 2026 01:34:42 GMT"
     },
     {
-      "title": "삼성전자, 엔비디아 게임 '지포스 나우'에 HDR10+ 기술 적용",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1eVNjSndXa296RHFLRHNOdUYxdmMyOUVtU2VKQ3JqRU5oNXB6ZWZjX0tCWlM0b24yN3Nnb3R3MXBCeHV1RkUzZzI5S1NoNWdOZUJKNEFpSGZmaTjSAWBBVV95cUxNM0J6RDVvM21jbXJiMExpSzZlZHJDZ1puRjQ4Nm01YjZlUDBzVFBMVXBZYkItRVItRkFJTEdlbXRlMHBwZ0h2MUlnMGdUc1JwcHpsM3pkbjU2TXlPbGcwT1Y?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 17 Dec 2026 23:35:24 GMT"
+      "title": "삼성전자-엔비디아 '맞손'…클라우드 게임 화질 높인다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyVHJJUnViS2FEc3VEZzJNODN6V0NMcVZKN2pEcEZOTlhVdFpUUDZXMmktUlY1eGRkbUJ6V2dMa2lvV2I4OElaTGQ1ZUNnb1lydE9QN1JQLUNYcEZyUVp2ZUw3LWE?oc=5",
+      "source": "뉴스1",
+      "date": "Thu, 17 Dec 2026 23:37:03 GMT"
     },
     {
-      "title": "[종목이 보영] 삼성E&A, 삼성전자 따라 바뀌는 주력사업",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WQXJTUFMyWDJoU29nbFhjZnE3cjQwYzhpZmw3LUl2QzlQcndoTkxDb0hBTS13eEpZYU1Xb0JWdWxaSzVRWXlWRWhfc2pKd2FXQ29HNjJ0R1RIM2t5RkZSMUpXRnBtODgycVRVMkNJc2tDRUXSAXdBVV95cUxPWnVIUkVyN0dLRkJGSGhKd1A0U3hLWkFHZnVOeXhDVUxNYWZ6Q1pyZ2xObE9MVGI3MDVGQWc0MHhVZW5SNHowZmNLZUdydXlTZUJVVnZJNWVUUW1Vb1lUbnlEMzhKYVk5ZzI5bDkyVlhHLVJURmNxYw?oc=5",
-      "source": "스트레이트뉴스",
-      "date": "Fri, 18 Dec 2026 07:35:25 GMT"
-    },
-    {
-      "title": "\"삼성보다 이랜드가 편해요\"…돈 안써본 대기업이 피곤한 금융사들",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlloZF9udGZ0aGpYX2Q4UjZ0Rl9uVldaWjV4UDljZ0w3ZmYzdC1sTmVhaTlwd0lLYkV5WXVKcmRiaDhoeGJKbERoLTQ2N1ZCTmMxa1ZhNkxRS0VsU1ZwZTB5NnRNRTlFY1Y0enFlMW9IWldseEtYanFGXzNEM25oa1FnQQ?oc=5",
-      "source": "인베스트조선",
-      "date": "Wed, 16 Dec 2026 22:02:58 GMT"
+      "title": "“삼성전자 덕에 일감 쏟아진다”…삼성E&A 목표가↑",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NVWV5aC00ejl3c0xLUEJ4eUJKVDZyRHJkaGl5UUhPaWk4ZVhJRGU2UTBUSVZiN2thQ0ktZ1dFZDhtS0FmNXhhZWhaWUVyRmEzWFE?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Thu, 17 Dec 2026 23:33:44 GMT"
     },
     {
       "title": "'삼성전자 로봇회사 인수' 내부자 정보로 24억 챙긴 임직원 등 기소",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrdWowaTcwVXpSdE0tUndtSE52ZG94bG9SeVBqZWhYZnpDLUgtU245LUkzYk9UT25DTDJVNXp4N2tmVF9sQ3ZJUVN3Qm5QTmNFb05LSmYzaUcwdEVOM3RlNERyajg3cXhYQ3J2YUpVQXJna0M1QUs0R9IBeEFVX3lxTE96ektxWmNPOV9YeWItVDBpNWJTVVc0RzNtZ0NJQUd5QXo5dUJjZlBsM2cyQzVLVFRjUTJEbHAtTW5uS2xxaEdpV19xZzZ3WDkzeTBINF95amNNdFRJaXY4ZVE4Q0JnSlNXd2M4cHFWdFRlbjBYaGhaLQ?oc=5",
       "source": "MBC 뉴스",
       "date": "Thu, 17 Dec 2026 06:05:30 GMT"
+    },
+    {
+      "title": "“삼성전자, 멕시코 오븐 생산 중단⋯신규 투자도 전면 재검토”",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpM2MxTV8wUzFnTERzUXFqWlBpN3BtTlZDTWFqZkN5X21kLVNVTGg3ZVBmMHFQdk1CSjRBNFZXNndLQjNwSndtdkRNMHhxNVBvai1Pbg?oc=5",
+      "source": "이투데이",
+      "date": "Fri, 18 Dec 2026 07:21:00 GMT"
+    },
+    {
+      "title": "삼성전자, 연말 멕시코 오븐 생산라인 철수… TV 사업 집중",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQVRUV0tOTkxwMS1oZDg1NmFzOUR6d21haFVwUElOaHN5ZTU1QmRGNnFIcnZDaVF6NVRPUlBfUkZQTkVidDlaLTZBUmNNNGU3X3NKQ3JEOVBGem5xZEFfS0g4aDdhTXJaTWF5ZkYwNXF1WDVSV1NYQzRxY1FHdnNXMjN30gGWAUFVX3lxTE5Ca2VEc2ZzeU9aOEo0dnRsWHZDd2prZkUyNzB6UE9kWWlSNUdKenRTVm5zOUxjN0dLU0htZVlXYUVqQk9FS0k3QWFmeWZLU3AtTElQNGtWY0xHejd4R1Y3Smp1akx1WkpuN0VoWmxtWW1FT2tucVR0UUIycXM0ZTJXa3NGVkhBemNMSmpmOHVEdjB2Nm1ldw?oc=5",
+      "source": "Chosunbiz",
+      "date": "Fri, 18 Dec 2026 08:36:25 GMT"
+    },
+    {
+      "title": "삼성전자, 멕시코 오븐 생산 접는다…신규 투자도 전면 재검토",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XdllHRWh2eEJQaXVzSmI5NjZILUxEZ2h1WTdLZ1FLMGZSTG1hNjBIRnNNVXNPZGpNbGdGZlE0MlNfVjQ2WEI0VGRHal9rblhab3lFc1Aya2NjYUpBTFJpRk1jQ0VkeEFpWXl6UUJ3bGc2UTg?oc=5",
+      "source": "마켓인",
+      "date": "Thu, 17 Dec 2026 23:43:29 GMT"
+    },
+    {
+      "title": "[Who Is ?] 박학규 삼성전자 사업지원실장 사장",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lTWJKU1ZSS1ExLTNQSldESU8tV3YxWXNfN1lTenEtYkFMeHQ0Um1wY1NrUFFSdzJTTG1pVmRHdFdZSWw2bFBKYjVhV05KVXY1R0l0ZkEwVmM4TUJrZHozaHNEOGdpRTFnckpfRC12UGFWSlU?oc=5",
+      "source": "비즈니스포스트",
+      "date": "Thu, 17 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "title": "\"크리스마스 이브 전후 방심할 때 들어온다\"…삼성전자·하이닉스 배당 수급 주목",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Q3B2VDY0WExWZ3FYWk1fbFd3ZW5VZGktVHNuekhSeVZPRW9LQWJOMjFvTjZHdi1ZUFZSbkJxT09oS0ZQWXJPNjVGeXpkM1VCeDFaTWlxZk9EUUlNa0lYbNIBeEFVX3lxTE5nMWtMQXF1TUlhVHU1MjU1Z3lDZHRqTThlcHB4bEZaTkN1REN6N3dIelEwaUViVF9JTENqVDJOZzIwZjFsczZFV2x4NDdxc1o4WjlsNDJLdGltS2pPYXBud19sTmRJSnJzQWpfTkxzWjFJWm1DMWZ4bg?oc=5",
+      "source": "뉴시스",
+      "date": "Thu, 17 Dec 2026 15:00:00 GMT"
     }
   ]
 }

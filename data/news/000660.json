@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T11:10:20+00:00",
+  "updated_at": "2026-12-18T14:17:00+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
     {
-      "title": "1위 내줬던 삼성전자의 무서운 반격…1년 만에 판 뒤집는다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yZVlFTF83Y0lIX2txRkVkLUtPR3hyTTVrdm9oNDBvOEkxckxPMHlXZEdJd1c5dnBaLVRULXoxR3JMek5wVFk3cEVFVEhwaENxR2t1ejNuMXc5QQ?oc=5",
-      "source": "한국경제",
-      "date": "Fri, 18 Dec 2026 06:04:12 GMT"
+      "title": "AI 서비스마다 ‘최적 메모리’가 다르다… SK하이닉스, 소자부터 AI 시스템까지 잇는 차세대 HBM ‘STCO’ 플랫폼 IEDM 2026서 공개",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUmRCSWxnNFcwelJzWkxfNElwOThlRTFLRnB4UWhKMktBZFp3ZV84cXYwUUlOZjdldzQxUFAzc2FDNmdZLTdLYnJqTjVWRGlQZzN1eU44di1qdEkwOUE?oc=5",
+      "source": "SK hynix",
+      "date": "Thu, 17 Dec 2026 05:01:34 GMT"
     },
     {
       "title": "SK하이닉스는 딱 1년 군림… 삼성전자, 다시 D램 왕좌에",
@@ -17,28 +17,46 @@
       "date": "Fri, 18 Dec 2026 05:08:58 GMT"
     },
     {
-      "title": "삼성전자, 올해 D램 시장 1위 탈환 전망…SK하이닉스와 10%p 격차",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JQnlQX1VlMEM1YmNVc0NKamo5ODk1NjMzWjFLRXVxZ20tVjRYTktYODVBZ2R2MWRFRWd5Snc0d1RFaWVpMEthQTlzM0EtWkk5N2tGcU5TM0lnRnN6NHRRZ0RDWi0zaHBBSm5WR1ZsRFc?oc=5",
-      "source": "연합인포맥스",
-      "date": "Fri, 18 Dec 2026 04:34:00 GMT"
-    },
-    {
       "title": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUZkFHVHdfLTM3cXRwN1ZqOHNRam1qMW5IZHd6YUN2cmtXSktTZFd5MFVNRm1XVnJwMGs2ZkRJeFFkZ0NmX0VFbDBzTjVVOHd3SGZfRnlRMjcwQzNM0gFTQVVfeXFMT0hiUURaVWt5V2hWaGxYUmNHekxsQnZyN09zQmRNS1ZUQnI4a0tWdlk0ZXdneWVxQU5wOF9nUUx3Qnd1TFVfVWlwTHRjakc5VkZPNjQ?oc=5",
       "source": "KPI뉴스",
       "date": "Thu, 17 Dec 2026 20:30:15 GMT"
     },
     {
-      "title": "D램 가격 꺾이자…\"中빅테크, 삼성·SK 메모리 물량 축소\"",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcGx4eWt4LWw1bmw0TVJKZzQtSEk4RU8zaDQxcWdPdUZKd1F5Q2ZDdlMwXzZWUDZiOVV6MTV5QTM0bXRQOHp5VmhSZjlKa1doVmcxelZLVVFhWEl6ZC1rX3NuNjJSM0t6dE1VLUwycG5VMXExNDEzM3RrNTNfN2NkcA?oc=5",
-      "source": "이데일리",
-      "date": "Fri, 18 Dec 2026 02:00:32 GMT"
+      "title": "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EeVJ3bXpDbW5YQmtZb0pYM01XcktEYWdmYkRxcXRibERQMWJzUUZjQVJpSW1SUlE4WWtkakZuTUxMdmppVFRMbFQzVVY3Y0NrZmdMWjFJbm9hZGvSAWBBVV95cUxQazFfUmxhRmJpUUNGQjFCUS02N3E5alNiNnJfazdGYlc1NU9JUVp5VGxzX2VJc1BWdVVPaTU2aFhqMjE1ZGJubVlHbnlJNzg3R1NCNFpmQ2JkZkMyVkRWeGU?oc=5",
+      "source": "연합뉴스",
+      "date": "Fri, 18 Dec 2026 06:53:03 GMT"
     },
     {
-      "title": "중국 빅테크 '장기공급계약'도 흔든다, 곽노정의 SK하이닉스 반도체 업황 방어 논리에 균열",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BMVgtSGhBSlZGVzNDcUsyMUJOOW9TWmhoalYwc3V5U1c0ci1FVzRlaUk4ZEhjeG9WeHNzVE9Odzh5OTR1Qkc3Z3YyQ1RTT3ByOGpOdXloVFZUVHBjZ0xIbl9CaUtIN205TXd6OE9tenZFUVU?oc=5",
-      "source": "비즈니스포스트",
-      "date": "Fri, 18 Dec 2026 02:25:51 GMT"
+      "title": "7兆 던진 外人의 변심? 삼전 팔고 하이닉스 담았다[핫스탁](종합)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0waEwtaVl6a0VhR1lMamZ0Um9FUDM2NjNoTTQxRnh1anlaakxoaDhBbGNOcktXM2dZY3ZfeUhKaGtMRGNoeEpSXzcwa200RDJxTWotQkswa3Z1eUxNYjczStIBeEFVX3lxTE14MUltU1gxbWxSYURzdUZaTzJyYjhMUUVwVDJSU2JYUnlodV9SZ0RDeWhSQW5wYkpucGVmS2o0WFpoV2QyMzNiaDhybnJjYVBhUm15cWVyX0dDTTlRRWlvc1kybDEyZ28tb3pBNXBLVjZJUXFmNkx4ag?oc=5",
+      "source": "뉴시스",
+      "date": "Fri, 18 Dec 2026 07:24:07 GMT"
+    },
+    {
+      "title": "美마이크론 \"내년 HBM 시장 3배 커진다\"···삼성전자·SK하이닉스 '기대감'",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CVFFMajVKWXEtbGN1QV9NUDVlTmdiLTllejA2bEdvWmljRGNWSDdwNDJuQ0JCLXYtdm9zM0RmVFBTYjF3V3Y3b0RLLXNiejRYTmlZMTBlUkxNZnZ5Wng0RE1sekY2enI1a2c?oc=5",
+      "source": "서울파이낸스",
+      "date": "Fri, 18 Dec 2026 01:13:50 GMT"
+    },
+    {
+      "title": "[단독] 반도체 호황 꺾이나 했는데…하이닉스 사장의 반박",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VVlIMVJFaWIxT2hEb3BlOGp5SDQ3dVpFN3RMbndmSC15cFdGU0VDZzdnNVVFQlhOYTR5U25mbEY2aUpULVJZdXhjNUxHQjg3VVJsaFUwelRYZw?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 17 Dec 2026 08:45:15 GMT"
+    },
+    {
+      "title": "곽노정 SK하이닉스 사장 \"AI 투자 불확실성 커져…안주해선 안 돼\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90LVVGZFQ2Q3hCd3RTaU9UdDFmaUNiY2VNelZpd0hIN1lfV1p1bUtER2FaLWRzY01QWkQ1RTU4S1B5cXFZNkJhSmk4N3pvSWREUFZ5SGxvcXJscHVaZ0RmNnFlWGMyMDdnb29meGVDYnI?oc=5",
+      "source": "연합인포맥스",
+      "date": "Thu, 17 Dec 2026 09:11:00 GMT"
+    },
+    {
+      "title": "곽노정 호실적에 안주하면 안 돼…SK하이닉스, 내년 경쟁력 강화 주문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ocmIyNGZFMms0MUYtdDhtOFh6UVpQOXp4TmVNc0E3WVRkUGdSOFVobjZpdW92T29EdnljMmVlNWdaYVZMWHZFQ0ItcE1aWlluZmlzUHk4TTR6QdIBWEFVX3lxTE02c0xYc3dodXkyU2FoZnk0UUNROTg1M01vamZScjROczVOTWV6dk1rbnhzNjExMUM0M0xXbXVISlpLOTZpX3BrVTJHVXFPS0Z3Nm1ndy1Oc0c?oc=5",
+      "source": "아주경제",
+      "date": "Thu, 17 Dec 2026 22:58:18 GMT"
     },
     {
       "title": "용인 반도체 방류수 갈등 풀었다…추미애 중재로 안성·SK하이닉스 상생협약",
@@ -47,10 +65,16 @@
       "date": "Fri, 18 Dec 2026 05:55:00 GMT"
     },
     {
-      "title": "SK하이닉스, 20조 자사주 샀다…2차 매입 종료",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qZE0zWWpNejVHMUUxdTBVUVRyRzg1MGJfMzZ1bmQ3MHNGTUJqeEdZd3ktT2RYbWtDZFJWeDJWZlNQX2xyZjdxMUp6eVBUaTZicG1WalVQWEF5RkJKVUU4THlBNXQzVjZBa1gzRXhCRnI?oc=5",
-      "source": "연합인포맥스",
-      "date": "Thu, 17 Dec 2026 08:42:20 GMT"
+      "title": "경기도·SK하이닉스, 용인 방류수 '55개 항목' 배출기준 더 강화",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsczBwUDc0QUE2SG12aVdoQlJEc2U4WldFNkFDNFlhRWdfbHltR3NaQURiR0hZQ0dUSjRPaVhaUXJTYXdEeFAtNjNvd2lBUQ?oc=5",
+      "source": "전자신문",
+      "date": "Fri, 18 Dec 2026 08:20:43 GMT"
+    },
+    {
+      "title": "SK하이닉스, 용인 반도체 공장 폐수 ‘고삼저수지 우회’… 법보다 깨끗하게 방류",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUjdIeG50TjRycGljaU0zVDN6Z0xuREhzSE5KSXFLeTR1ZmxhX0RVcVQ5NURGTHJiNHYzWTExT3pTTlRLeXBEY2x2ZFNVd1N4M240ZWpNNjViTG1PLUlLaER4YkZMUlZfRnc0SEVLWWJZdGVoeTYwYWszSjRCV1lXcWdR0gGWAUFVX3lxTE92RUJSOVdmTWc1SUc2WExxcjdTTU1fUnBiMWFKYkU1OVp0UUVyZllBYnd4bFd1Yl9SZE8zNnp1Q2E3WVVKY09Ya015cm04RUtxRDV3NzRHUXpzUVpVUWg2SDVrTlRUNVFidWNQS1lqSzU5dHUzZEVNX3d1czMzSEVBLVpFT3oxV0xxM0tYYXlTM3RMM1NiZw?oc=5",
+      "source": "Chosunbiz",
+      "date": "Fri, 18 Dec 2026 04:35:01 GMT"
     },
     {
       "title": "SK하이닉스·기획예산처, 탄소제거 산업 육성 협약",
@@ -69,30 +93,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pZUN6d1VzTjZTdDgxV3IyOGRDUFRsWFZGQkd1NF9sTU9ybTZBMzNkdnV1aE5ZUFpTUlU5ampiQTEwLXB3NmpmWTdBUlVVSGdUYWlfU2JONHJpaW_SAWBBVV95cUxPS1FSR0ZNajBPZjBzczRCcUwyQlFJa3dxMlFPTC16WlJMQU9HRFRfUTZreXQtdlZLSmFnNzhZVjhVa2VlQ0p2TFVKMTRpSmZfT1JrM09PdzBfWXdORFNXUzk?oc=5",
       "source": "연합뉴스",
       "date": "Fri, 18 Dec 2026 03:00:01 GMT"
-    },
-    {
-      "title": "SK하이닉스, TSMC·ASML과 반도체 기술 동맹…차세대 EUV 공정 혁신 가속",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOVk04b2VIakl2VVpqSGY5WFBOOEZpTTV3VlBIalVkNUUxcXNnNVVtZS00M29YX0NSeFVxdVUyUWtCaXQwNW9zcXlwSGpGTVJZeXphbUlIV1UyWVhFZGIwSVlVZHFNcGs?oc=5",
-      "source": "제민일보",
-      "date": "Fri, 18 Dec 2026 05:27:00 GMT"
-    },
-    {
-      "title": "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EeVJ3bXpDbW5YQmtZb0pYM01XcktEYWdmYkRxcXRibERQMWJzUUZjQVJpSW1SUlE4WWtkakZuTUxMdmppVFRMbFQzVVY3Y0NrZmdMWjFJbm9hZGvSAWBBVV95cUxQazFfUmxhRmJpUUNGQjFCUS02N3E5alNiNnJfazdGYlc1NU9JUVp5VGxzX2VJc1BWdVVPaTU2aFhqMjE1ZGJubVlHbnlJNzg3R1NCNFpmQ2JkZkMyVkRWeGU?oc=5",
-      "source": "연합뉴스",
-      "date": "Fri, 18 Dec 2026 06:53:03 GMT"
-    },
-    {
-      "title": "7兆 던진 外人의 변심? 삼전 팔고 하이닉스 담았다[핫스탁](종합)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0waEwtaVl6a0VhR1lMamZ0Um9FUDM2NjNoTTQxRnh1anlaakxoaDhBbGNOcktXM2dZY3ZfeUhKaGtMRGNoeEpSXzcwa200RDJxTWotQkswa3Z1eUxNYjczStIBeEFVX3lxTE14MUltU1gxbWxSYURzdUZaTzJyYjhMUUVwVDJSU2JYUnlodV9SZ0RDeWhSQW5wYkpucGVmS2o0WFpoV2QyMzNiaDhybnJjYVBhUm15cWVyX0dDTTlRRWlvc1kybDEyZ28tb3pBNXBLVjZJUXFmNkx4ag?oc=5",
-      "source": "뉴시스",
-      "date": "Fri, 18 Dec 2026 07:24:07 GMT"
-    },
-    {
-      "title": "애플·마이크론 11조5000억 '미국산 메모리' 동맹…삼성전자·SK하이닉스 공급망 변수",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OUUlqSlQzejZNOHc3X0ZnOFQ5QkloWW1QSWFUSVRRS3gxVFFZajFxQWtaY3M1N3MxSmFEY1ZiSXd3MU1WQW9JbHZCaHF3T0tNcFZJWVJWdm8wNmtmdmlPeTNvbUxuRnhWWFExbg?oc=5",
-      "source": "데일리경제",
-      "date": "Fri, 18 Dec 2026 08:51:15 GMT"
     }
   ]
 }

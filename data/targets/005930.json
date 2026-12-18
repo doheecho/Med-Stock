@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:10:12+00:00",
+  "updated_at": "2026-12-18T14:16:51+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 460000.0,
@@ -36,6 +36,24 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "하나",
+      "date": "2026-12-17",
+      "target": 400000,
+      "prev_target": 400000,
+      "chg": 0.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
+      "firm": "DS투자",
+      "date": "2026-12-17",
+      "target": 530000,
+      "prev_target": 530000,
+      "chg": 0.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
     {
       "firm": "키움",
       "date": "2026-12-14",
@@ -89,15 +107,6 @@
       "chg": 0.0,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "하나",
-      "date": "2026-11-23",
-      "target": 400000,
-      "prev_target": 400000,
-      "chg": 0.0,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     },
     {
       "firm": "한국투자",

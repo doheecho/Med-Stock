@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:10:35+00:00",
+  "updated_at": "2026-12-18T14:17:13+00:00",
   "items": [
     {
       "key": "KOSPI",
@@ -58,82 +58,82 @@
     {
       "key": "USDKRW",
       "name": "원/달러",
-      "price": 1348.49,
+      "price": 1344.87,
       "prev": 1353.2,
-      "change": -4.71,
-      "change_pct": -0.35,
+      "change": -8.33,
+      "change_pct": -0.62,
       "fmt": "krw"
     },
     {
       "key": "EURKRW",
       "name": "원/유로",
-      "price": 1444.9,
+      "price": 1437.0,
       "prev": 1444.21,
-      "change": 0.6901,
-      "change_pct": 0.05,
+      "change": -7.21,
+      "change_pct": -0.5,
       "fmt": "krw"
     },
     {
       "key": "JPYKRW100",
       "name": "원/엔100",
-      "price": 833.4,
+      "price": 829.9,
       "prev": 834.3915,
-      "change": -0.9915,
-      "change_pct": -0.12,
+      "change": -4.4915,
+      "change_pct": -0.54,
       "fmt": "krw"
     },
     {
       "key": "GOLD",
       "name": "금 선물",
-      "price": 3671.2,
+      "price": 3656.3,
       "prev": 3734.6001,
-      "change": -63.4001,
-      "change_pct": -1.7,
+      "change": -78.3,
+      "change_pct": -2.1,
       "fmt": "usd"
     },
     {
       "key": "SILVER",
       "name": "은 선물",
-      "price": 42.825,
+      "price": 42.47,
       "prev": 43.322,
-      "change": -0.497,
-      "change_pct": -1.15,
+      "change": -0.852,
+      "change_pct": -1.97,
       "fmt": "usd"
     },
     {
       "key": "WTI",
       "name": "WTI 선물",
-      "price": 79.92,
+      "price": 81.05,
       "prev": 81.51,
-      "change": -1.59,
-      "change_pct": -1.95,
+      "change": -0.46,
+      "change_pct": -0.56,
       "fmt": "usd"
     },
     {
       "key": "BTC",
       "name": "비트코인",
-      "price": 60168892.0,
+      "price": 59183620.0,
       "prev": 59985836.0,
-      "change": 183056.0,
-      "change_pct": 0.31,
+      "change": -802216.0,
+      "change_pct": -1.34,
       "fmt": "krw0"
     },
     {
       "key": "ETH",
       "name": "이더리움",
-      "price": 1945941.5,
+      "price": 1918194.625,
       "prev": 1922920.0,
-      "change": 23021.5,
-      "change_pct": 1.2,
+      "change": -4725.375,
+      "change_pct": -0.25,
       "fmt": "krw0"
     },
     {
       "key": "XRP",
       "name": "리플",
-      "price": 1028.2234,
+      "price": 1006.4266,
       "prev": 1019.6475,
-      "change": 8.5759,
-      "change_pct": 0.84,
+      "change": -13.2209,
+      "change_pct": -1.3,
       "fmt": "krw"
     }
   ]
