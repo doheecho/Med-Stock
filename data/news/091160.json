@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:34:23+00:00",
+  "updated_at": "2026-12-18T01:25:18+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -33,12 +33,6 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3WFBhcV90LWVuaW5JRms0MkxubzJoYkUxZ2JNSGRXMXZEeDZlLVdHZlpBbkhPbGV3bmM4V0ZzcXZ6NGdFb1F5MVloMEpSaE1nLW9pQnduY19Gdw?oc=5",
       "source": "한국경제",
       "date": "Sun, 13 Dec 2026 08:48:12 GMT"
-    },
-    {
-      "title": "사모펀드, 코스피 시장에서 한미반도체 127.15억원 순매수",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5weURoZEFRWmxWOUMtb1ZWb1lJWWk1T1VHb2oxMl9Hd3M4ZFRxaUZCY0N2dWtrbkNmODlGM2tiS3ktcDY4U1V3Znp5eGNvekRwZHRVQTFTVDN4WmVJdW5YZi1HN3RKXy1q?oc=5",
-      "source": "ThinkPool",
-      "date": "Wed, 16 Dec 2026 07:05:00 GMT"
     },
     {
       "title": "'하락 예감?' 코스피·반도체 추종 ETF서 한주간 뭉칫돈 이탈",
@@ -87,6 +81,12 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yREFRZS1xRGJZUVh0bjlPWTNpVlN3V3UzYmZIUG93dkRWNUhxZDRRYWd6SldMWWIyU0ZnRFZZNlR2dGUydXNONkhrdHRPMXBNaTBZUzRnV2dySEE4YzFhUmtmVFBOdDQxTVBpNy1JTzRFQdIBdkFVX3lxTE55Y0JJUXAzZG93ME01aUliZlUxQ2RxWlNmTEVsX2VuMy04ZWdJb1o3RzdadEgwbTJlc2gwN3RFUWtSYzJ5WDhUMGVuempNdnVDSjAxWXdMSjFQMEhicmxlNkVlX0pvckgtdlZ4UllkSDBRYkJWa0E?oc=5",
       "source": "시사저널e",
       "date": "Wed, 20 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "[ETF 시황] AI 반도체 ETF '와르르'…철강·귀…-증권플러스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RSzFtWVdLYW5pWm9jY3BYRERCQzdMOTYxOUFGYk5GTGJSR1lFamRBSUFONV9ueDNUTFZ3di1XZTNDb3JBNGtFTmNsSE9hdWUxWllfdjdjNA?oc=5",
+      "source": "증권플러스",
+      "date": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세",

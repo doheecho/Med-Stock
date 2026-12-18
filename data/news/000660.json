@@ -1,26 +1,68 @@
 {
-  "updated_at": "2026-12-17T14:34:17+00:00",
+  "updated_at": "2026-12-18T01:25:14+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
     {
-      "title": "SK하이닉스, 차세대 HBM 'STCO' 플랫폼 공개…AI 서비스별 최적 메모리 제시",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vVzlBZFpNdUtwaTZ6OW9iQ3ZGT0l3MGxpd3Y4SHpqWFZETG1CYnBSOFRwVlZOalpfNzBqUEtRVHR1S21salpqMFlpb0Y3aFZialdMNHRB?oc=5",
-      "source": "지디넷코리아",
-      "date": "Thu, 17 Dec 2026 06:11:06 GMT"
+      "title": "AI 서비스마다 최적 HBM 메모리 다르다…SK하이닉스, 성능 검증 플랫폼 공개",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uNzNwWDFoV0ZxVGFmZGwzSFJmTkhmVFhqMHI2YklDYlpTQVdwcFJjejVvb0lXQTJ5N1RJUWQ2SVd5ZWN5cVp5ZzJTTFpxTTVOeHBKYXFEWHRaa09MdmFTQVRsUGlaMkR6ZXpDbU9TQVpkSXBPYlHSAWZBVV95cUxOd1dZbk5FSUgyZ2VFX013STdjOWlPV0tVazJqOHZKMVdLOUYyQnh4NHdVZFpEanoyaDN1SGI1Q1dnaUNnXzV1ajhuQjBLcmRIVWYzLXdJYjBNSGYwUThjazhPZk1kbmc?oc=5",
+      "source": "동아일보",
+      "date": "Thu, 17 Dec 2026 08:48:30 GMT"
     },
     {
-      "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHY0xuS3QxMEtqSHgxekdPQ0pYdTB5ak1PcVJhcUNjdzdCUjBpTm1HbndMY29BQTFJYTBMRVBjVWY1d0xuT2pxOFAwSTZUU3BlSDkza1VoN2lIdExpRWJmOTRfTGRsdw?oc=5",
-      "source": "디일렉",
-      "date": "Wed, 16 Dec 2026 04:57:01 GMT"
+      "title": "자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWS1Biblo4V3JfbE5CSWV5dkxkQzVDTUtVbDF4Vkd1cEh2TFNXbk5mQkdQTFJieFZSbTdkRnpvb1dVY3dyMjQ4T0hUdUk2NTNpbmFra3FLX053dw?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 17 Dec 2026 07:06:17 GMT"
     },
     {
-      "title": "곽노정 SK하이닉스 사장 “AI 투자 불확실성 커져…호실적에 안주 말아야”",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uWW9CbGh4bkFLNm5jUUZMOUpCckRuS1ktVFYwNDJiY1hiX3hxV3N3eVQ0RnhLSVBnN0ItLVNvdUdKZmFrUS0tM3NOaE9VaFM2NElLNVoyWTlHMGlmRXk0aVJ6Rm8?oc=5",
-      "source": "매일일보",
-      "date": "Thu, 17 Dec 2026 13:02:19 GMT"
+      "title": "마이크론 PER 4.5배·SK하이닉스 3.4배…저평가 주장에 매수 적기론 부상",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZjNvT2lNa1pfa2tzazJuU1o5NnFwZEZXSW5vTThGU2Y1ZFl6U2Q0WGs3cW1PM2laWE1VOTY1WkpDU0hhanptOXVxcU5WbDJzOUNkQjlPTEYxenpRQlFJR3dtMkplX2NpbmE2SkJlMnd5YkpSbTQ3SW1Jb0xwTXR5My13?oc=5",
+      "source": "글로벌이코노믹",
+      "date": "Wed, 16 Dec 2026 22:19:15 GMT"
+    },
+    {
+      "title": "마이크론 실적실망탓?…삼전·닉스, 장초반 보합권 등락",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4eGx6eXFqVHUwNVByQ2R4SWxfOC1oMWo1ZGNxdnBvMFkyNUp4V3E3blRhOXFIaWxPWUN4b3VlczcwQlhHZHloZDVZcVBrZ3I2bjg5RFFuZW0xUlHSAWBBVV95cUxOcHIxWXJ0QXltSzJpN3FCcnRndERJT3dwWkJraFdXdXhQQ3Myd1VZLVVzYjJHMThTTmZvMmtDOUplUjhXeDVQc29lTTNrY0VfdFRvakNxMm1wb2RZeWoxV04?oc=5",
+      "source": "연합뉴스",
+      "date": "Fri, 18 Dec 2026 00:39:51 GMT"
+    },
+    {
+      "title": "마이크론 실적 잘 나오면 삼전닉스도 오른다?…지난 성적표 뜯어보니",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Bb0kwM0JzNHJOcEVrMXVCaVN3c1NUaG56VEcyMWlCQkNINHI3ckk1WDJrQk1SaXFYblNzVE9rdkpyX1BsU3ZGX3c5Wll4bEV2Nnc?oc=5",
+      "source": "매일경제",
+      "date": "Thu, 17 Dec 2026 06:28:17 GMT"
+    },
+    {
+      "title": "[속보]삼성전자 0.67%, SK하이닉스 1.06% 나란히 약세 출발",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ZWxOOF83alVxU2dKUGxmckY0UjJtb29MbFRNVzhnbF9sNkhrSGhPUXZZdmJOYjNpTDM5NzZtQVlaUEF4UG1BdGx6ak5sZklRR2NaWkhUbnAzZnQwa2Y3WNIBeEFVX3lxTE5uRlBKT1pLOUJMTkpROURsM2pTam81MFFIbzYtRndUdU51THVPZTlSV0FMNXN1R2VrV3NzTE5iOFFVSG1uc3dsclM3QW1FR21xeUpNMXVGTlcwaGtkVFdZbm1YNm5vTmFNMmhuUnZZUDBsZGxmTmZlRg?oc=5",
+      "source": "뉴시스",
+      "date": "Fri, 18 Dec 2026 00:03:00 GMT"
+    },
+    {
+      "title": "KB證 “2028년 메모리 공급과잉 우려 시기상조⋯삼성전자·SK하이닉스 최선호”",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2N00zRDR3bVpSVXNSVjdvcDB2Tnc3c0g5amR3dWZsbi03S2FMNzZpVHhTWndUaFlGTGI0YWlweTFwUjAtdXZDMlJLMXJSaEVEeVJiUg?oc=5",
+      "source": "이투데이",
+      "date": "Thu, 17 Dec 2026 22:57:00 GMT"
+    },
+    {
+      "title": "KB증권, “2028년 반도체 공급 과잉 우려는 시기상조”",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnpyUUk5MmtUbm1rSVV1R29rNFB3OGRWQ0FSMTQ2M2huQnp4NkxWYmRjRFdJQWZzYnhtV1ZrWWUzbGJuNkdWNVk2bHUyLWZ2Tkl1eXpkVkU4aFVUd19FR3FGZkZLUmZ5VnBjR25RUTJtZ2xVUklHeDR4d0xJeTU5YVlnRHhhWVUz0gGcAUFVX3lxTFB0RzJvOUprc08zcm40RkJnQ1BWelJpMndHX1BrY1RSRmdhS0J5SzI2VzlKNnZpemVlV3VzUmVEMTdORVZfdlhZUktLQWZCQi1OV3ZScldoc0VtTDZ3V2o0MzFfdFN5Z29TX1BKY012V1EyUnRHQWZoVmpEdFh5RUpuc0haT25sT2w2REpEdEJTNExrekllLXNFdHY0TQ?oc=5",
+      "source": "Chosunbiz",
+      "date": "Thu, 17 Dec 2026 23:26:00 GMT"
+    },
+    {
+      "title": "\"삼성전자·SK하이닉스 등 메모리 3사 재고 3주치 불과\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqN29FWkwxN1Y1ZE85dnhRRllJQk9nMVFIVTMtRmxTdnI4b0NtQnRQdXNmandfYXhMRWNPR1RVc0FCSEpUX3BmVmc0b0pyOUU5RVNYNmJVY1ZlNkhTU3JOVWNFWUEtWlBLblNpTno1ZXE?oc=5",
+      "source": "연합인포맥스",
+      "date": "Thu, 17 Dec 2026 06:40:40 GMT"
+    },
+    {
+      "title": "곽노정 SK하이닉스 사장, 호실적에도 ‘겸손’ 주문… “새로운 각오로 내년 준비”",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSHRURkVNNGsxc1VPZklIamg1OUVaZV9fc01ibThpTTE2eFZISnl6NnRtUmtxX1lvTENwaVp2WlVOQi1ZU3FMZzdNYXNaZUlqMHFaUzlXb0dFRmozcGx3ZHJ3ZTZDdFNwWXA4MVBCNklsRXR1NnRCSmo1RlM2bzM3NERR0gGWAUFVX3lxTE84bzNvX0E0X3FIVmd3UW9DRlMyMkJycWhfNkFoZl94TkQ0MUxJcWg4YnFEYUJCZkU0YWgtZzhVUW83aWQzMVE5by1TT1FMOTZlWjFaOXY5RUUxUTU5WVBxSUFPc1lVb2JRZF9sV2xtTlRSdFN5WE03Z25HR3EzV2JrMldkbmxqazQxNjRrZ2U5bnlGOHFFQQ?oc=5",
+      "source": "Chosunbiz",
+      "date": "Thu, 17 Dec 2026 09:23:00 GMT"
     },
     {
       "title": "곽노정 SK하이닉스 사장 \"AI 투자 불확실성 커져…안주해선 안 돼\"",
@@ -32,37 +74,7 @@
       "title": "[단독] 반도체 호황 꺾이나 했는데…하이닉스 사장의 반박",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VVlIMVJFaWIxT2hEb3BlOGp5SDQ3dVpFN3RMbndmSC15cFdGU0VDZzdnNVVFQlhOYTR5U25mbEY2aUpULVJZdXhjNUxHQjg3VVJsaFUwelRYZw?oc=5",
       "source": "한국경제",
-      "date": "Thu, 17 Dec 2026 08:45:15 GMT"
-    },
-    {
-      "title": "자사주 매입 진심인 SK하이닉스…내년 추가 매수 시나리오",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWS1Biblo4V3JfbE5CSWV5dkxkQzVDTUtVbDF4Vkd1cEh2TFNXbk5mQkdQTFJieFZSbTdkRnpvb1dVY3dyMjQ4T0hUdUk2NTNpbmFra3FLX053dw?oc=5",
-      "source": "한국경제",
-      "date": "Thu, 17 Dec 2026 07:06:17 GMT"
-    },
-    {
-      "title": "SK하이닉스, 20조 자사주 샀다…2차 매입 종료",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qZE0zWWpNejVHMUUxdTBVUVRyRzg1MGJfMzZ1bmQ3MHNGTUJqeEdZd3ktT2RYbWtDZFJWeDJWZlNQX2xyZjdxMUp6eVBUaTZicG1WalVQWEF5RkJKVUU4THlBNXQzVjZBa1gzRXhCRnI?oc=5",
-      "source": "연합인포맥스",
-      "date": "Thu, 17 Dec 2026 08:42:20 GMT"
-    },
-    {
-      "title": "SK하이닉스, 20조원 규모 2차 자사주 매입 완료…추가 매입 주목",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDTDgzamFDWUJNVEVqVUdRZXM2enZyTngteTBhYmNRU0ZZLXJNM2Z1OGpxQ3hNbUVoMU1LTEZCTGNURldJc2puSlZWLUhHV2hUdS14eEExXzVkM0VlWEZJSlRKMWQ?oc=5",
-      "source": "매일일보",
-      "date": "Thu, 17 Dec 2026 12:43:47 GMT"
-    },
-    {
-      "title": "SK하이닉스 안현 사장, 스톡옵션 행사…71억원 상당 주식 취득",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5meDQ0WXV4LXhNMGUteEZmTGpfZy1xbEEwUUp4OXVGZkQ2cEUzbFdNamRORlZ0cS1qeFVkNV9ydjRpSG1yRHFPS1B2cGtqTWEzU2hXS0ZUOEpETnpTZ3Y3clczUTRKUV9YZVltZkRUb2Q?oc=5",
-      "source": "연합인포맥스",
-      "date": "Thu, 17 Dec 2026 09:11:11 GMT"
-    },
-    {
-      "title": "원익IPS | 삼성전자 P5·SK하이닉스 Y1 신규 투자 확대, 2027년 이익 성장에도 업황 정점 우려",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmxXR2hZYW55X1RrQkItMndiZEZ4bnpOblgyTU9tNHVuUnpvZ05yQ29nVmFpQmFxNm9BczQ3ekFGOG1fVDQ2M3FzQUQyOE5OdmExaXJZdllJYmhLM2c1OXJlei1VcTNXNnNQSlZ0bmZxaHVkQTNFaDhVQ285UjdPU1VrTVRvaTVU?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "date": "Thu, 17 Dec 2026 07:08:00 GMT"
+      "date": "Fri, 18 Dec 2026 00:26:00 GMT"
     },
     {
       "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청",
@@ -71,28 +83,16 @@
       "date": "Thu, 17 Dec 2026 05:00:01 GMT"
     },
     {
-      "title": "제너셈, SK하이닉스와 80억원 규모 공급 계약",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jRWEyZE9vRmFaY05LSjZrQWVFb1hmdTNpYWFVcHlYZXAtcHdKSEpYd0NlNGFGcGNlZDFFY1ZVOXAyN1NJYlc5M0d2cnRUcXpfRXM0RFprUVpJX2dhdUg2a2ZKWFlkbXBZb1VsTGE0c2lVdkE?oc=5",
-      "source": "마켓인",
-      "date": "Thu, 17 Dec 2026 08:25:29 GMT"
+      "title": "노동부, 삼성전자·SK하이닉스 등 반도체업계 안전투자 확대 요청",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85b3ZKekxxVzlxX2hhSm0yZUVnclJMQWh6Y3RmVllHYTZaSzBPSUtmb3h4RjlfUlhlbWdqdXhtaS1mSVR1TWJ0ZW51YklQSnpJRXJXQ0V3aHhsc2dqSEg3TkxDNzFab1g5QXZrYXhzSFBWNXRGYUFYQdIBeEFVX3lxTE95OXp6ZmJiSTlEeW5aMW9FM293TG5YNFVtd3JDWnFaZHdaTEJfY2JOODFSZVVGcFRHWlpHMGk0dnMyUVR2QXRGbHdMa2VGQkNuY1htUi1PZUplUF9GV3NYNnlTanUxNGFWcFRQQ0tKYjlpSFIwd2dScQ?oc=5",
+      "source": "MBC 뉴스",
+      "date": "Thu, 17 Dec 2026 07:31:39 GMT"
     },
     {
-      "title": "특징주, 삼성생명-S7(삼성전자/SK하이닉스 등) 테마 상승세에 5.03% ↑",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tZ1dITjIxZWQ5UU00ckFPQVZQZGxzbjZENGtGZHZESUhrd3ljb0lkTlgzUmNiV0FaWlFuYjQwOU01QTUyS2RHc29EcmJ3XzQ1Z3c?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Thu, 17 Dec 2026 00:05:56 GMT"
-    },
-    {
-      "title": "반도체 호황 정점론 속 삼성전자•SK하이닉스•TSMC, 해외 투자 확대 왜",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBGbmVSaV9PT2tYNnpaYXFScGVhTnNDSTJqSzZqT1paZjNjQVQtSmlVTUt0NGdRMHVtRU03ZVRZM2tCTDNDdF9PNURsX2FDM0pHeHFtRU9aYnhjZw?oc=5",
-      "source": "브릿지경제",
-      "date": "Thu, 17 Dec 2026 05:13:00 GMT"
-    },
-    {
-      "title": "AI 서비스마다 ‘최적 메모리’가 다르다… SK하이닉스, 소자부터 AI 시스템까지 잇는 차세대 HBM ‘STCO’ 플랫폼 IEDM 2026서 공개",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhUmRCSWxnNFcwelJzWkxfNElwOThlRTFLRnB4UWhKMktBZFp3ZV84cXYwUUlOZjdldzQxUFAzc2FDNmdZLTdLYnJqTjVWRGlQZzN1eU44di1qdEkwOUE?oc=5",
-      "source": "SK hynix",
-      "date": "Thu, 17 Dec 2026 05:01:34 GMT"
+      "title": "반도체 설비 늘자 사고 위험↑ …노동부, 삼성·SK하이닉스 점검",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JRHZUTmFpN2hnSGt4TVk1MHRnWkRCSW83R1JQQV9aTU4wN0I3bGxvWnhlU25Md2lnV041SG1BUFVXNVF0NE1CUlowWHZENDBEd05xZW1zQVliTUhDLUppUzkyTQ?oc=5",
+      "source": "뉴스1",
+      "date": "Thu, 17 Dec 2026 05:57:21 GMT"
     }
   ]
 }
