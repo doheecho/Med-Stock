@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-18T14:17:04+00:00",
+  "updated_at": "2026-12-19T01:12:00+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
   "items": [
+    {
+      "title": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Hc25Ea2Nrd0cyTkRRT0JCZWJCdlYzdUttdHRFcDNKeG9yOHFlSURmVG40ZnVIUC1FejZkSVExVmxITFhhSTRHMHR2eG5nRlRybDBGRUZpM1Nxc2lKM29nRDI1Y2lZNGtUT1E?oc=5",
+      "source": "비즈워치",
+      "date": "Fri, 18 Dec 2026 23:00:03 GMT"
+    },
     {
       "title": "[ETF 시황] 반도체 관련 상품, 수익률 상위권 독식…게임·로봇은 급락",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90Zm45Rl9FYVhsUWFXbEw4YjNMd3NNVVE2ZFBURm5LX3BubC0yb2JFeEw3Z0FVQmhTZWs2X2lqVGJuOExhUGl2SFpoNmlTSHhMRW9vVGtVRlZEQ0lL?oc=5",
@@ -17,16 +23,16 @@
       "date": "Tue, 15 Dec 2026 14:14:00 GMT"
     },
     {
-      "title": "반도체 ETF 강세 속 코스닥 1.08% 하락 마감",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJTeFE2X1NXS0UxOTV4ZG1GNE91cHZKYmY5eE1KLTVUUVB3LUUtRWx5TEYwNjNrWmNFdzhmV0FNUzVGRzdiZ3FaQVhzSy1yWFdmenM0Q2tBNGx1SExWbFVrMGVUVEhBQ1IyV2V0TW4wUjRkNjFKb2JpclQ3TnlhNWJ5RW1SdllxV0hfeENHNTRaSWhGRmEtRg?oc=5",
-      "source": "데일리바이트",
-      "date": "Wed, 16 Dec 2026 07:14:33 GMT"
-    },
-    {
       "title": "[적중! 대박 예감] 'KODEX반도체 하나에어로' 내일장 예감 좋은 대박 종목?",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lZW1udlR6UWRfOFBPTGpPZWhTZ1ZkSjJJUEw3Wl8wUjhFZGpmTTJHaTZqX1RWMkFUZENBaXN0UDIzMDRRaDR2TFljY0hMYVN2Ym5ORnZqWTVsY0VRaFMzLWg4aWRTWmps0gFuQVVfeXFMTVZTallVMmJoOWFReG9FNmQ4WHlhZkRqWWlPellYMnZ0LUhTR1JHNlVtWnJCV3l3eDdSV2FpX1VNaVNtRXdSeS15ZGZfc2R1Z09jbUEwNTczRERvdS1fdlNYMV9fbkNoS2hmalIwdGc?oc=5",
       "source": "머니투데이",
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "반도체 ETF 강세 속 코스닥 1.08% 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJTeFE2X1NXS0UxOTV4ZG1GNE91cHZKYmY5eE1KLTVUUVB3LUUtRWx5TEYwNjNrWmNFdzhmV0FNUzVGRzdiZ3FaQVhzSy1yWFdmenM0Q2tBNGx1SExWbFVrMGVUVEhBQ1IyV2V0TW4wUjRkNjFKb2JpclQ3TnlhNWJ5RW1SdllxV0hfeENHNTRaSWhGRmEtRg?oc=5",
+      "source": "데일리바이트",
+      "date": "Wed, 16 Dec 2026 07:14:33 GMT"
     },
     {
       "title": "\"월급으로 계속 물탑니다\"…88% 폭락에도 못 놓는 '이 종목'",
@@ -75,12 +81,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03NFBEQnE5N3p2UGRybG05clZWNE85TlhVeVJVUnRDRnc5RGVMOU5BcEcxa1VCV242VkQ2UGg0aXh2SHlVRF81WXpGemtZN21qTDZYbEhuRG1LQk9RNThSZWVjakVZbW5naEdHb0pkVUdyUQ?oc=5",
       "source": "KB Think",
       "date": "Fri, 29 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "삼성전자·SK하이닉스 레버리지 ETF로 한미반도체·DB하이텍 주가 폭락?",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yREFRZS1xRGJZUVh0bjlPWTNpVlN3V3UzYmZIUG93dkRWNUhxZDRRYWd6SldMWWIyU0ZnRFZZNlR2dGUydXNONkhrdHRPMXBNaTBZUzRnV2dySEE4YzFhUmtmVFBOdDQxTVBpNy1JTzRFQdIBdkFVX3lxTE55Y0JJUXAzZG93ME01aUliZlUxQ2RxWlNmTEVsX2VuMy04ZWdJb1o3RzdadEgwbTJlc2gwN3RFUWtSYzJ5WDhUMGVuempNdnVDSjAxWXdMSjFQMEhicmxlNkVlX0pvckgtdlZ4UllkSDBRYkJWa0E?oc=5",
-      "source": "시사저널e",
-      "date": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
       "title": "[ETF 시황] AI 반도체 ETF '와르르'…철강·귀…-증권플러스",

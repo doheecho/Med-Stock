@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-18T14:17:26+00:00",
+  "updated_at": "2026-12-19T01:12:15+00:00",
   "ticker": "069500",
   "name": "KODEX 200",
   "base_index": "코스피 200",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "constituents": [
     {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 31.2,
+      "weight": 31.04,
       "price": 177800.0,
       "prev": 180800.0,
       "change": -3000.0,
@@ -17,7 +17,7 @@
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 25.14,
+      "weight": 25.16,
       "price": 1224000.0,
       "prev": 1245000.0,
       "change": -21000.0,
@@ -26,7 +26,7 @@
     {
       "code": "402340",
       "name": "SK스퀘어",
-      "weight": 2.48,
+      "weight": 2.45,
       "price": 713000.0,
       "prev": 734000.0,
       "change": -21000.0,
@@ -35,7 +35,7 @@
     {
       "code": "009150",
       "name": "삼성전기",
-      "weight": 2.04,
+      "weight": 2.05,
       "price": 980000.0,
       "prev": 994000.0,
       "change": -14000.0,
@@ -53,34 +53,34 @@
     {
       "code": "005380",
       "name": "현대차",
-      "weight": 1.34,
+      "weight": 1.38,
       "price": 274500.0,
       "prev": 266500.0,
       "change": 8000.0,
       "change_pct": 3.0
     },
     {
-      "code": "068270",
-      "name": "셀트리온",
-      "weight": 1.25,
-      "price": 211000.0,
-      "prev": 213500.0,
-      "change": -2500.0,
-      "change_pct": -1.17
-    },
-    {
       "code": "055550",
       "name": "신한지주",
-      "weight": 1.23,
+      "weight": 1.24,
       "price": 83100.0,
       "prev": 82300.0,
       "change": 800.0,
       "change_pct": 0.97
     },
     {
+      "code": "068270",
+      "name": "셀트리온",
+      "weight": 1.24,
+      "price": 211000.0,
+      "prev": 213500.0,
+      "change": -2500.0,
+      "change_pct": -1.17
+    },
+    {
       "code": "006400",
       "name": "삼성SDI",
-      "weight": 1.09,
+      "weight": 1.08,
       "price": 470500.0,
       "prev": 481500.0,
       "change": -11000.0,
@@ -89,7 +89,7 @@
     {
       "code": "028260",
       "name": "삼성물산",
-      "weight": 1.06,
+      "weight": 1.07,
       "price": 296500.0,
       "prev": 295000.0,
       "change": 1500.0,

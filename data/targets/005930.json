@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:16:51+00:00",
+  "updated_at": "2026-12-19T01:11:49+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 460000.0,
@@ -36,6 +36,15 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "한국투자",
+      "date": "2026-12-18",
+      "target": 440000,
+      "prev_target": 440000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
     {
       "firm": "하나",
       "date": "2026-12-17",
@@ -107,15 +116,6 @@
       "chg": 0.0,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "한국투자",
-      "date": "2026-11-18",
-      "target": 440000,
-      "prev_target": 440000,
-      "chg": 0.0,
-      "opinion": "매수",
-      "prev_opinion": "매수"
     }
   ],
   "ticker": "005930",
