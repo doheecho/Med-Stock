@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T01:11:53+00:00",
+  "updated_at": "2026-12-20T00:48:13+00:00",
   "source": "yfinance",
   "target_high": 3000.0,
   "target_low": 361.0,
-  "target_avg": 1352.8,
-  "target_median": 1480.0,
+  "target_avg": 1298.6888,
+  "target_median": 1200.0,
   "num_analysts": 45,
   "opinion": "strong_buy",
-  "opinion_score": 1.375,
+  "opinion_score": 1.4375,
   "current_price": 806.37,
   "analyst_targets": [
     {
@@ -17,12 +17,12 @@
     },
     {
       "firm": "평균",
-      "target": 1352.8,
+      "target": 1298.6888,
       "url": "https://finance.yahoo.com/quote/MU/analysis"
     },
     {
       "firm": "중앙값",
-      "target": 1480.0,
+      "target": 1200.0,
       "url": "https://finance.yahoo.com/quote/MU/analysis"
     },
     {

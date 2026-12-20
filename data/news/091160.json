@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:12:00+00:00",
+  "updated_at": "2026-12-20T00:48:18+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -33,6 +33,12 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJTeFE2X1NXS0UxOTV4ZG1GNE91cHZKYmY5eE1KLTVUUVB3LUUtRWx5TEYwNjNrWmNFdzhmV0FNUzVGRzdiZ3FaQVhzSy1yWFdmenM0Q2tBNGx1SExWbFVrMGVUVEhBQ1IyV2V0TW4wUjRkNjFKb2JpclQ3TnlhNWJ5RW1SdllxV0hfeENHNTRaSWhGRmEtRg?oc=5",
       "source": "데일리바이트",
       "date": "Wed, 16 Dec 2026 07:14:33 GMT"
+    },
+    {
+      "title": "사모펀드, 코스피 시장에서 한미반도체 127.15억원 순매수",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5weURoZEFRWmxWOUMtb1ZWb1lJWWk1T1VHb2oxMl9Hd3M4ZFRxaUZCY0N2dWtrbkNmODlGM2tiS3ktcDY4U1V3Znp5eGNvekRwZHRVQTFTVDN4WmVJdW5YZi1HN3RKXy1q?oc=5",
+      "source": "ThinkPool",
+      "date": "Wed, 16 Dec 2026 07:05:00 GMT"
     },
     {
       "title": "\"월급으로 계속 물탑니다\"…88% 폭락에도 못 놓는 '이 종목'",
@@ -83,16 +89,10 @@
       "date": "Fri, 29 May 2026 07:00:00 GMT"
     },
     {
-      "title": "[ETF 시황] AI 반도체 ETF '와르르'…철강·귀…-증권플러스",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RSzFtWVdLYW5pWm9jY3BYRERCQzdMOTYxOUFGYk5GTGJSR1lFamRBSUFONV9ueDNUTFZ3di1XZTNDb3JBNGtFTmNsSE9hdWUxWllfdjdjNA?oc=5",
-      "source": "증권플러스",
-      "date": "Sun, 06 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcVJ2OHRfWGRoVmo0WFNkT1o5bFpzQWZmODRzVmJCaTJpWU42ZnlfMHVzRkl1NjgtcEpuUnBJRkdlOE96UEFKajV6a2lTem1VZUp6OW5uTGtsWUxq?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+      "title": "\"롤러코스피 무서워\"…반도체 반등에도 개인은 안정형 ETF로",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZDdaa2J0ZUJwQjdLbVRwNnhVeHNwczh6dnVNZ3BBdHFCQm53WWFReEhDeG9yVl9SVy1ZcmNrQmNDSjhnOU8wdEtnTmc0bjJXSEhwZ3o4bkJ6NGvSAWBBVV95cUxQU3JXQzB3NTIwWDJpV2NBRVhHXzlMYnVldGQ4VjdBUU5XU3VPWWFWR2pfcXNxSDFjbmdDaUI4X0ViOTlQbGRZd1hiX3BLLTNIX1FYZllZT2Y1dEg3WkNmeEQ?oc=5",
+      "source": "연합뉴스",
+      "date": "Mon, 07 Sep 2026 07:00:00 GMT"
     }
   ]
 }
