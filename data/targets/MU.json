@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:48:13+00:00",
+  "updated_at": "2026-12-21T01:09:02+00:00",
   "source": "yfinance",
   "target_high": 3000.0,
   "target_low": 361.0,
@@ -7,7 +7,7 @@
   "target_median": 1200.0,
   "num_analysts": 45,
   "opinion": "strong_buy",
-  "opinion_score": 1.4375,
+  "opinion_score": 1.4583,
   "current_price": 806.37,
   "analyst_targets": [
     {

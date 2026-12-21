@@ -1,56 +1,80 @@
 {
-  "updated_at": "2026-12-20T00:48:14+00:00",
+  "updated_at": "2026-12-21T01:09:03+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
-      "title": "삼성전자, 올해 D램 점유율 38% 전망… 1년 만에 1위 탈환",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU2E1My1ZbTRJOW9MT0l5cjZNUndHRGg2emQ3d2haeDF1a2ZQcGN0bjUxTGttLWtXYlRMeWFGSHhKckp0NldodGg5VlJRQU52c2M5S0RzX1dlWUdYRmZGNjl3cDk4Zmdsb09kd1dEWFhGNE04cnJlYm9VRUJrdXA4OV9B0gGWAUFVX3lxTE8yN3VkWnNIT3NvM2ZNcWJwdWFHTnNVc19UOWdVMTZZS1FQX1ZlRHRYSGFfckpNWFFkSG5LR2hhN0NqTkNKMFJYZEU1aVg3WlY3ZXM0bXlhbmZCV21OMXpYUUxETmpWZmc2MGxsZVZKZ2pIUG1iNUFxYnVwa3Ywbm51bXhhdzR5b1luWGsyUnFBaHc1QkpPZw?oc=5",
-      "source": "Chosunbiz",
-      "date": "Fri, 18 Dec 2026 08:29:00 GMT"
-    },
-    {
-      "title": "삼성전자·SK하이닉스 중국 낸드공장 첨단화 '먹구름', 미국 장비 규제 탓에 수익성 발목 잡히나",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CMWZDYi1kMXl5NmVjUTJISnN4NVFDSU1xV0RXUVV6WEsyRUIxdzZmTUhIQXk5OFlIZWJ0ZTRyTnhneENfTGxjQTZHUC1EMzNPbnQwc29MSTljSi15NlRfM0hyMGljMnIxUU44SmhkMzRzSWM?oc=5",
-      "source": "비즈니스포스트",
-      "date": "Sat, 19 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "삼성전자의 '반격'…하이닉스에 내줬던 왕좌 되찾는다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRMTRCTE84R1RRNzA5dTlXUXN0NFFDQ2ZBNG1WTE5hZmJFemh4a256NzYwNjFwaVY2bWZ4bzRqOTdIX1hSN2czZ0JpS3VWV2NmOVdMeU0tS3BZQQ?oc=5",
+      "title": "\"삼성전자 40만원 간다는데\"…증권가 분위기 달라진 이유 [한경우의 돈 되는 데이터]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERHJJZzBSUG9rRTNVeWNqVXNDdVJCY2xTWVRjNVh3M1lnVDZ4VUNvSXNHbzBUbk1LbVZiSl96ZXdWOHFXM19FWUw2Y251XzdNTmNqSG5FNXFXUQ?oc=5",
       "source": "한국경제",
-      "date": "Fri, 18 Dec 2026 07:07:12 GMT"
+      "date": "Sun, 20 Dec 2026 21:30:02 GMT"
     },
     {
-      "title": "혼수는 LG, 효도는 삼성…AI가전 이미지 갈렸다",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mWGw0d0s2bThld2tzUDhreHM4TUJrVlBUVDViRzlKSWpqTWljNXdKUlhEYUFUNFdId2pnWnkxbGlxSDhYRV9MMllmTzdoWlV2aUd1QVIwaENBc0xyN3VDY3BzT3pjb3UteTBsd04wejRZaFU?oc=5",
-      "source": "마켓인",
-      "date": "Sat, 19 Dec 2026 23:55:03 GMT"
+      "title": "\"본전 기다리다 기회 놓친다\"…삼성전자·SK하이닉스 고점 매수자 대응법",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JWWVhUEY4NDdmYm1XNjJ0MFFHaC1LaUlBVEE5ODZMdTFUNERhVXJ6enM5RWY5aThidURCYlRmeGowUnhUcFZBZ1lIa2lnNWZDM0ZCYW9BR0txYm5EZ2ZhctIBeEFVX3lxTE1mbzlSd3RISmJJZGVack1GV19fM09NQjRsMlJJalJycGtydXB6T0RRekNReVlVb3VCbTEzZFVOY08xTjJ2Mnp4NGtTSkk2VGd6WUFhYkN0T3prU0VXakx4TlBPLWsxTHkwS0RuYVVnSU1JSTBLM3pTOA?oc=5",
+      "source": "뉴시스",
+      "date": "Sun, 20 Dec 2026 15:00:00 GMT"
     },
     {
-      "title": "맥쿼리 “삼성전자·SK하이닉스 PER 2배…실적 하향 폭이 관건”",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PQ3YySjF1LUdUNDMwaFk2LU40Z1RETlItZXlWWlpMSFNlalZLUG1mZUdZcXNIN05zVFhuYzQyWXJBa1Y1T05UWjJ5MWQxZ2ZHODAtYg?oc=5",
-      "source": "이투데이",
-      "date": "Sat, 19 Dec 2026 23:16:00 GMT"
-    },
-    {
-      "title": "삼전·SK하닉이 바꾼 수급 지형…기타법인 순매수 90조 돌파 눈앞",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16ODdHTW5acnZzMjY2ZHVGS2FUaHZyaWFBaVMzMEVRcHV6Y1FYUUp1Mm9pZlhqNG9wUFNEeDRuV2xyN19vWURCaDhDTW9yaktsY3Y4Yg?oc=5",
-      "source": "이투데이",
-      "date": "Sat, 19 Dec 2026 23:42:00 GMT"
-    },
-    {
-      "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZGd3ODNJVUY3NWY1NXhaNlhfYi1qZzVTT2lGSWZUclFJTlI2VTlaSElnLWc5cWduLVNtOElORDFyVFBQRTh5bG9TV3NKbkMyTjdWYXQxbTcxMmlKX25LT3prZ3pleE9M?oc=5",
-      "source": "녹색경제신문",
-      "date": "Sat, 19 Dec 2026 01:46:02 GMT"
-    },
-    {
-      "title": "아산시, 삼성투자 체감경기 상승 효과로",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tXzJJNFVwbnNzaEsxT0tFNW5qYXMtckJPNk9uYXdtRDByNTAxTGZIOUozTjUyTkZMNldvdVZKOTFrTXpxYWFndjdQRURPcW9fdWFsZHpxSkY1UQ?oc=5",
+      "title": "[특징주] 삼성전자·SK하이닉스, 美 증시 훈풍에 동반 상승",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tT3p3dk9wMGhWWThFUXR6NjVkYk56REktQ0FmS3A0dXpXUkhmdXpFcTRkckpScW4zM2J1X3BMT1pjMFJrMnBRdUEwVEhsZ25ibzRSYjhtd1lFZw?oc=5",
       "source": "브릿지경제",
-      "date": "Sat, 19 Dec 2026 23:24:00 GMT"
+      "date": "Mon, 21 Dec 2026 00:03:00 GMT"
+    },
+    {
+      "title": "[특징주] 삼성전자, 장 초반 0.6% 상승…SK하이닉스는 보합",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HQkUyaWswNWktVGlBOENLOHNxNW9qbXZ3NkZCbU9ld1FoWTctb1djdlZpczNFMm1ZRnZhSTBxYVRkVWxNcGpCLUdxU2lmZ0M3T0pnSHBIcWdvRUE?oc=5",
+      "source": "연합뉴스",
+      "date": "Mon, 21 Dec 2026 00:29:55 GMT"
+    },
+    {
+      "title": "아산시, 삼성전자 임직원 대상 지역 상권 홍보 확대",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OcWlqYk9Nc2V5NTNhSDR5clg3TGxVMmVud3RXS29sbkRFeFNuNkg4MnBoajVwblJEMWVpX0tPaUZRajJEOTFkOS1RRUlkS1JqS0ZFbWxObjVQWWvSAWBBVV95cUxNY21Cci12eEg4Q1ZnQzhoUDZpdmEzc0I0R0t3QzhpOXluaWpNZHpVTmxmZi1FRzRVR3JRNHZ0RFg4ZmdCcnplcDdLb3pzVW9TdzgzQUVxREpZWXkyLUVhdmQ?oc=5",
+      "source": "연합뉴스",
+      "date": "Mon, 21 Dec 2026 00:12:58 GMT"
+    },
+    {
+      "title": "거래 없어도 기술 나눈다… 삼성전자式 ‘열린 상생’",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBanJjY2h3c2MtT2lIX1JkTkVENHZLUXhDYlFpTkl0emlWU25CR3hwNjJNeGNTV2p5R1lreGxVM09Ld3pzeC12b0g3SzRpTm0y?oc=5",
+      "source": "문화일보",
+      "date": "Mon, 21 Dec 2026 00:22:02 GMT"
+    },
+    {
+      "title": "삼성전자, CES 2027서 차세대 AI TV 예고…'더 퍼스트 룩' 영상 공개",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zY2Vnc0ZUeUJ1TVhGRFVXSm1PdjktV3dSb09TdkdjV3pEMDVGaGd1Y2JRT2UxbGpEZ282YkExc0t6cGRTeXMxSkFBQU95QQ?oc=5",
+      "source": "전자신문",
+      "date": "Sun, 20 Dec 2026 23:24:54 GMT"
+    },
+    {
+      "title": "삼성전자, CES 2027서 ‘비스포크 AI 콤보’ 신제품 공개… 고급 의류 관리 기능 강화",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVA0ckxfY05TVEhrVnp5MFZFRXJZNlVJOU5mYVIxbUprY1pTMUtHblRuc1pnQ3AxMzRNNmthNE0zWW1FdlY2bjY1WlVsWDU4QVBhYnVoMmt6SFppNldxR3pHTm5LczN5dzNJUlhjdGFPSG9mMVZHeDhuSXNwUGtVQmVB0gGWAUFVX3lxTFA3WXZHXzBrZS0tWVZTT1UtWERzVHc2OEdqcTdUZkJtTnVPWjhZcThNcXNSNDg3QldwcVYyY3paa2lPWFRrMk8wSUNtRF9QVkl5dWt0VExraG1Lc1l5UDhEczJ5My15NW5XMEtCdGhpVERrM056NmpZZTV3QXB6emtvRE1hbFVEcUZ6YVY0ck5pNDRoR3doQQ?oc=5",
+      "source": "Chosunbiz",
+      "date": "Sun, 20 Dec 2026 01:06:01 GMT"
+    },
+    {
+      "title": "시대별 TV 혁신사례…삼성전자, '더 퍼스트 룩 2027' 예고영상",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QMVcxa3pnX2RmbFk3WG5CYTVUcjgzVTdpMDlFWXp1X1BSLVV2QVZGSGV6NTZaMnZGdm9CTGRUMmdmaHQ0bm5VbTNyaTFhYThHWjFVSEZyOS1vQzFDV1hQZkVoQklqTTREQmQzanpybEtGcUZtdFRpMU5IdGTSAWBBVV95cUxPZ0h3cWFJSjNqN2dBaVBPZ0lITlZUQnR2VHEtZGNxMS12bDdQZWhHbXY2SG1TWVhEZ1hOQncybDAzOVRzM3dPMzdUcHhSS0hrYjZOUzhQUDJiTnJraGE2Ymc?oc=5",
+      "source": "연합뉴스",
+      "date": "Sun, 20 Dec 2026 23:40:56 GMT"
+    },
+    {
+      "title": "챗GPT·제미나이 나란히…삼성 원UI 등장한 '피클'",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0duc1NWSEhRbk1mdXdtV3lGVmRIbWxXUGdYRWZENUxXTkdqN2FpWjJsajBfQWxvcHFTTjc0VnBWTEhSMFJMdjQwSzdFRjBuWFZsNUZVQnFhRERXMXh1dk1rMktuVWJrVjhaNXpiX0xPcldPb0JnREtjWHk5STV1NA?oc=5",
+      "source": "이데일리",
+      "date": "Sun, 20 Dec 2026 03:54:13 GMT"
+    },
+    {
+      "title": "“면치기·쩝쩝 소리 금지”…강사 불러 식사 매너 배우는 삼성 임원들[재계팀의 비즈워치]",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MemdXcGpOUGRIVzZpenlsN3F0b0tVLUF5MHBsZlpSdk52NExnVG5TLTlsdE9yekoxWWNrNElUUjBzMEM2UkZOUkJBNjdHeHk3UGFGbVNBRlBJTVJMSU1xSFBtUzNyUFBybGg1VW1ickxQZlpIa3fSAWZBVV95cUxNTi03eEQyWGlzVjZhSnUtOFpoMVc0MEllVGJWNXRxVy1ibjdEZk9CMUhmMG5maW81d3hpZVpPTXRmWWxvV3htQTJVWGV6b21wcnBOLW5sWVZwc0VnM0JNUDhmRkhDdnc?oc=5",
+      "source": "동아일보",
+      "date": "Sun, 20 Dec 2026 15:30:00 GMT"
+    },
+    {
+      "title": "제이엔비, 삼성전자 평택 1~4공장에 반도체 진공펌프용 스태커 공급",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1OEF1TGtBbjl5UHhLdmtJMEhYYUFPYmZadGJ6MVRneW1aZl9PcGs5NG5Uc2phc3BBZVI2bkNtX3ZOeHJMbC0yRkNCRHByLU5TUnFETDVNdFMteThW?oc=5",
+      "source": "뉴스핌",
+      "date": "Mon, 21 Dec 2026 01:02:00 GMT"
     },
     {
       "title": "삼성전자 초기업노조 상대 법적 대응 잇단 제동…시정신청 '각하·기각'",
@@ -59,40 +83,16 @@
       "date": "Fri, 18 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "150조 빅딜까지 등장…삼성전자도 뛰어든 ‘빛의 반도체’, 수주·M&A 경쟁 본격화 [칩칩팹팹]",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBocEdmYUdvS2Fqb1hoeU11NDU5QTZLZDJPZDRLRS14YnBhRG5oa0t6bERLNlQ1R3BJbFpaQkdBR3M1c1Jia2pFZDNHRFJKaHJnZ0VtWVNn?oc=5",
-      "source": "헤럴드경제",
-      "date": "Sat, 19 Dec 2026 22:30:04 GMT"
+      "title": "삼성전자는 투자 확대, 마이크론은 첫 HBM 패키징…‘첨단 반도체 제조거점’ 미국 내 증설 경쟁 고조",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01R0ZERXBmODJWU0FkNV9jVW5LOVZXTHpXNnNZSkJHZWI1ekI4c2RXck9lOVZJNkhzZGpBTFprNEdubzdMVktWbjI1U1RKZEk4NDdYZVhvQkpfQdIBX0FVX3lxTFBGMmx4WWNSeTB4RG1fNTZ0V2ZFTkRYWk1xTWwtdEVqakJMOGNNY3d6eFVYUTZrM3Q2RmE5bXgzZnZ0R2xEdnlaZkNnSkk1SHRrN3BvOVBjM3FGRFNzdmZR?oc=5",
+      "source": "경향신문",
+      "date": "Sun, 20 Dec 2026 07:36:00 GMT"
     },
     {
-      "title": "삼성·LG 글로벌 특허소송 새 국면···美 법원, 애플 배상액 사실상 전액 감면",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzMVd6N2VWZ1BSV08yUzBBUlNfbUF6U25OVTFlVVlRR0czRkxUUWlRQ0J3ZFVKOEpqTzljU21NSVhzUzV1eFBmcDdxejZINF9sV0lkLWVFVUczOEU?oc=5",
-      "source": "에너지경제신문",
-      "date": "Sat, 19 Dec 2026 08:47:46 GMT"
-    },
-    {
-      "title": "구글·삼성전자 손잡은 와비파커, AI 안경 출하 개시…메타 독주에 도전장",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CN0wzUkJTSk1zWmw0VmVIT3ROS0RwT2JNWVFrMlpDRDZZQWIyMFZqMk5fekFqWVM0NzFaWWtLc3dJSUphMVUyZE1vQ0tkSDhydmUwaUgxYmdHY3FCSFdmZjFvYVhQUHc?oc=5",
-      "source": "제민일보",
-      "date": "Sat, 19 Dec 2026 14:06:06 GMT"
-    },
-    {
-      "title": "삼성전자 텍사스 투자 확대에 월가가 주목한 장비주 4곳",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeW5JR0RTZFNOWUZXOXFjM0ZGSHR3SzJKNDN6M0x0ekVXczlrSGs3NlN3dzZENHE4dDNDUUFlSWtDM2RPLWtGZmVmczVqeUkweGZCWE1FanIzZUJNUmg4VkN1MUFuRzgzWFB6NWpQZ3QtVER4cnlra2hsLXB5UUk4YXJR?oc=5",
-      "source": "글로벌이코노믹",
-      "date": "Sat, 19 Dec 2026 19:00:00 GMT"
-    },
-    {
-      "title": "삼성전자, 텍사스 투자 181조원으로 확대…공장 3곳 추가 건설",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JQTdmUGg1S1dwVVBxZjE0cHhoQ3dhWm8zQnNsekU2TjZtZHpONDRJVHlPUmFvZmpWTXlaY2pTdlZaeFBsbWtlRFFiRnZKTnFST1NmV3gyTkNqQm_SAWBBVV95cUxPQ0xtTlJ1SWlQcGhIUldLUGdwcF9wQUlLZzBXVllQN29kVTRvNFR3VEw5VDhaRmxka3hTMUJpYldsVzFFaVY3M28yVU05M2RFOXlibGREamtkWi11b0Vld0Q?oc=5",
-      "source": "연합뉴스",
-      "date": "Wed, 16 Dec 2026 18:41:12 GMT"
-    },
-    {
-      "title": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은?",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50dDJaNmVDZ1BBdXA0YnA0OXhWREhnUm44bmE4dUdRLTlVbUtkaDVackFla08tOVFUNHZ5Q2F5YUpMS0dlMjIyTmdmcFE4Vlk4bXZleFBHQU5LZEVqYXp6U9IBeEFVX3lxTE1HNEI1c1ByWjkxWUNlLU9xdEdyU1o1cWs5TG9Mb3hBVzlWTXFuaVhGN3BYbUFHeVlvU2ZQM0JKdEZaaWVDMlpnM2JabV9lLU5YQUxEY0Zua1dNWjlMdlYtM1psXzdmUHo0eGFlaXlGNm92NGdDTUxCVg?oc=5",
-      "source": "뉴시스",
-      "date": "Fri, 18 Dec 2026 21:00:00 GMT"
+      "title": "[단독] 삼성전자, TV사업부문 매각하나...LG전자와 빅딜 가능성 '솔솔'",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nR2dZRjRMT2MzUml0Q29pUkl2ZEtrLTN6YmpUTTZOTmRoTkZFa21MWnhpYzZjRFoyWW5BMGR1MHJ4T25NLUd6bEM5c2s0X2lRM1I3dGNQcW9nY2w3dVRVLTMycUpGclUxM1E?oc=5",
+      "source": "청년일보",
+      "date": "Sun, 20 Dec 2026 23:00:00 GMT"
     }
   ]
 }
