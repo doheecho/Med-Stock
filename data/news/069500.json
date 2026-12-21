@@ -1,14 +1,26 @@
 {
-  "updated_at": "2026-12-21T01:09:07+00:00",
+  "updated_at": "2026-12-21T12:52:40+00:00",
   "ticker": "069500",
   "name": "KODEX 200",
   "market": "KRX",
   "items": [
     {
+      "title": "삼성운용, 'KODEX 코스닥150커버드콜액티브' 22일 상장",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hWXBFUGxna21VejNYUDBfX3haMmpfdUIwRzFQU245UURRN1lMM0xCQlYwb1VnNktzSFVES0lwUFhYdG5RZnNpVmhCdEFGNkQ4X1BLYTkyTEZBQQ?oc=5",
+      "source": "한국경제",
+      "date": "Mon, 21 Dec 2026 05:44:13 GMT"
+    },
+    {
       "title": "[FPI] KODEX 200 ETF 인정지수 87.9점 AA등급…공시·접근성 93.3점",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GNVByUUJVWjd4Rm9CV1d3NDlZNEt6VlNzSjV0cmUyc09MaTVZWXpIYVRqVWphWnl6SGU1VF9ZaUVTYnd0TG9zdzN2S3ROMHVfUGkwNHQxZWVtMnhyZjVIT2xhZm1scmRMcnFPYkgwY9IBdEFVX3lxTE0zckZJSTZUZDlxWkczZzFzMUtkcjZsdVpXZVNMbUNoUUtMNEVxOTFoekNWZDQwd2RFZG9xZ1Fwb2Nad0tqVmJkX1hRZTM1SHZkNV90QU9BZ3dsVDNXUkRObDhjbENJNFJpN0l1SGJ1aUlmSUw5?oc=5",
       "source": "핀테크투데이",
       "date": "Thu, 17 Dec 2026 23:29:59 GMT"
+    },
+    {
+      "title": "KODEX 200 거래대금 1조원 넘어…코스피200 추종 ETF 3.01% 상승",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwanhOUWtuQ3VxeDA2TjlPd1pHNE82cjlCb1luY1U4YS1TVVFEbHYyNGxkU0RXWExxTU9QbUVwUVZLR1ZpWU5tc042cWlidnNwVVBnVjNiTWJpNDA0bDlkX3gtam1xbmxVREFpcVRR0gFyQVVfeXFMUGt0ZEdqVFJ5U3lOa2JLcmtpVU1tRFpETEl5Zlk5M2Q0RDMwMVVmV3VfdjNodE9BUUZFRl9kczRMSEs3YlBPbko1RTNBUjF6MlNxc3N5Ujk1c2lmZGFQQ0RhTmZreFZqM1l0MldpTWh4eHNn?oc=5",
+      "source": "잡포스트",
+      "date": "Mon, 21 Dec 2026 05:44:33 GMT"
     },
     {
       "title": "KODEX 200커버드콜액티브, 한달만에 순자산 5000억 돌파",
@@ -17,21 +29,9 @@
       "date": "Sat, 19 Dec 2026 02:19:22 GMT"
     },
     {
-      "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tWlNqcTlPN2N4YWR0N0ExaVNQNm9hSzdUT09fVkh5a3NTYnpJWVItbjM1MFFiYUxzTi1aTWdzMzJVMkRtOE81dWFmOVplX1JON0dQRDM4WDBndw?oc=5",
-      "source": "한국경제",
-      "date": "Sat, 19 Dec 2026 06:00:03 GMT"
-    },
-    {
       "title": "삼성 KODEX 200커버드콜액티브, 특별배당 반영해 121원 분배",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VRVdnejNJbXRPMGlfa0FCUHRmaDhNMG5GSUlVRUJYb3o1MVVxRFJuS3FTb3RLYTkxVGZScTc3WWs5dVNVS21pMzdxbTBFclQ4eXBXMTNVOXFlWjJm?oc=5",
       "source": "뉴스핌",
-      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "삼성운용, 'KODEX 200커버드콜액티브' 분배금 121원 지급...삼성전자 특별배당 반영",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FelgxZm9FWFNyZU0zRnBTWXVZeUpZUWd3UHJOWDZVN0FuSlROWXl3eGJWYUZDemF6a0ZXeHJfS2dEU3RFZjUtMk1oazN6aGQ5Y0R3bjA5NG5pSXpQcVBVTXNuMGY?oc=5",
-      "source": "매일일보",
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
@@ -39,6 +39,12 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odm9wWnVEWXVZWTlEcGJmRHNRSUpET1JBZEhKQmY0Q3ZfaVZ3R29oU1l0LXhwOVNiOXRiR0dabFdOUHhzYnpxN3pkajlWVlZ6TEc5TGYxR1dXWFHSAWBBVV95cUxQS1gwaGp4SktYN2ozdEthd0VIWUJWTUlEMWZ1ZUIzX0pzNGdPbG1EVGdqVGJMNUtBdC1UYXhRb01iZlRpSkpKTVlhVmsySURPOXFtRko0b0VKbUc1b3VrOGI?oc=5",
       "source": "연합뉴스",
       "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "삼성운용, 'KODEX 200커버드콜액티브' 분배금 121원 지급...삼성전자 특별배당 반영",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FelgxZm9FWFNyZU0zRnBTWXVZeUpZUWd3UHJOWDZVN0FuSlROWXl3eGJWYUZDemF6a0ZXeHJfS2dEU3RFZjUtMk1oazN6aGQ5Y0R3bjA5NG5pSXpQcVBVTXNuMGY?oc=5",
+      "source": "매일일보",
+      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "삼성운용 ‘KODEX 200타겟위클리커버드콜’, 삼전닉스 특별배당 반영",
@@ -56,7 +62,7 @@
       "title": "삼성자산운용, KODEX 200타겟위클리커버드콜 12월 분배율 2.06%",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rYTRuTWUyTzB3eG01ZUxMSXFlaWtqTkFjczM3NF9kMVNoWFZsUjZ1U0NhR1hlQXZXanpUanRxeFBuckxJbU42UDd5eFVfMXJXbXBVTVVLUVcyeE9ZbW9nUDJmYnI5UnFy?oc=5",
       "source": "FETV",
-      "date": "Fri, 11 Dec 2026 08:10:17 GMT"
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "삼성자산운용, 'KODEX 200타겟위클리커버드콜' 특별배당 반영 월중분배 실시",
@@ -65,34 +71,28 @@
       "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "[2026 ETF 결산] 점유율 지킨 양강…내년 삼성 '종합 ETF'·미래에셋 '연금 장기투자' 초점",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhLV9lcEpMUEZoVUVGSzQ5ak9pZFlxUzVJTDVWTlNyZUlyQzJ5UV9sSVBWUmJLaVdoUEt6S0YtUW1pU2k1eUdWX21KaXh5RkZQMUxQMGRHY2h2aHpKa3c?oc=5",
-      "source": "뉴스톱",
-      "date": "Tue, 15 Dec 2026 08:52:37 GMT"
-    },
-    {
-      "title": "삼성운용, KODEX 200커버드콜액티브 ETF 11월 분배금 지급 완료",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kNVBBcXNnRUZDR1FVQjFXaHY0NHo1a3pGcTNQalFya0swY0tEczdQbHg1aU41ZjNrZzhRX004VUpwTlRyZkFBZmhvY2kwbm9zb3lsaDFJc0NlbVI5NGNRSHBn?oc=5",
-      "source": "아시아경제",
-      "date": "Wed, 02 Dec 2026 00:34:00 GMT"
-    },
-    {
       "title": "삼성운용, ‘KODEX 200타겟위클리커버드콜’ 삼전닉스 특별배당 반영 월중분배 실시",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sRWg4R0pZU3dsSGo4MmRNa2FMenhpQjc5WDZUNm5vSFFGdjlZUXRsWDEtMXktTU51Zm03WFRWR3Z3aEVnLWNScVJmbkhyRDZZc0tQVzdfM3F4a0c4MFFDZDNKZ0NoWU9FU0HSAW5BVV95cUxNR2dRcndqRXBmQ3J1RFRpaENaU3hiZlFTQXkwSm1qQWFjdzZsclhtRzZkeXhUbjFMVVhUbUVhQzl0WnpzSmU4b3N0dzRiMUlCU3hNckVtT1ladi1FMmNYUFdQUDNYOG93ay1wa2Uxdw?oc=5",
       "source": "파이낸셜투데이",
       "date": "Fri, 11 Dec 2026 00:53:04 GMT"
     },
     {
-      "title": "KODEX 200, 8만 원선 지키며 보합권…거래대금 1조2천억 원",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iQnZ0SDN1X1R2RTFjNlJCZk5XckpZSUlXQjQxVEVCd2docWtXX1JHejh0UUJhMG9BTHNXVzBwc21ZUHhRZjAtdU5UOVRsQTYtMllKWlJ3VGtGdG5ENWtla3dFb0d1dXNYaUNTbmNB0gFyQVVfeXFMT0VacUNZQ2lMbEZrTTRjb29fc1Bub2o4Rm51UDF2QlVsaEowN3d6cnp4b0cyNThtYUJsVEtCWjh0WmFIQU9SeENwakp1TGp5eUllWEtRUXFDYmtmOXRmbW5TcGs1STNDb05wVHhnS2Z2TC1n?oc=5",
-      "source": "잡포스트",
-      "date": "Fri, 18 Dec 2026 05:19:13 GMT"
+      "title": "삼성운용, 'KODEX 200타겟위클리커버드콜' 삼전닉스 특별배당 반영 월중분배 실시",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpMnhxZ08td0RrQWxsdTJhUzVsZUZyYWxqOUJKYTh1ZkFiRzNTdWJONTRCVUJ0dmJKV1QxWktNM3pORmtZUjZndVhzNHRsY1ZmTTU3eUlsS1RVV1V6cXFXbQ?oc=5",
+      "source": "아시아경제",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "KODEX200커버드콜액티브, '삼전 특별배당 반영' 분배금 지급",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Xai1rbVh6U0huWXkyS2F5WjN4UGMyRkUzek5aWnM3U09XTzNjSzR1ZU12a3p3aXJDZ0VTNXU4VVI1S3V3NGZiLUp1azJ0ZEdxMXdrM2llNjY3WFXSAWBBVV95cUxPMGhoWVV0SmladFBhejZkTVVsMnZLSUYtMU05dFZ5QXJDcWhUXzhnWnRZaG81Z1N3VlY1b09SUXV6LVg1eExoOVU2T3lzcVFWVzZaOEFfV3RRbXduajlFUEo?oc=5",
-      "source": "연합뉴스",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
+      "title": "'삼전닉스' 특별배당 반영...삼성자산운용, KODEX 200커버드콜액티브 분배금 지급",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xVzhVNkNYeWF4RUNiNHlTbnRnLVNFTllrdmZIU2RNZ0JpNUpYQmJXS00zbWRKSHNSRWpYdGgyMWdSOGhNUzNSM1d3NUJDcy1zX1IzbU5nbF9Hb0I1MmUxelhNWTdCaVZNNmoweFJlenU3QQ?oc=5",
+      "source": "오피니언뉴스",
+      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "[2026 ETF 결산] 점유율 지킨 양강…내년 삼성 '종합 ETF'·미래에셋 '연금 장기투자' 초점",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhLV9lcEpMUEZoVUVGSzQ5ak9pZFlxUzVJTDVWTlNyZUlyQzJ5UV9sSVBWUmJLaVdoUEt6S0YtUW1pU2k1eUdWX21KaXh5RkZQMUxQMGRHY2h2aHpKa3c?oc=5",
+      "source": "뉴스톱",
+      "date": "Tue, 15 Dec 2026 08:52:37 GMT"
     }
   ]
 }
