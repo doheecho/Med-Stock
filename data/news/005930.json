@@ -1,26 +1,14 @@
 {
-  "updated_at": "2026-12-22T03:16:27+00:00",
+  "updated_at": "2026-12-22T12:35:21+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
     {
-      "title": "삼성전자 로봇손, CES에서 빛 보나",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORi1mQzA5Qnprb0xsN1NQdEtMTlpFY1R6MmNzNDVVelBST29TOVRNSDJkR0NsaVJaREFDMmFpS2dpUl9iZEttZjVJcEZhemt2ck92REdtbm13MWZsbmVsTmJCZmZhODBGdzNaQVRnbE56Z2hVZE02RFZudDBpRjZmMw?oc=5",
-      "source": "이데일리",
-      "date": "Mon, 21 Dec 2026 03:00:05 GMT"
-    },
-    {
-      "title": "'삼성전자, 딱 7일 남았다'…개미들이 달력 확인하는 이유 [분석+]",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRUJlb3JFZXdSc3d5dkVfd0pMVTNyMm4zb1drNnR5dl9RMWswVER5RFBLbm5RbXZKOXdhZHA5UDY4eUxpODhtZEhLdDE0UGZweWJLdlJwTFFIZw?oc=5",
-      "source": "한국경제",
-      "date": "Mon, 21 Dec 2026 05:30:52 GMT"
-    },
-    {
-      "title": "김정관 산업장관, '삼성 지분 요구' FT 보도에 \"대응 준비 중\"",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvdE1CSDZZT1FJczVNS0dwYnJPSy1rQ3JYSi1XOTNTVzViZWc1NlA3Vmx0QnZoS2xPb2x5d0Y1Vms0ZlE2SUdWamxGUFV4QXBBRHVNc0RXbGNIVzZjV3VJV2hGdHdyWnhEeS0wblh6YVhoTmVtWkHSAXZBVV95cUxOMkktWGkzYmJuT1hQMFZDSzgxckhZNzNCWERudlZkN3ZRYmttRm5EQUhuWTJwWnp2bF82MjFsaVJpR0lGcnBuQTliSXNHNnFXSDhhR3pBVWE3NDgtbDQwVUFRbWJvRlpKQ0NubXBSNk1uWlpRR3NR?oc=5",
-      "source": "MBC 뉴스",
-      "date": "Tue, 22 Dec 2026 01:12:39 GMT"
+      "title": "삼성전자 하반기 성과급 희비…메모리 100%, 가전 12.5%",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40QlhNckdvVDNBOFFQVlo2d2drdFZUMnpaSFF4X3ZBT1hBajhhZnNtdUp3UFl6T0xjMGRhWW5wLTlCeUN2MDlBQV9hWHB1dw?oc=5",
+      "source": "전자신문",
+      "date": "Tue, 22 Dec 2026 08:20:33 GMT"
     },
     {
       "title": "삼성전자, CES 2027서 ‘3단 입체음향’ 사운드바 공개",
@@ -29,40 +17,64 @@
       "date": "Tue, 22 Dec 2026 01:30:54 GMT"
     },
     {
-      "title": "삼성전자, 내년 CES서 '3단 입체음향' 사운드바 신제품 공개",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DWm5vVjZiSnVlWEx2MmZJYjRud2psbzNIeHVGY0FkNllFSUtvQ3E1UE1VdUQxcGZOSjFnSmxtNlQ0RnZHUzU4Q2tObGx1ekxhOVlYWEU4dXlhQTlMdURJOVV1REk4NGU1c0FMWtIBckFVX3lxTE9Qdkh4QUdrMjlUX2VqUWNnUEVTR1Q4bjhQaWlOQ0NuWGlhdFhBazdqaHZRZVY1SDg3RV85NHJlYWkxd2VSdDRjVGNBRHNaR2VNeDloOElnUGpVZlNFRExmNFBZeFNpVHdyVHdaUkptUzZxdw?oc=5",
-      "source": "머니투데이",
-      "date": "Tue, 22 Dec 2026 00:29:07 GMT"
+      "title": "SK하이닉스 독주 끝?…\"내년 HBM 왕좌, 삼성전자에 넘어간다\" 파격 전망 나왔다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wa2hXSUhFemRKeUdtcEk5OFBwLTd1eEc4cFVHZHBpcUczV3laNE5KQzRNNHVDc09fUldFWl9ndmxIVXVIdTRDZDJtSzNIOXZEU0lOdnNIeU5DQQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "Mon, 21 Dec 2026 21:43:12 GMT"
     },
     {
-      "title": "노태문 삼성전자 사장 “가전·모바일에 에이전틱 AI 도입”",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oV2k4T0kyNmJyZEY3NFNPcGt4elVHc3BSeE5fREtKOFgxdzRyNDFaTnVDcFdhNTg0RWZHX3oxTEZ4VHhLOUNzRGhwallHaGUtSlVBakE0emExVC03d19aYlo3eGM1SnExeGdKMVZYMUgxcFBL?oc=5",
-      "source": "부산일보",
-      "date": "Tue, 22 Dec 2026 01:04:17 GMT"
+      "title": "[단독] HBM에 20조+α…삼성, 물량 총공세",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdlRSYm5sWVZyV19xRHB1cV9zN1MwQW04ejhldW5SRUJOM1F1YmpSRzVrS2tDeWRpcVV4cjFjZGZ5YjV4QnVXYlM4b282U2ZRdDhGcmFwaTF1Zw?oc=5",
+      "source": "한국경제",
+      "date": "Mon, 21 Dec 2026 08:51:15 GMT"
     },
     {
-      "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물 – 삼성전자 뉴스룸",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPbUI3YzBnWDVBOUtjbjlZSGNRVGE0SDA0UXAtZm9CaEZYT3loZ0NyTkRTcjBLQV9aMXFublpPVHRlS200cGNST0JCbnNqX1pkVlV1REY2cG9oREx4S3NSSWRjUDBfVkJtYndnc2NrZ3p1bEZseFpGTHpxNWpoeUNobW82Z0FwYVVWTVIzdDk4QkNuTDFCNmQzTEFjMnZpTEQ1NW9uN0hvNDE2clBNWFFfNEZvQWFTZGIyQVZieDFLcTFkcWhScUhIZUVSWU5TQXFEUFg1OGZYRjZxS3hMcTBrbVo4QnlDMUx6dkxEN2RSUU1uMU0tQUFhT0hpUVpzQmM5dTJyNWgxMGJoMjEwanphRV9oTGE4UmRDbjgzWXJsaHJBMG9rWHh5TlpNVmxGeVlqX0E?oc=5",
-      "source": "samsung.com",
-      "date": "Tue, 22 Dec 2026 01:20:14 GMT"
+      "title": "“삼성전자, 내년 HBM 1위 전망”…HBM 경쟁 구도 바뀌나",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mOGthcnJiLXZGejlfRWdFQzFjMlZLamU1NjA0b3N2NDJNUHdDY3pqeHUyTWd1RzRoSlM0N0tNUW14YkdFV1U1clA5NFR1Zi0zT3E4SE5EVHh1UdIBX0FVX3lxTE5QbVlQY1FSQVFpOWF0NWtBVjMwYlZMRHF2WEtBVmc5ZkFJd04tTmpPdGFjSFZ0TG0zRk9LdUJvZzVxYS11ZFh6V0J3MThHV1lOYzlWVGtFalFGTkFlQ01r?oc=5",
+      "source": "경향신문",
+      "date": "Tue, 22 Dec 2026 06:47:00 GMT"
     },
     {
-      "title": "삼성전자, 협력사 임직원·가족 6만명에 영화 선물⋯ ‘DS온 마음 시네마’",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DZjlJR2dHYklRSTNrT3FkS3FlblFjX0hDOVdDa2l6dDZtbHhfX2tQemNaWkc1T0JRNzhMbzlWZnRpOTJwWEpFWndhSHhQYmE0ZUxzU1p4SWNjUQ?oc=5",
-      "source": "브릿지경제",
-      "date": "Tue, 22 Dec 2026 00:22:00 GMT"
-    },
-    {
-      "title": "[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HUmFCSjlNVC02WnBMREdsaFM0dm4xTEhNSUE1eTJmSDF5Szhqb2ZQSDY3UzRDVXVHQnIxUGp5eERGaWs5RWpZMllzQW5CRGplcUE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Tue, 22 Dec 2026 00:36:16 GMT"
-    },
-    {
-      "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV2R2aWVBckptWjhvS2JxcHZKcDc5aUJJZGtCRXR4QTJVTlFSc1FOREFqV1NzZ2Q5T2xFMzFnZFdtZjNXUEVSRXd3YzlMSmN5SWZzbmlyOHVBTE3SAWBBVV95cUxNQU0zNDdReW5tbDJUYlJyV0M1YUZydi11WFdrNHBQR1BwbDJ5Q2plMEJKSksya0ZlWmFzbFkzU1psSjlpZC1OSDY4S1ZJNmlrUHJfQU14aFEzMThpdWxrWGQ?oc=5",
+      "title": "삼성전자, 수출 호조에 4.2% 급등…SK하이닉스도 1.8%↑(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44RDFrOW1uNXNDOGJnWDB1cEFVNUYzM1BocWNlU2tMSDZ6UTdWUnBidXNvNVd3RTdyZXZOcWxINzFLZTVSQmZfUUY4SjByc0ZEMU9hcllUei0zLUXSAWBBVV95cUxPaFVRaHZxZkNpR2VIQWZ3em95X3psSDk1RnFNM2NHWmNpbEVDSTk5MUxLZGJVXzFRakx2VGtBdmVjeXE0UXpPRWUySkxNRWJfaWdUTDJNZFVxbXNnOEl1WTc?oc=5",
       "source": "연합뉴스",
-      "date": "Mon, 21 Dec 2026 21:30:02 GMT"
+      "date": "Mon, 21 Dec 2026 06:52:40 GMT"
+    },
+    {
+      "title": "삼성전자·SK하이닉스, 올해 반도체 설비투자 120조원대 전망",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDZmb1pHNlR6X1B5c1RRRHl6eUNHNjNfRW1aSWdnZE9yRW05anNaMjlRNjYxVm42M19hNzdZeHhya3B3MkZYdlNlLTFzRUpvNGFjaE1Hem9TQWVTZ2hOeWthUUxPbWpRV0VBUlZiTS15cWtWUXd1MTlySFU2Z1pqMTJn0gGWAUFVX3lxTFAxZkR6cFJ1dDVZeTNtYS1TZm83X2lOakZINzV2djRaTnloTV9EUEdEN3JqdHppaHR1c19xYXZNVkF6UjdBN3hLeW9wa3M3VC1XQmd0NnpiekdTMTZkcTY1cHBIdTZtcFpIa0NaSUZjZEpxRHFGY2pYZWpWZkkyR1JNWnhtWWFtRV9ENFc2dE8xRlpxdGdkQQ?oc=5",
+      "source": "Chosunbiz",
+      "date": "Mon, 21 Dec 2026 08:24:00 GMT"
+    },
+    {
+      "title": "코스피, 어제 상승분 대부분 반납‥삼성전자 3%↓·SK하이닉스 5%↓",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XTTBKMHR3eVNpdVJzS3A2d0g2RFlnWl9mWGlONTFpZ3lzMk1SR19oVWxTcklzcXNVVEhYOEJISG1IbUFzSnVLV3R0c0VFaE1UZmxaR3BtUzhPeE1nRHExUUNqYl84UVZOalk2WllOTHJDLUN6V0HSAXZBVV95cUxNR0ExZnRSemEtclAxMDNhU3hiQUdLTUhCTEk5QS1LbTFEN2RJUkEtMlFnLWVlQkNIV3gyamRIbHlMQUlzOTV1aDZMTU1mWjJkMWlJa3JHQzB4SXpxMXc4ejVyMDR1c2Q0Wmt1SWFqRlFtdmEyTFV3?oc=5",
+      "source": "MBC 뉴스",
+      "date": "Tue, 22 Dec 2026 07:06:00 GMT"
+    },
+    {
+      "title": "“협력업체 노고에 감사”... 삼성전자, 협력사 가족 6만명 ‘영화 선물’",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyNDJaSmlHbzNkdzJFcmdjWG16OURKNC1xczMwVHRfOTVMbmtoNWpMSEFFNEZHSndoVXRPRk1vYnF6cXZqcHR4bHgxRVZuWEFqRVHSAVNBVV95cUxNdXlTN2tUNU1LUjhpSDU3QWFHaW9ESHhHaXdWUzNkb0hJOWd5d0tQa2Z2ZEd2ZFhBRWdDbG1iU19Na05udGJjWTZpXzBjWldBZjctQQ?oc=5",
+      "source": "서울경제",
+      "date": "Tue, 22 Dec 2026 09:06:34 GMT"
+    },
+    {
+      "title": "“함께 흘린 땀에 감사”… 삼성전자, 협력사 6만 명에 영화 선물",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JUmlkTU90YTh6NFhYX2s5elFoYUxQZ3g5Ul9lUm9ZZTlCSGFWNEx1QktPaW9UdVBfaThIcV9SQ1kzTzJ6VWE2RWtPdDZTVUF0dW9VYmxB?oc=5",
+      "source": "매일경제",
+      "date": "Tue, 22 Dec 2026 05:43:42 GMT"
+    },
+    {
+      "title": "삼성전자, 협력사 직원-가족들 6만명 초청 상영회…둠스데이-듄3 본다",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ncnlEWkd1cTFNSUVwbHNyNl9Wc2E1SlY5dFNiYm5lZ0FtVFpJTlNTZHBvc2dUUW5tbXVPOVg3bk1NQ2pQVFdVeG1ySDhTQnhyMlVVcVJWcUg1c3ZETXVJRmhkY1NpRWF1Ri0zeVBXUnNKRVloX0HSAWZBVV95cUxORDVxcXA4OWFZdU52cjdSVTdOUThUc3RIZVlmVDhBbWxIZTVibzZvZ05qbXhJWHlISjFnMTB4TTRuTGdwUE1uVllKdE4wa3RLRUJfbnBQaGdXTWNsQkdUdWRXTEVqT0E?oc=5",
+      "source": "동아일보",
+      "date": "Tue, 22 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "삼성전자, 내일 글로벌 전략회의 마무리…내년 경영 화두는",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WbnppN21XWG9PWlJyMWJ1OFZDM3FrWUt4V19FWjU4TkpHWkY5bjhIY0lmdlI4SENfc0JaMkh6aFAxQXhSS0M1a0Q1TXZsZkd6d2c?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Tue, 22 Dec 2026 07:55:50 GMT"
     },
     {
       "title": "삼성전자, 딥엑스와 파운드리 협업 성공 사례로 게재…5나노 이어 2나노 동맹",
@@ -71,28 +83,16 @@
       "date": "Tue, 22 Dec 2026 02:26:00 GMT"
     },
     {
-      "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNXgyVG5NamwybFpVYTdJUk84OHlyMVBJUHZJYVY5M0V3NVlNdUIzbWNPcHc4UG5ETV9oZ01OYUlma0dkck5KZlFWbVM4TS1Icl9LdUY1c252c1BkeUdvT2pNbDFaYjhodDNwSGhrZWJEMFBU?oc=5",
-      "source": "부산일보",
-      "date": "Tue, 22 Dec 2026 01:10:26 GMT"
-    },
-    {
       "title": "자사주 89조 받아냈는데도…삼성전자 외인 지분율 17년 반만에 최저",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6TFc2dnFJdng5c2Q2MjNyUG1vVG14WjZrcE5TNW5IUEtEcTZaaGxBTTEzbjhuTjlyYXcwOUxka3ltWGV4Wm42emllc3hmcXhJWlBpY0h4ODlBeW5uR0hjdTB2M0prMmRxOUJYcUZMbE0?oc=5",
       "source": "연합인포맥스",
       "date": "Mon, 21 Dec 2026 01:44:55 GMT"
     },
     {
-      "title": "[시큐아이 매출해부]㊦ 삼성전자 보안 투자와 맞물린 성장 공식",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAtRWZ2cU5wZFpiRUhjeDdTLWlaeWpKZkpfVDlmRElkd3dHZ2l4WG8tRHRId3F0aVZwREQxd3dKZ1VLeURoTlE?oc=5",
-      "source": "Daum",
-      "date": "Mon, 21 Dec 2026 09:21:07 GMT"
-    },
-    {
-      "title": "삼성 새 스마트폰 수장 최원준 “다음 갤럭시 기다리게 만들겠다”",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCMTVrajR5b05tMHlwaFVhS20tSnFUM2RhZFhSYjhWdHJWLVZVbUlMWXVnOHdiUjhjQTdEOG9XUC05Ty1XdWdqVVRvMU1MQXdRckHSAVNBVV95cUxQOXU0NkxOekRWRUh2YzJGd2twbFRPWlRyQkNHMjFyQUJjMlpoSTR6RUduQnNlb2xKNWdLWDFEYllCeWgyNlBzdkdkY042dnRBMll0MA?oc=5",
-      "source": "서울경제",
-      "date": "Tue, 22 Dec 2026 00:52:16 GMT"
+      "title": "최원준 삼성전자 MX사업부장, \"다음 갤럭시 기다려지게 만들 것\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Gd1pzYXZGR1VRQmJoUnl5WkRnemhaNmJxRG1FMnpGaXFReFdCdHJydUZ3eklsRmkyajZ6ODRnOGV5UU5UZVdTMDNKbHcxTXVVVEMyXzIzYzJxekpf?oc=5",
+      "source": "뉴스핌",
+      "date": "Tue, 22 Dec 2026 02:06:00 GMT"
     }
   ]
 }

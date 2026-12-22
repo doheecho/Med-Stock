@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:16:32+00:00",
+  "updated_at": "2026-12-22T12:35:26+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -77,12 +77,6 @@
       "date": "Thu, 07 May 2026 07:00:00 GMT"
     },
     {
-      "title": "[ETF 열전] 'AI 공포' 일주일 만에 반전…반도체 소부장 32% 질주",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01MGNJNGpwNG1zOTVwbGJHNTVSVDdwQ0VHZVBJRHBJYjVBOEp2cVVMX1Q5dnRTdzdVVUtVRk5oU1JtY3pDOXZTNG1GUFhWV0w5Q1lkYVNfaVd5OF9MbTZRcl9YVmZmRjhYTFpHX1d6OA?oc=5",
-      "source": "뉴스웍스",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "\"롤러코스피 무서워\"…반도체 반등에도 개인은 안정형 ETF로",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZDdaa2J0ZUJwQjdLbVRwNnhVeHNwczh6dnVNZ3BBdHFCQm53WWFReEhDeG9yVl9SVy1ZcmNrQmNDSjhnOU8wdEtnTmc0bjJXSEhwZ3o4bkJ6NGvSAWBBVV95cUxQU3JXQzB3NTIwWDJpV2NBRVhHXzlMYnVldGQ4VjdBUU5XU3VPWWFWR2pfcXNxSDFjbmdDaUI4X0ViOTlQbGRZd1hiX3BLLTNIX1FYZllZT2Y1dEg3WkNmeEQ?oc=5",
       "source": "연합뉴스",
@@ -93,6 +87,12 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUi1KNi1UUFR0LXRMSGU3cFNySGVoRXluLU1XSmg4YUhrSEo5X28tMHFWWXZtZmRfMlRxdF9aOFZkMmQ5azBKNkowaG1sZGo5U0lWXzhrTUFsVmtkZF9ybG9VMHk?oc=5",
       "source": "매일일보",
       "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "한 달여 만에 뒤바뀐 ETF 수익률…반도체 레버리지 49%↓",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZHB4T3NJR09iN0UxaC01Wld0WkFRVk54VXRpbnljbk9XdUZ6dFRLZ0ZCYkU5bXNwcjhVZVl4WXRlb1o5UHgzclZvcTh5bEVsQlROYkxYTXlJZTlM?oc=5",
+      "source": "뉴스핌",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT"
     }
   ]
 }

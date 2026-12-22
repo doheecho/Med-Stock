@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-22T03:17:22+00:00",
+  "updated_at": "2026-12-22T12:36:16+00:00",
   "as_of": "2026-12-22",
   "basis": "close",
   "total_cost": 130265210.28,
-  "total_value_close": 182075690.0,
-  "total_pl_close": 51810479.72,
-  "total_pl_pct_close": 39.77,
+  "total_value_close": 179135630.0,
+  "total_pl_close": 48870419.72,
+  "total_pl_pct_close": 37.52,
   "positions": [
     {
       "ticker": "005930",
@@ -21,9 +21,9 @@
           "quantity": 181.0,
           "buy_date": null,
           "cost_basis": 21415739.0,
-          "eval_value_close": 32706700.0,
-          "pl_close": 11290961.0,
-          "pl_pct_close": 52.72
+          "eval_value_close": 32145600.0,
+          "pl_close": 10729861.0,
+          "pl_pct_close": 50.1
         },
         {
           "account": "미래에셋(RIA)",
@@ -31,9 +31,9 @@
           "quantity": 5.0,
           "buy_date": null,
           "cost_basis": 1810470.0,
-          "eval_value_close": 903500.0,
-          "pl_close": -906970.0,
-          "pl_pct_close": -50.1
+          "eval_value_close": 888000.0,
+          "pl_close": -922470.0,
+          "pl_pct_close": -50.95
         },
         {
           "account": "NH투자증권",
@@ -41,16 +41,16 @@
           "quantity": 104.0,
           "buy_date": null,
           "cost_basis": 9405032.0,
-          "eval_value_close": 18792800.0,
-          "pl_close": 9387768.0,
-          "pl_pct_close": 99.82
+          "eval_value_close": 18470400.0,
+          "pl_close": 9065368.0,
+          "pl_pct_close": 96.39
         }
       ],
-      "last_close": 180700.0,
+      "last_close": 177600.0,
       "cost_basis": 32631241.0,
-      "eval_value_close": 52403000.0,
-      "pl_close": 19771759.0,
-      "pl_pct_close": 60.59,
+      "eval_value_close": 51504000.0,
+      "pl_close": 18872759.0,
+      "pl_pct_close": 57.84,
       "target_avg": 460000.0,
       "target_high": 529000,
       "target_low": 391000,
@@ -70,9 +70,9 @@
           "quantity": 70.0,
           "buy_date": null,
           "cost_basis": 33350520.0,
-          "eval_value_close": 83300000.0,
-          "pl_close": 49949480.0,
-          "pl_pct_close": 149.77
+          "eval_value_close": 81900000.0,
+          "pl_close": 48549480.0,
+          "pl_pct_close": 145.57
         },
         {
           "account": "미래에셋(RIA)",
@@ -80,9 +80,9 @@
           "quantity": 4.0,
           "buy_date": null,
           "cost_basis": 9373444.0,
-          "eval_value_close": 4760000.0,
-          "pl_close": -4613444.0,
-          "pl_pct_close": -49.22
+          "eval_value_close": 4680000.0,
+          "pl_close": -4693444.0,
+          "pl_pct_close": -50.07
         },
         {
           "account": "NH투자증권",
@@ -90,16 +90,16 @@
           "quantity": 6.0,
           "buy_date": null,
           "cost_basis": 13860000.0,
-          "eval_value_close": 7140000.0,
-          "pl_close": -6720000.0,
-          "pl_pct_close": -48.48
+          "eval_value_close": 7020000.0,
+          "pl_close": -6840000.0,
+          "pl_pct_close": -49.35
         }
       ],
-      "last_close": 1190000.0,
+      "last_close": 1170000.0,
       "cost_basis": 56583964.0,
-      "eval_value_close": 95200000.0,
-      "pl_close": 38616036.0,
-      "pl_pct_close": 68.25,
+      "eval_value_close": 93600000.0,
+      "pl_close": 37016036.0,
+      "pl_pct_close": 65.42,
       "target_avg": 2920952.0,
       "target_high": 3359095,
       "target_low": 2482809,
@@ -148,16 +148,16 @@
           "quantity": 37.0,
           "buy_date": null,
           "cost_basis": 551670.0,
-          "eval_value_close": 234210.0,
-          "pl_close": -317460.0,
-          "pl_pct_close": -57.55
+          "eval_value_close": 230695.0,
+          "pl_close": -320975.0,
+          "pl_pct_close": -58.18
         }
       ],
-      "last_close": 6330.0,
+      "last_close": 6235.0,
       "cost_basis": 551670.0,
-      "eval_value_close": 234210.0,
-      "pl_close": -317460.0,
-      "pl_pct_close": -57.55,
+      "eval_value_close": 230695.0,
+      "pl_close": -320975.0,
+      "pl_pct_close": -58.18,
       "target_avg": null,
       "target_high": null,
       "target_low": null,
@@ -177,16 +177,16 @@
           "quantity": 130.0,
           "buy_date": null,
           "cost_basis": 12308790.0,
-          "eval_value_close": 10491650.0,
-          "pl_close": -1817140.0,
-          "pl_pct_close": -14.76
+          "eval_value_close": 10420800.0,
+          "pl_close": -1887990.0,
+          "pl_pct_close": -15.34
         }
       ],
-      "last_close": 80705.0,
+      "last_close": 80160.0,
       "cost_basis": 12308790.0,
-      "eval_value_close": 10491650.0,
-      "pl_close": -1817140.0,
-      "pl_pct_close": -14.76,
+      "eval_value_close": 10420800.0,
+      "pl_close": -1887990.0,
+      "pl_pct_close": -15.34,
       "target_avg": null,
       "target_high": null,
       "target_low": null,
@@ -206,16 +206,16 @@
           "quantity": 250.0,
           "buy_date": null,
           "cost_basis": 26574000.0,
-          "eval_value_close": 22685500.0,
-          "pl_close": -3888500.0,
-          "pl_pct_close": -14.63
+          "eval_value_close": 22327500.0,
+          "pl_close": -4246500.0,
+          "pl_pct_close": -15.98
         }
       ],
-      "last_close": 90742.0,
+      "last_close": 89310.0,
       "cost_basis": 26574000.0,
-      "eval_value_close": 22685500.0,
-      "pl_close": -3888500.0,
-      "pl_pct_close": -14.63,
+      "eval_value_close": 22327500.0,
+      "pl_close": -4246500.0,
+      "pl_pct_close": -15.98,
       "target_avg": null,
       "target_high": null,
       "target_low": null,
@@ -235,16 +235,16 @@
           "quantity": 37.0,
           "buy_date": null,
           "cost_basis": 1613089.0,
-          "eval_value_close": 1054130.0,
-          "pl_close": -558959.0,
-          "pl_pct_close": -34.65
+          "eval_value_close": 1045435.0,
+          "pl_close": -567654.0,
+          "pl_pct_close": -35.19
         }
       ],
-      "last_close": 28490.0,
+      "last_close": 28255.0,
       "cost_basis": 1613089.0,
-      "eval_value_close": 1054130.0,
-      "pl_close": -558959.0,
-      "pl_pct_close": -34.65,
+      "eval_value_close": 1045435.0,
+      "pl_close": -567654.0,
+      "pl_pct_close": -35.19,
       "target_avg": null,
       "target_high": null,
       "target_low": null,
