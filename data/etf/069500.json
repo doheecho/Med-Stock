@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:15:41+00:00",
+  "updated_at": "2026-12-23T02:09:49+00:00",
   "ticker": "069500",
   "name": "KODEX 200",
   "base_index": "코스피 200",
@@ -8,92 +8,92 @@
     {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 31.44,
-      "price": 177600.0,
-      "prev": 186200.0,
-      "change": -8600.0,
-      "change_pct": -4.62
+      "weight": 31.14,
+      "price": 180500.0,
+      "prev": 177600.0,
+      "change": 2900.0,
+      "change_pct": 1.63
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
-      "weight": 24.89,
-      "price": 1170000.0,
-      "prev": 1247000.0,
-      "change": -77000.0,
-      "change_pct": -6.17
+      "weight": 24.24,
+      "price": 1185000.0,
+      "prev": 1170000.0,
+      "change": 15000.0,
+      "change_pct": 1.28
     },
     {
       "code": "402340",
       "name": "SK스퀘어",
-      "weight": 2.45,
-      "price": 685000.0,
-      "prev": 734000.0,
-      "change": -49000.0,
-      "change_pct": -6.68
+      "weight": 2.37,
+      "price": 696000.0,
+      "prev": 685000.0,
+      "change": 11000.0,
+      "change_pct": 1.61
     },
     {
       "code": "009150",
       "name": "삼성전기",
-      "weight": 2.03,
-      "price": 931000.0,
-      "prev": 1002000.0,
-      "change": -71000.0,
-      "change_pct": -7.09
-    },
-    {
-      "code": "105560",
-      "name": "KB금융",
-      "weight": 1.55,
-      "price": 140400.0,
-      "prev": 139800.0,
-      "change": 600.0,
-      "change_pct": 0.43
+      "weight": 1.97,
+      "price": 926000.0,
+      "prev": 931000.0,
+      "change": -5000.0,
+      "change_pct": -0.54
     },
     {
       "code": "005380",
       "name": "현대차",
-      "weight": 1.54,
-      "price": 312000.0,
-      "prev": 320000.0,
-      "change": -8000.0,
-      "change_pct": -2.5
+      "weight": 1.6,
+      "price": 309750.0,
+      "prev": 312000.0,
+      "change": -2250.0,
+      "change_pct": -0.72
+    },
+    {
+      "code": "105560",
+      "name": "KB금융",
+      "weight": 1.59,
+      "price": 142500.0,
+      "prev": 140400.0,
+      "change": 2100.0,
+      "change_pct": 1.5
     },
     {
       "code": "055550",
       "name": "신한지주",
-      "weight": 1.22,
-      "price": 83800.0,
-      "prev": 83600.0,
-      "change": 200.0,
-      "change_pct": 0.24
+      "weight": 1.26,
+      "price": 85600.0,
+      "prev": 83800.0,
+      "change": 1800.0,
+      "change_pct": 2.15
     },
     {
       "code": "068270",
       "name": "셀트리온",
-      "weight": 1.18,
-      "price": 213500.0,
-      "prev": 207500.0,
-      "change": 6000.0,
-      "change_pct": 2.89
+      "weight": 1.25,
+      "price": 214500.0,
+      "prev": 213500.0,
+      "change": 1000.0,
+      "change_pct": 0.47
     },
     {
       "code": "028260",
       "name": "삼성물산",
-      "weight": 1.11,
-      "price": 311000.0,
-      "prev": 316500.0,
-      "change": -5500.0,
-      "change_pct": -1.74
+      "weight": 1.13,
+      "price": 319500.0,
+      "prev": 311000.0,
+      "change": 8500.0,
+      "change_pct": 2.73
     },
     {
-      "code": "006400",
-      "name": "삼성SDI",
-      "weight": 1.05,
-      "price": 438000.0,
-      "prev": 471000.0,
-      "change": -33000.0,
-      "change_pct": -7.01
+      "code": "012330",
+      "name": "현대모비스",
+      "weight": 1.03,
+      "price": 443500.0,
+      "prev": 443500.0,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   ]
 }

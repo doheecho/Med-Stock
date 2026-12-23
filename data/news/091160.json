@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:15:25+00:00",
+  "updated_at": "2026-12-23T02:09:32+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -35,12 +35,6 @@
       "date": "Mon, 28 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "반도체 ETF 강세 속 코스닥 1.08% 하락 마감",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJTeFE2X1NXS0UxOTV4ZG1GNE91cHZKYmY5eE1KLTVUUVB3LUUtRWx5TEYwNjNrWmNFdzhmV0FNUzVGRzdiZ3FaQVhzSy1yWFdmenM0Q2tBNGx1SExWbFVrMGVUVEhBQ1IyV2V0TW4wUjRkNjFKb2JpclQ3TnlhNWJ5RW1SdllxV0hfeENHNTRaSWhGRmEtRg?oc=5",
-      "source": "데일리바이트",
-      "date": "Wed, 16 Dec 2026 07:14:33 GMT"
-    },
-    {
       "title": "“반도체 주가 상승도 먹고 월말엔 배당까지”…KODEX 반도체타겟위클리커버드콜 상장",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55TnY3ek1yQUl5eW1VamI3SXlrMDFhTHJCRTA2NUQyZFdmMGFkWVl5NVJiNzFhRndqY2MybTJ4cTNxMXBXemZpem9ZRE41cDBxNkE?oc=5",
       "source": "매일경제 마켓",
@@ -63,6 +57,12 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TbTZkdUJnNjYyejdrdlFkVjVDci1PX01uV0VMUE9rY1dKc2YxOUJQcnlqT1p4c2VQUnZsTk44YmhWampxVHo2YWY3aFppeUJRNEJkbElqVGVITUlMOEJXalpsMmVsbTlrcnJ3bG1vYXQ?oc=5",
       "source": "연합인포맥스",
       "date": "Fri, 29 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "반도체 ETF 강세 속 코스닥 1.08% 하락 마감",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRVJTeFE2X1NXS0UxOTV4ZG1GNE91cHZKYmY5eE1KLTVUUVB3LUUtRWx5TEYwNjNrWmNFdzhmV0FNUzVGRzdiZ3FaQVhzSy1yWFdmenM0Q2tBNGx1SExWbFVrMGVUVEhBQ1IyV2V0TW4wUjRkNjFKb2JpclQ3TnlhNWJ5RW1SdllxV0hfeENHNTRaSWhGRmEtRg?oc=5",
+      "source": "데일리바이트",
+      "date": "Wed, 16 Dec 2026 07:14:33 GMT"
     },
     {
       "title": "[표] 삼성자산운용 KODEX 월배당 ETF 11월 분배금 내역",
