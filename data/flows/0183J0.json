@@ -1,13 +1,6 @@
 {
-  "updated_at": "2026-12-23T02:09:09+00:00",
+  "updated_at": "2026-12-23T12:10:53+00:00",
   "rows": [
-    {
-      "t": "2026-11-11",
-      "institution": 1000935390,
-      "foreign": -301392345,
-      "individual": -700159215,
-      "etc_corp": 616170
-    },
     {
       "t": "2026-11-12",
       "institution": -128808400,
@@ -210,12 +203,19 @@
       "foreign": 122561395,
       "individual": -402176205,
       "etc_corp": 131365215
+    },
+    {
+      "t": "2026-12-23",
+      "institution": 630080825,
+      "foreign": -788937170,
+      "individual": 239048450,
+      "etc_corp": -80192105
     }
   ],
   "summary": {
-    "foreign_20d": -873722885,
-    "institution_20d": -1888138655,
-    "individual_20d": 1672459755
+    "foreign_20d": -1738420795,
+    "institution_20d": 430421130,
+    "individual_20d": 297928445
   },
   "source": "naver(trend)",
   "note": "개인·기관·외국인은 네이버 실측 순매수수량×종가. 기타법인 등은 하루 순매수 합이 0이 되도록 한 잔차 추정치.",
