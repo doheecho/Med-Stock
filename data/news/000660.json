@@ -1,27 +1,9 @@
 {
-  "updated_at": "2026-12-23T12:11:16+00:00",
+  "updated_at": "2026-12-23T15:06:39+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
-    {
-      "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMloxSC1yUVFSODBmYTdEU3N1d0hITFpxUGhJUF9YVXlSSVRGVU5ZcGkyYTI5dXRuUUNJanF4OS1VUjZ1blU2WlNzSFJ0ZGRaX2h5cXhhRm9mUk9fTVJvX2tPZEhEc29sTEZOUzc5QkY?oc=5",
-      "source": "연합인포맥스",
-      "date": "Tue, 22 Dec 2026 10:34:00 GMT"
-    },
-    {
-      "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZUtBYjM1NXNOUmRDYUhCQnpsNUp3M1FyeDhta0d2aTN3V1FlVzF4bGZ1aHRKbHRCUHhnX1paS2ZKekhzSmtnVld1MnFCczJvVnNzYXFUdjl2SWPSAWBBVV95cUxOUjJXZGQ4QWEwOEgyckJ4QWFNZzRyYXJVLUlBSHRxdzMtcDdkWm5JVG83enlOM1A5MW4tX0xCc1NIeDI2ZXlzTnF1cWoxYURXQXVJV2szaGQ4U3VEVllibGc?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 22 Dec 2026 09:55:17 GMT"
-    },
-    {
-      "title": "SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNkJkN1VyRG1EbElZMnNwS0pVc056dHFVRlhkLTlCX0hmcmh3TUhOZ2pOSXA0LVhCYTBpcmgzaUNWOWg3NVp4OHNHSnlsWlJFUkoxZHAtSm9GdFluUVE?oc=5",
-      "source": "기후에너지데이터뱅크",
-      "date": "Wed, 23 Dec 2026 01:10:03 GMT"
-    },
     {
       "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1M4WlNHUWxUR0VBa2RzMnBUZE9ubThubkNzcWpUWmJxNWRsVmQyaG9JektvdGJBV1hzOFBKMERJOEVoaFlPVHJqY1BqVVJZc0dHdWFZcExJckXSAWBBVV95cUxQME55ZjZOLWo3dUV1ZmtoQmZWNkxvdllkLWZ1RzB1TUJvSHhUTmFLZVZGT3BxZ28wU0s4dTZobEhTZXpFZlJLUzVBaVQ2d3c2c21rLV9EWXFjTkVDcDhWYUk?oc=5",
@@ -41,10 +23,28 @@
       "date": "Wed, 23 Dec 2026 04:43:14 GMT"
     },
     {
-      "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMXlWUjdsTk9OUmE0S1l4NGJwMXN5VG9EbkptcjVvSF9RMjluLW5sZ3JVb0M3ajhPcHRJMlRQUC1nMTRCNkxBS3ZZYlFzNDhhMUpUZWYxbUZwQkhzNlpNb21kWl91NVFXeGxqaUtvOXp5Q0V2SHfSAWZBVV95cUxNUEdtSGJDeFJGUDRvT2V0dmthMUY2VUtyTVhtWkJ2Vlo4TjhHQU5TWVJhUllVWXdYQV81WjZvTHU3U09EY2RvSnRkbFRCM29kZGtzZlJNRHFscXpkZ0ItZlVmaUdtdnc?oc=5",
-      "source": "동아일보",
-      "date": "Wed, 23 Dec 2026 08:42:19 GMT"
+      "title": "SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMloxSC1yUVFSODBmYTdEU3N1d0hITFpxUGhJUF9YVXlSSVRGVU5ZcGkyYTI5dXRuUUNJanF4OS1VUjZ1blU2WlNzSFJ0ZGRaX2h5cXhhRm9mUk9fTVJvX2tPZEhEc29sTEZOUzc5QkY?oc=5",
+      "source": "연합인포맥스",
+      "date": "Tue, 22 Dec 2026 10:34:00 GMT"
+    },
+    {
+      "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrZUtBYjM1NXNOUmRDYUhCQnpsNUp3M1FyeDhta0d2aTN3V1FlVzF4bGZ1aHRKbHRCUHhnX1paS2ZKekhzSmtnVld1MnFCczJvVnNzYXFUdjl2SWPSAWBBVV95cUxOUjJXZGQ4QWEwOEgyckJ4QWFNZzRyYXJVLUlBSHRxdzMtcDdkWm5JVG83enlOM1A5MW4tX0xCc1NIeDI2ZXlzTnF1cWoxYURXQXVJV2szaGQ4U3VEVllibGc?oc=5",
+      "source": "연합뉴스",
+      "date": "Tue, 22 Dec 2026 09:55:17 GMT"
+    },
+    {
+      "title": "SK하이닉스, 실리콘밸리에 ‘AI 테스트베드’ 짓는다",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNkJkN1VyRG1EbElZMnNwS0pVc056dHFVRlhkLTlCX0hmcmh3TUhOZ2pOSXA0LVhCYTBpcmgzaUNWOWg3NVp4OHNHSnlsWlJFUkoxZHAtSm9GdFluUVE?oc=5",
+      "source": "기후에너지데이터뱅크",
+      "date": "Wed, 23 Dec 2026 01:10:03 GMT"
+    },
+    {
+      "title": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2QWtZV1E5bWt5UjU1LU9EZUlDZUJ6S0FBQ2NOdnFQZzdZMW9CRmxaYzdEMjdBOWt0UkxXQldocE1oamV1T2lpSDRNWWVYTms3XzlpLVBmUGQ5cDDSAWBBVV95cUxPNEkwa3VsZU41cHE0QzlsV2luY1dGdnVZUE9jNWJIWHJBaExnS214TjA0Q1pMYm03aXlYbDRHd180QWFzbk9EbEpSZmpZdkZ2dURJR3czdklxUzBpeVBQRUY?oc=5",
+      "source": "연합뉴스",
+      "date": "Wed, 23 Dec 2026 06:48:58 GMT"
     },
     {
       "title": "SK하이닉스, 2026 미래포럼…\"고객 시선서 새 가능성 찾자\"",
@@ -53,16 +53,22 @@
       "date": "Wed, 23 Dec 2026 11:24:30 GMT"
     },
     {
-      "title": "SK하이닉스, 서울 강남 옛 르메르디앙호텔 부지 인수…사옥 건립 추진",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTG1nd2FBYWZyVmY5ZnlhR0xnbkdJZHEzdnlNYWNVT0kxZkN2dTlSR0pzdUliSjNfRlpIU0djMjJmUUZ0Mlh3Wlg1Yl9hUWFVZHlycjZLZDJXck5rVkc1N1hhbnRCUU9hRmY0TERDeE1qM1RpazdTR0FiczcwVFdJYWpTQQ?oc=5",
-      "source": "조선일보",
-      "date": "Wed, 23 Dec 2026 11:14:00 GMT"
+      "title": "SK그룹, 서민금융 지원에 800억 원 출연…SK하이닉스 720억 원 부담",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iMXlWUjdsTk9OUmE0S1l4NGJwMXN5VG9EbkptcjVvSF9RMjluLW5sZ3JVb0M3ajhPcHRJMlRQUC1nMTRCNkxBS3ZZYlFzNDhhMUpUZWYxbUZwQkhzNlpNb21kWl91NVFXeGxqaUtvOXp5Q0V2SHfSAWZBVV95cUxNUEdtSGJDeFJGUDRvT2V0dmthMUY2VUtyTVhtWkJ2Vlo4TjhHQU5TWVJhUllVWXdYQV81WjZvTHU3U09EY2RvSnRkbFRCM29kZGtzZlJNRHFscXpkZ0ItZlVmaUdtdnc?oc=5",
+      "source": "동아일보",
+      "date": "Wed, 23 Dec 2026 08:42:19 GMT"
     },
     {
-      "title": "삼전, 美반도체 급락에도 1%대 상승마감…SK하이닉스는 0.4%↓(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2QWtZV1E5bWt5UjU1LU9EZUlDZUJ6S0FBQ2NOdnFQZzdZMW9CRmxaYzdEMjdBOWt0UkxXQldocE1oamV1T2lpSDRNWWVYTms3XzlpLVBmUGQ5cDDSAWBBVV95cUxPNEkwa3VsZU41cHE0QzlsV2luY1dGdnVZUE9jNWJIWHJBaExnS214TjA0Q1pMYm03aXlYbDRHd180QWFzbk9EbEpSZmpZdkZ2dURJR3czdklxUzBpeVBQRUY?oc=5",
-      "source": "연합뉴스",
-      "date": "Wed, 23 Dec 2026 06:48:58 GMT"
+      "title": "SK그룹, 서민금융 지원에 800억 출연",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBncEluemlBTlpQajJPZVc1YzFLa2VmbWRzMll1b1FCQjJkWU9XNHVHTjVNaWs2c1J4VkFuRG9DajhJWmlFWU5YZjVOaEk5RDFJdTRueUJnamd1Qy1m?oc=5",
+      "source": "뉴스핌",
+      "date": "Wed, 23 Dec 2026 08:14:00 GMT"
+    },
+    {
+      "title": "삼성 이어 SK도 미소금융 재원 800억 출연..SK하이닉스 720억",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10Z1k4VTB6b2NvNWZVZ3FtOHhtYzRmUkdRUmQzalFCUF9Odl9fZE13VENsRVZwdkIzXzQ1WDlOSUo5d3ZnQTRTLWNkdGY3bjZIc3c?oc=5",
+      "source": "한국정경신문",
+      "date": "Wed, 23 Dec 2026 09:00:29 GMT"
     },
     {
       "title": "“삼성·SK하이닉스 기초기술 공동연구 길 터라”…최종현학술원의 제언",
@@ -74,7 +80,7 @@
       "title": "삼성전자·SK하이닉스, 반도체 호황이 부른 미국의 이중 압박 By FinancialPost",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBWEhIQ01ENFpaSFk4YnBWOUdOR0RNYkFQSkJRZUpWeHI3cjA4T3lLdV9RSVI0NkJoVmlwZTI4cFB0LWxVRlpmZ2JsWnEtNGxyWVhXYmFOVFlYbW1QR055eE8yQ3VzSFc1cExLOXNkajA?oc=5",
       "source": "Investing.com 한국어",
-      "date": "Sun, 20 Dec 2026 15:10:00 GMT"
+      "date": "Wed, 23 Dec 2026 03:40:00 GMT"
     },
     {
       "title": "[증시키워드] 美 반도체 수출통제에 삼성전자·SK하이닉스 급락…현대차 ‘로봇 랠리’ 지속",
@@ -83,16 +89,10 @@
       "date": "Tue, 22 Dec 2026 23:43:00 GMT"
     },
     {
-      "title": "美반도체 수출통제법 악재? 삼전닉스 3∼5%대 급락 마감(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSY3gwV3BRVGx3MG5yQXk5VGhQbXVQOXZsb3ZGUFpzZUFXUzlpQWVqZm5MWWF3MmRLSktaUXVqb1F3R3lqcHZwcG5ncUtDRTBfRDlJN0JrVHhQbkXSAWBBVV95cUxPNGIyRTFjVkxPRmhNOTBaZlNQWlIxYzJBeUtuQl9HTzVOUW93XzJTR3lVNC1hVFhrOFdiXzQyVUg2bFNrQ0lFTW5IWERpNTZFR3paVmtMaU9mcjNlMkdZekM?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 22 Dec 2026 06:52:15 GMT"
-    },
-    {
-      "title": "삼성전자 SK하이닉스도 하루만에 15% 숏커버 가능합니다",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sbVFIXzJ3bUxuMUNKV0lXZlFIbVpDcl9FNEJCQ2xJUHo1UHhad3dpZEZHcnB5bGRpeTU5aUxrNnpmVm9kRFpKTVhZV3JlaS1oVXRLZnFtMlVBakUxY0FreUdYYXVVQjZpdHFDZ283b0zSAXRBVV95cUxNcjVWdXF2bFVZWlNaV3hzY2ZKOEhEYmh3Q3ZHR2tfczh4THhTNDNlVzZ0RGtmRXhTZWUwZFVCMlJKZFFzblZSMk5UdDM5LUdhMXozWmVtaFBldVhSZW5tMEhOUm5rQkRiYWxBZmd3Zm1KUGdvNA?oc=5",
-      "source": "연합인포맥스",
-      "date": "Tue, 22 Dec 2026 23:50:40 GMT"
+      "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 반도체 규제 강화에도 동반 상승",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tRTl4Nk5TejFXYUJ2TFFPOVhiSmM0b20xaUZ6bWRkcGh0bWlYQWdhaXBlWW9ycWlVdDB6WGRJa19ES0ZKUEk1QWF1MExPZmh5N25BeHJIemlQZw?oc=5",
+      "source": "브릿지경제",
+      "date": "Wed, 23 Dec 2026 00:03:00 GMT"
     }
   ]
 }
