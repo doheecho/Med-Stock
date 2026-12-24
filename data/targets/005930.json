@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:26:13+00:00",
+  "updated_at": "2026-12-24T12:19:37+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 460000.0,
@@ -37,6 +37,24 @@
   ],
   "consensus_rows": [
     {
+      "firm": "IBK투자",
+      "date": "2026-12-23",
+      "target": 350000,
+      "prev_target": 350000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
+    {
+      "firm": "한국투자",
+      "date": "2026-12-23",
+      "target": 440000,
+      "prev_target": 440000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
+    {
       "firm": "다올투자",
       "date": "2026-12-22",
       "target": 300000,
@@ -53,15 +71,6 @@
       "chg": 0.0,
       "opinion": "Buy",
       "prev_opinion": "Buy"
-    },
-    {
-      "firm": "한국투자",
-      "date": "2026-12-18",
-      "target": 440000,
-      "prev_target": 440000,
-      "chg": 0.0,
-      "opinion": "매수",
-      "prev_opinion": "매수"
     },
     {
       "firm": "하나",
