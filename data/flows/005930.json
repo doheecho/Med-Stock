@@ -1,224 +1,571 @@
 {
-  "updated_at": "2026-12-24T12:19:15+00:00",
+  "updated_at": "2026-12-24T15:01:09+00:00",
   "rows": [
     {
+      "t": "2026-09-28",
+      "foreign": -1370443069000,
+      "institution": -663580233500,
+      "individual": 1462422466500,
+      "etc_corp": 571600836000,
+      "volume": 21346064,
+      "value": 0
+    },
+    {
+      "t": "2026-09-29",
+      "foreign": -681072807750,
+      "institution": 14750640250,
+      "individual": 113391017750,
+      "etc_corp": 552931149750,
+      "volume": 15963864,
+      "value": 0
+    },
+    {
+      "t": "2026-09-30",
+      "foreign": -862043480000,
+      "institution": -382209049000,
+      "individual": 687634779250,
+      "etc_corp": 556617749750,
+      "volume": 16477580,
+      "value": 0
+    },
+    {
+      "t": "2026-10-01",
+      "foreign": -200917133250,
+      "institution": 15876502750,
+      "individual": -357865064250,
+      "etc_corp": 542905694750,
+      "volume": 13741073,
+      "value": 0
+    },
+    {
+      "t": "2026-10-02",
+      "foreign": -96171983250,
+      "institution": 170653067500,
+      "individual": -613213765500,
+      "etc_corp": 538732681250,
+      "volume": 11501250,
+      "value": 0
+    },
+    {
+      "t": "2026-10-06",
+      "foreign": -564925947250,
+      "institution": -52186424250,
+      "individual": 344992502000,
+      "etc_corp": 272119869500,
+      "volume": 12913819,
+      "value": 0
+    },
+    {
+      "t": "2026-10-07",
+      "foreign": -26614013000,
+      "institution": -219810199250,
+      "individual": 252036178000,
+      "etc_corp": -5611965750,
+      "volume": 16395504,
+      "value": 0
+    },
+    {
+      "t": "2026-10-08",
+      "foreign": -347883218250,
+      "institution": -1081304388000,
+      "individual": 1393306187750,
+      "etc_corp": 35881418500,
+      "volume": 21259056,
+      "value": 0
+    },
+    {
+      "t": "2026-10-12",
+      "foreign": -552627466750,
+      "institution": -433358471500,
+      "individual": 975266384000,
+      "etc_corp": 10719554250,
+      "volume": 19771955,
+      "value": 0
+    },
+    {
+      "t": "2026-10-13",
+      "foreign": -1387781043250,
+      "institution": 239691707250,
+      "individual": 1216499727500,
+      "etc_corp": -68410391500,
+      "volume": 26790913,
+      "value": 0
+    },
+    {
+      "t": "2026-10-14",
+      "foreign": -190064362500,
+      "institution": 70401711000,
+      "individual": 116253362500,
+      "etc_corp": 3409289000,
+      "volume": 19009052,
+      "value": 0
+    },
+    {
+      "t": "2026-10-15",
+      "foreign": -1544797143250,
+      "institution": 512437844500,
+      "individual": 983909745000,
+      "etc_corp": 48449553750,
+      "volume": 34330565,
+      "value": 0
+    },
+    {
+      "t": "2026-10-16",
+      "foreign": 198943753500,
+      "institution": -313678754000,
+      "individual": -12020911000,
+      "etc_corp": 126755911500,
+      "volume": 18908560,
+      "value": 0
+    },
+    {
+      "t": "2026-10-19",
+      "foreign": 270774174250,
+      "institution": -14961527250,
+      "individual": -187132911750,
+      "etc_corp": -68679735250,
+      "volume": 17617415,
+      "value": 0
+    },
+    {
+      "t": "2026-10-20",
+      "foreign": 383456030250,
+      "institution": -586559541750,
+      "individual": 191290792500,
+      "etc_corp": 11812719000,
+      "volume": 16561224,
+      "value": 0
+    },
+    {
+      "t": "2026-10-21",
+      "foreign": 460034083500,
+      "institution": 70635924000,
+      "individual": -520892302000,
+      "etc_corp": -9777705500,
+      "volume": 17268762,
+      "value": 0
+    },
+    {
+      "t": "2026-10-22",
+      "foreign": -127323864500,
+      "institution": -87295771000,
+      "individual": 212487994250,
+      "etc_corp": 2131641250,
+      "volume": 11469322,
+      "value": 0
+    },
+    {
+      "t": "2026-10-23",
+      "foreign": -179718835500,
+      "institution": 131051735500,
+      "individual": -15824567000,
+      "etc_corp": 64491667000,
+      "volume": 16145972,
+      "value": 0
+    },
+    {
+      "t": "2026-10-26",
+      "foreign": -210073774000,
+      "institution": 134956206500,
+      "individual": 68424173750,
+      "etc_corp": 6693393750,
+      "volume": 11376006,
+      "value": 0
+    },
+    {
+      "t": "2026-10-27",
+      "foreign": 234850963250,
+      "institution": 93402616000,
+      "individual": -353133736500,
+      "etc_corp": 24880157250,
+      "volume": 14196879,
+      "value": 0
+    },
+    {
+      "t": "2026-10-28",
+      "foreign": 361572331500,
+      "institution": 383417475500,
+      "individual": -731639005000,
+      "etc_corp": -13350802000,
+      "volume": 17840544,
+      "value": 0
+    },
+    {
+      "t": "2026-10-29",
+      "foreign": -116284929750,
+      "institution": 58136309000,
+      "individual": 138561267250,
+      "etc_corp": -80412646500,
+      "volume": 24975596,
+      "value": 0
+    },
+    {
+      "t": "2026-10-30",
+      "foreign": -232233482250,
+      "institution": 390802280500,
+      "individual": -29231992500,
+      "etc_corp": -129336805750,
+      "volume": 19668075,
+      "value": 0
+    },
+    {
+      "t": "2026-11-02",
+      "foreign": 124826906250,
+      "institution": 162714892500,
+      "individual": -415854392750,
+      "etc_corp": 128312594000,
+      "volume": 14537981,
+      "value": 0
+    },
+    {
+      "t": "2026-11-03",
+      "foreign": -208710327000,
+      "institution": -33937236250,
+      "individual": 281789323250,
+      "etc_corp": -39141760000,
+      "volume": 13391670,
+      "value": 0
+    },
+    {
+      "t": "2026-11-04",
+      "foreign": -820256437000,
+      "institution": 167001827250,
+      "individual": 695580706000,
+      "etc_corp": -42326096250,
+      "volume": 22248738,
+      "value": 0
+    },
+    {
+      "t": "2026-11-05",
+      "foreign": -1179706604250,
+      "institution": 16624209400,
+      "individual": 1227670413050,
+      "etc_corp": -64588018200,
+      "volume": 24657743,
+      "value": 0
+    },
+    {
+      "t": "2026-11-06",
+      "foreign": -116065976900,
+      "institution": -51452036700,
+      "individual": 160012562200,
+      "etc_corp": 7505451400,
+      "volume": 35516270,
+      "value": 0
+    },
+    {
+      "t": "2026-11-09",
+      "foreign": -86609090500,
+      "institution": 290088181750,
+      "individual": -158793611100,
+      "etc_corp": -44685480150,
+      "volume": 19855892,
+      "value": 0
+    },
+    {
+      "t": "2026-11-10",
+      "foreign": 9458808150,
+      "institution": 163992713200,
+      "individual": -162801921800,
+      "etc_corp": -10649599550,
+      "volume": 15289184,
+      "value": 0
+    },
+    {
+      "t": "2026-11-11",
+      "foreign": 541143438050,
+      "institution": -130950389450,
+      "individual": -418242392750,
+      "etc_corp": 8049344150,
+      "volume": 16238236,
+      "value": 0
+    },
+    {
+      "t": "2026-11-12",
+      "foreign": 756644366750,
+      "institution": -267499796000,
+      "individual": -467053408250,
+      "etc_corp": -22091162500,
+      "volume": 19721557,
+      "value": 0
+    },
+    {
       "t": "2026-11-13",
-      "institution": -68678236000,
-      "foreign": 1717144000,
-      "individual": 59701686000,
-      "etc_corp": 7259406000
+      "foreign": 3558396000,
+      "institution": -67038391000,
+      "individual": 56444998750,
+      "etc_corp": 7034996250,
+      "volume": 12829515,
+      "value": 0
     },
     {
       "t": "2026-11-16",
-      "institution": 166258950000,
-      "foreign": -605591415000,
-      "individual": 428529660000,
-      "etc_corp": 10802805000
+      "foreign": -618954518650,
+      "institution": 172932111950,
+      "individual": 435031979800,
+      "etc_corp": 10990426900,
+      "volume": 16163286,
+      "value": 0
     },
     {
       "t": "2026-11-17",
-      "institution": 166128903200,
-      "foreign": -471535893400,
-      "individual": 296997142000,
-      "etc_corp": 8409848200
+      "foreign": -476631531000,
+      "institution": 169129368050,
+      "individual": 299022249900,
+      "etc_corp": 8479913050,
+      "volume": 16773338,
+      "value": 0
     },
     {
       "t": "2026-11-18",
-      "institution": 216930477600,
-      "foreign": -170748981600,
-      "individual": -57892042400,
-      "etc_corp": 11710546400
+      "foreign": -162023076000,
+      "institution": 211936385950,
+      "individual": -61104258250,
+      "etc_corp": 11190948300,
+      "volume": 17692254,
+      "value": 0
     },
     {
       "t": "2026-11-19",
-      "institution": -36779173200,
-      "foreign": -110806936800,
-      "individual": 145231325400,
-      "etc_corp": 2354784600
+      "foreign": -107483737300,
+      "institution": -34550511800,
+      "individual": 139741965800,
+      "etc_corp": 2292283300,
+      "volume": 12836690,
+      "value": 0
     },
     {
       "t": "2026-11-20",
-      "institution": -346495317300,
-      "foreign": -416068914600,
-      "individual": 732982378500,
-      "etc_corp": 29581853400
+      "foreign": -426390561700,
+      "institution": -353638555400,
+      "individual": 749846709350,
+      "etc_corp": 30182407750,
+      "volume": 17713847,
+      "value": 0
     },
     {
       "t": "2026-11-23",
-      "institution": 119425542600,
-      "foreign": -8159327400,
-      "individual": -121700741400,
-      "etc_corp": 10434526200
+      "foreign": -7030154350,
+      "institution": 117849818350,
+      "individual": -120801304900,
+      "etc_corp": 9981640900,
+      "volume": 19587800,
+      "value": 0
     },
     {
       "t": "2026-11-24",
-      "institution": 215180752600,
-      "foreign": 429462368800,
-      "individual": -621975775700,
-      "etc_corp": -22667345700
+      "foreign": 450041994900,
+      "institution": 225058065550,
+      "individual": -651339680800,
+      "etc_corp": -23760379650,
+      "volume": 17079045,
+      "value": 0
     },
     {
       "t": "2026-11-25",
-      "institution": -158274107300,
-      "foreign": -961858552700,
-      "individual": 1090643265900,
-      "etc_corp": 29489394100
+      "foreign": -1004427329350,
+      "institution": -165207625850,
+      "individual": 1139034846200,
+      "etc_corp": 30600109000,
+      "volume": 22046619,
+      "value": 0
     },
     {
       "t": "2026-11-26",
-      "institution": 319377761500,
-      "foreign": -92232871500,
-      "individual": -225131994500,
-      "etc_corp": -2012895500
+      "foreign": -91966966500,
+      "institution": 324171092350,
+      "individual": -230129528600,
+      "etc_corp": -2074597250,
+      "volume": 13966982,
+      "value": 0
     },
     {
       "t": "2026-11-27",
-      "institution": 88927172000,
-      "foreign": 458612089000,
-      "individual": -544168071500,
-      "etc_corp": -3371189500
+      "foreign": 451274754900,
+      "institution": 86709697600,
+      "individual": -534519664550,
+      "etc_corp": -3464787950,
+      "volume": 14441255,
+      "value": 0
     },
     {
       "t": "2026-11-30",
-      "institution": -203947653000,
-      "foreign": 982296806400,
-      "individual": -764708053200,
-      "etc_corp": -13641100200
+      "foreign": 968592706900,
+      "institution": -202667252600,
+      "individual": -752658198300,
+      "etc_corp": -13267256000,
+      "volume": 24506445,
+      "value": 0
     },
     {
       "t": "2026-12-01",
-      "institution": -40130358400,
-      "foreign": 597691788400,
-      "individual": -525462091200,
-      "etc_corp": -32099338800
+      "foreign": 598957846300,
+      "institution": -40836946000,
+      "individual": -526183716500,
+      "etc_corp": -31937183800,
+      "volume": 17916945,
+      "value": 0
     },
     {
       "t": "2026-12-02",
-      "institution": 14050368000,
-      "foreign": 241004160000,
-      "individual": -241179072000,
-      "etc_corp": -13875456000
+      "foreign": 252182060000,
+      "institution": 11451834400,
+      "individual": -249278947450,
+      "etc_corp": -14354946950,
+      "volume": 16838236,
+      "value": 0
     },
     {
       "t": "2026-12-03",
-      "institution": 273311200000,
-      "foreign": 293710600000,
-      "individual": -540734200000,
-      "etc_corp": -26287600000
+      "foreign": 294569610150,
+      "institution": 271636555400,
+      "individual": -539983515950,
+      "etc_corp": -26222649600,
+      "volume": 14065306,
+      "value": 0
     },
     {
       "t": "2026-12-04",
-      "institution": 357330247100,
-      "foreign": -275856799700,
-      "individual": -68430586700,
-      "etc_corp": -13042860700
+      "foreign": -263618219450,
+      "institution": 374809991050,
+      "individual": -97010498050,
+      "etc_corp": -14181273550,
+      "volume": 26210588,
+      "value": 0
     },
     {
       "t": "2026-12-07",
-      "institution": -40767996500,
-      "foreign": -132101410100,
-      "individual": 152468008000,
-      "etc_corp": 20401398600
+      "foreign": -135397440200,
+      "institution": -39084702650,
+      "individual": 154214350050,
+      "etc_corp": 20267792800,
+      "volume": 15903784,
+      "value": 0
     },
     {
       "t": "2026-12-08",
-      "institution": -10565732800,
-      "foreign": -205247329000,
-      "individual": 208541765600,
-      "etc_corp": 7271296200
+      "foreign": -201133014150,
+      "institution": -11398235150,
+      "individual": 205326040050,
+      "etc_corp": 7205209250,
+      "volume": 12428867,
+      "value": 0
     },
     {
       "t": "2026-12-09",
-      "institution": -316014748800,
-      "foreign": -125445052800,
-      "individual": 417175795200,
-      "etc_corp": 24284006400
+      "foreign": -125192973250,
+      "institution": -316035047900,
+      "individual": 416926016100,
+      "etc_corp": 24302005050,
+      "volume": 11748076,
+      "value": 0
     },
     {
       "t": "2026-12-10",
-      "institution": 5901026900,
-      "foreign": 47959682700,
-      "individual": -52514789300,
-      "etc_corp": -1345920300
+      "foreign": 50713373100,
+      "institution": 5866219900,
+      "individual": -55156076500,
+      "etc_corp": -1423516500,
+      "volume": 25155133,
+      "value": 0
     },
     {
       "t": "2026-12-11",
-      "institution": -205007668000,
-      "foreign": -909499754500,
-      "individual": 1075959438500,
-      "etc_corp": 38547984000
+      "foreign": -897572699850,
+      "institution": -202495743750,
+      "individual": 1062042336100,
+      "etc_corp": 38026107500,
+      "volume": 15840719,
+      "value": 0
     },
     {
       "t": "2026-12-14",
-      "institution": 350832393600,
-      "foreign": -944168918400,
-      "individual": 581888956800,
-      "etc_corp": 11447568000
+      "foreign": -954395258000,
+      "institution": 354857384950,
+      "individual": 587967810200,
+      "etc_corp": 11570062850,
+      "volume": 15354220,
+      "value": 0
     },
     {
       "t": "2026-12-15",
-      "institution": 157333560000,
-      "foreign": -774278296000,
-      "individual": 655017280000,
-      "etc_corp": -38072544000
+      "foreign": -771992089850,
+      "institution": 158710204500,
+      "individual": 651339840350,
+      "etc_corp": -38057955000,
+      "volume": 20942419,
+      "value": 0
     },
     {
       "t": "2026-12-16",
-      "institution": 127035725200,
-      "foreign": -216656734000,
-      "individual": 95919752000,
-      "etc_corp": -6298743200
+      "foreign": -207284136000,
+      "institution": 125331920300,
+      "individual": 88469828950,
+      "etc_corp": -6517613250,
+      "volume": 16392468,
+      "value": 0
     },
     {
       "t": "2026-12-17",
-      "institution": 343448945600,
-      "foreign": -397230798400,
-      "individual": 61200257600,
-      "etc_corp": -7418404800
+      "foreign": -390287410700,
+      "institution": 337331522900,
+      "individual": 60202935850,
+      "etc_corp": -7247048050,
+      "volume": 17556721,
+      "value": 0
     },
     {
       "t": "2026-12-18",
-      "institution": -56026913600,
-      "foreign": -69045429600,
-      "individual": 97540368800,
-      "etc_corp": 27531974400
+      "foreign": -68463234150,
+      "institution": -55865928900,
+      "individual": 96850589700,
+      "etc_corp": 27478573350,
+      "volume": 19108020,
+      "value": 0
     },
     {
       "t": "2026-12-21",
-      "institution": 565646180400,
-      "foreign": -336442545600,
-      "individual": -207118452800,
-      "etc_corp": -22085182000
+      "foreign": -322703715100,
+      "institution": 549630986050,
+      "individual": -205541208750,
+      "etc_corp": -21386062200,
+      "volume": 19890148,
+      "value": 0
     },
     {
       "t": "2026-12-22",
-      "institution": 49260379200,
-      "foreign": -431113876800,
-      "individual": 336060936000,
-      "etc_corp": 45792561600
+      "foreign": -437760301450,
+      "institution": 49395606850,
+      "individual": 341878814100,
+      "etc_corp": 46485880500,
+      "volume": 14124846,
+      "value": 0
     },
     {
       "t": "2026-12-23",
-      "institution": 243048740500,
-      "foreign": 167452941100,
-      "individual": -416481303900,
-      "etc_corp": 5979622300
+      "foreign": 169290282850,
+      "institution": 242056365100,
+      "individual": -417154963800,
+      "etc_corp": 5808315850,
+      "volume": 16117509,
+      "value": 0
     },
     {
       "t": "2026-12-24",
-      "institution": 552612327900,
-      "foreign": -95714433000,
-      "individual": -463690977000,
-      "etc_corp": 6793082100
+      "foreign": -95144154750,
+      "institution": 551510564050,
+      "individual": -463110980400,
+      "etc_corp": 6744571100,
+      "volume": 11735250,
+      "value": 0
     }
   ],
   "summary": {
-    "foreign_20d": -2124073310300,
-    "institution_20d": 2256277195300,
-    "individual_20d": -142715039100
+    "foreign_5d": -754781122600,
+    "foreign_20d": -2085364012700,
+    "institution_5d": 1336727593150,
+    "institution_20d": 2250914996100
   },
-  "source": "naver(trend)",
-  "note": "개인·기관·외국인은 네이버 실측 순매수수량×종가. 기타법인 등은 하루 순매수 합이 0이 되도록 한 잔차 추정치.",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX"

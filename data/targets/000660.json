@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:19:40+00:00",
+  "updated_at": "2026-12-24T15:01:26+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2920952.0,
@@ -87,15 +87,6 @@
       "target": 2000000,
       "prev_target": 4200000,
       "chg": -52.38,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
-    },
-    {
-      "firm": "하나",
-      "date": "2026-11-23",
-      "target": 2800000,
-      "prev_target": 2800000,
-      "chg": 0.0,
       "opinion": "BUY",
       "prev_opinion": "BUY"
     }
