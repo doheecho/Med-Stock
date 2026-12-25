@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-25T02:25:55+00:00",
+  "updated_at": "2026-12-25T12:04:57+00:00",
   "ticker": "069500",
   "name": "KODEX 200",
   "market": "KRX",
   "items": [
     {
-      "title": "삼성운용, 'KODEX 코스닥150커버드콜액티브' 22일 상장",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hWXBFUGxna21VejNYUDBfX3haMmpfdUIwRzFQU245UURRN1lMM0xCQlYwb1VnNktzSFVES0lwUFhYdG5RZnNpVmhCdEFGNkQ4X1BLYTkyTEZBQQ?oc=5",
-      "source": "한국경제",
-      "date": "Mon, 21 Dec 2026 05:44:13 GMT"
-    },
-    {
       "title": "KODEX 200타겟위클리커버드콜 분배금에 '삼성전자 특별배당' 반영",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5odm9wWnVEWXVZWTlEcGJmRHNRSUpET1JBZEhKQmY0Q3ZfaVZ3R29oU1l0LXhwOVNiOXRiR0dabFdOUHhzYnpxN3pkajlWVlZ6TEc5TGYxR1dXWFHSAWBBVV95cUxQS1gwaGp4SktYN2ozdEthd0VIWUJWTUlEMWZ1ZUIzX0pzNGdPbG1EVGdqVGJMNUtBdC1UYXhRb01iZlRpSkpKTVlhVmsySURPOXFtRko0b0VKbUc1b3VrOGI?oc=5",
       "source": "연합뉴스",
       "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "삼성운용, 'KODEX 코스닥150커버드콜액티브' 22일 상장",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hWXBFUGxna21VejNYUDBfX3haMmpfdUIwRzFQU245UURRN1lMM0xCQlYwb1VnNktzSFVES0lwUFhYdG5RZnNpVmhCdEFGNkQ4X1BLYTkyTEZBQQ?oc=5",
+      "source": "한국경제",
+      "date": "Mon, 21 Dec 2026 05:44:13 GMT"
     },
     {
       "title": "[FPI] KODEX 200 ETF 인정지수 87.9점 AA등급…공시·접근성 93.3점",
@@ -29,12 +29,6 @@
       "date": "Tue, 22 Dec 2026 02:14:01 GMT"
     },
     {
-      "title": "삼성운용, 'KODEX 200커버드콜액티브' 분배금 121원 지급...삼성전자 특별배당 반영",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FelgxZm9FWFNyZU0zRnBTWXVZeUpZUWd3UHJOWDZVN0FuSlROWXl3eGJWYUZDemF6a0ZXeHJfS2dEU3RFZjUtMk1oazN6aGQ5Y0R3bjA5NG5pSXpQcVBVTXNuMGY?oc=5",
-      "source": "매일일보",
-      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "삼성자산운용, KODEX 200타겟위클리커버드콜 12월 분배율 2.06%",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rYTRuTWUyTzB3eG01ZUxMSXFlaWtqTkFjczM3NF9kMVNoWFZsUjZ1U0NhR1hlQXZXanpUanRxeFBuckxJbU42UDd5eFVfMXJXbXBVTVVLUVcyeE9ZbW9nUDJmYnI5UnFy?oc=5",
       "source": "FETV",
@@ -47,10 +41,10 @@
       "date": "Sun, 06 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "KODEX 200커버드콜액티브, 한달만에 순자산 5000억 돌파",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5maUh2eGNDaHNGaG5TSlp0ekgzS1RGVUFzRGt0bEtOTlFwd1VLRFhLbFAzQVB6dVdJcy1YbHZfTXk0NzVrNkJmaGtlUXNmeVRSQmZmbTdOcHI2T09RWnIxdW16RmVBaC1V?oc=5",
-      "source": "TradingView",
-      "date": "Sat, 19 Dec 2026 02:19:22 GMT"
+      "title": "삼성운용, 'KODEX 200커버드콜액티브' 분배금 121원 지급...삼성전자 특별배당 반영",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FelgxZm9FWFNyZU0zRnBTWXVZeUpZUWd3UHJOWDZVN0FuSlROWXl3eGJWYUZDemF6a0ZXeHJfS2dEU3RFZjUtMk1oazN6aGQ5Y0R3bjA5NG5pSXpQcVBVTXNuMGY?oc=5",
+      "source": "매일일보",
+      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "삼성자산운용, KODEX 코스닥150커버드콜액티브 신규 상장",
@@ -65,22 +59,28 @@
       "date": "Tue, 22 Dec 2026 01:10:58 GMT"
     },
     {
+      "title": "KODEX 200커버드콜액티브, 한달만에 순자산 5000억 돌파",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5maUh2eGNDaHNGaG5TSlp0ekgzS1RGVUFzRGt0bEtOTlFwd1VLRFhLbFAzQVB6dVdJcy1YbHZfTXk0NzVrNkJmaGtlUXNmeVRSQmZmbTdOcHI2T09RWnIxdW16RmVBaC1V?oc=5",
+      "source": "TradingView",
+      "date": "Sat, 19 Dec 2026 02:19:22 GMT"
+    },
+    {
       "title": "삼성운용 ‘KODEX 200타겟위클리커버드콜’, 삼전닉스 특별배당 반영",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JZExfcGtqT1BDVk9FZ21INDlDOGNYRVI0R3RZU0NsZEZkZHgwekRiSVNPbkZ2ZFZITkZFUTNOcFBWSlROR1ROZ256ODRZUmtRc3RxUWNXWXNrLXUzZVl3Nw?oc=5",
       "source": "메트로신문",
       "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "22일, 외국인 거래소에서 KODEX 레버리지(-5.50%), 셀트리온(+2.89%) 등 순매수",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uWEZWeUpZNU84WjFuYk1aWnpjOW5CQnlsWjBPb0hoUEZub2xPbEp0VnR0MmdEWkFKWHc3d1lBNldILXFRUUYzdFI1blNESHFtSUVuc2RMQWdkMmhHenUyY1hrWG4xVHMz?oc=5",
-      "source": "ThinkPool",
-      "date": "Tue, 22 Dec 2026 09:40:00 GMT"
-    },
-    {
       "title": "삼성 KODEX 200커버드콜액티브, 특별배당 반영해 121원 분배",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VRVdnejNJbXRPMGlfa0FCUHRmaDhNMG5GSUlVRUJYb3o1MVVxRFJuS3FTb3RLYTkxVGZScTc3WWs5dVNVS21pMzdxbTBFclQ4eXBXMTNVOXFlWjJm?oc=5",
       "source": "뉴스핌",
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "22일, 외국인 거래소에서 KODEX 레버리지(-5.50%), 셀트리온(+2.89%) 등 순매수",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uWEZWeUpZNU84WjFuYk1aWnpjOW5CQnlsWjBPb0hoUEZub2xPbEp0VnR0MmdEWkFKWHc3d1lBNldILXFRUUYzdFI1blNESHFtSUVuc2RMQWdkMmhHenUyY1hrWG4xVHMz?oc=5",
+      "source": "ThinkPool",
+      "date": "Tue, 22 Dec 2026 09:40:00 GMT"
     },
     {
       "title": "KODEX 200 8만935원, 장중 거래대금 1조4484억원",
