@@ -1,9 +1,21 @@
 {
-  "updated_at": "2026-12-25T12:04:55+00:00",
+  "updated_at": "2026-12-25T15:02:42+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "Opinion: Buy “the Best Memory,” Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
+      "url": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr",
+      "source": "TIKR",
+      "date": "2026-12-25T14:37:17Z"
+    },
+    {
+      "title": "Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen",
+      "url": "https://www.tikr.com/blog/cathie-wood-ai-faces-chip-shortages-that-could-persist-not-the-telecom-bubbles-glut-microns-bears-should-listen?ref=yahoofinance&tlnk=yf-261225-wj528wf5",
+      "source": "TIKR",
+      "date": "2026-12-25T14:37:09Z"
+    },
     {
       "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
       "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
@@ -51,18 +63,6 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-backs-down-from-veto-threat-on-sweeping-chip-export-bill-rare-earth-stocks-rebound/cNdld1ARaJA",
       "source": "Stocktwits",
       "date": "2026-12-24T20:36:18Z"
-    },
-    {
-      "title": "Here's What a $10,000 Investment Made in Micron Today Could Be Worth by the End of 2027",
-      "url": "https://www.fool.com/investing/2026/12/24/here-s-what-a-usd10-000-investment-made-in-micron-today-could-be-worth-by-the-end-of-2027/",
-      "source": "Motley Fool",
-      "date": "2026-12-24T20:11:01Z"
-    },
-    {
-      "title": "Apple Stock Forecast: Top Analyst Calls AAPL the ‘Toll Collector on the AI Highway,’ Sees 17% Upside Ahead",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html",
-      "source": "TipRanks",
-      "date": "2026-12-24T20:04:46Z"
     }
   ]
 }

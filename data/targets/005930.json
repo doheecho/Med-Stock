@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:04:45+00:00",
+  "updated_at": "2026-12-25T15:02:32+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
   "target_avg": 460000.0,
@@ -116,15 +116,6 @@
       "chg": 0.0,
       "opinion": "매수",
       "prev_opinion": "매수"
-    },
-    {
-      "firm": "대신",
-      "date": "2026-11-24",
-      "target": 500000,
-      "prev_target": 500000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
     }
   ],
   "ticker": "005930",

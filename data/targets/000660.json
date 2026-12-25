@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:04:48+00:00",
+  "updated_at": "2026-12-25T15:02:36+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2920952.0,
@@ -71,24 +71,6 @@
       "chg": 0.0,
       "opinion": "매수",
       "prev_opinion": "매수"
-    },
-    {
-      "firm": "대신",
-      "date": "2026-11-24",
-      "target": 3000000,
-      "prev_target": 3000000,
-      "chg": 0.0,
-      "opinion": "Buy",
-      "prev_opinion": "Buy"
-    },
-    {
-      "firm": "다올투자",
-      "date": "2026-11-24",
-      "target": 2000000,
-      "prev_target": 4200000,
-      "chg": -52.38,
-      "opinion": "BUY",
-      "prev_opinion": "BUY"
     }
   ],
   "ticker": "000660",

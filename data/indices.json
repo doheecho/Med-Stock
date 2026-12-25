@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:05:04+00:00",
+  "updated_at": "2026-12-25T15:02:52+00:00",
   "items": [
     {
       "key": "KOSPI",
@@ -58,10 +58,10 @@
     {
       "key": "USDKRW",
       "name": "원/달러",
-      "price": 1333.22,
+      "price": 1342.14,
       "prev": 1336.25,
-      "change": -3.03,
-      "change_pct": -0.23,
+      "change": 5.89,
+      "change_pct": 0.44,
       "fmt": "krw"
     },
     {
@@ -112,28 +112,28 @@
     {
       "key": "BTC",
       "name": "비트코인",
-      "price": 67060436.0,
+      "price": 65886236.0,
       "prev": 65604236.0,
-      "change": 1456200.0,
-      "change_pct": 2.22,
+      "change": 282000.0,
+      "change_pct": 0.43,
       "fmt": "krw0"
     },
     {
       "key": "ETH",
       "name": "이더리움",
-      "price": 2146774.75,
+      "price": 2098086.5,
       "prev": 2080657.375,
-      "change": 66117.375,
-      "change_pct": 3.18,
+      "change": 17429.125,
+      "change_pct": 0.84,
       "fmt": "krw0"
     },
     {
       "key": "XRP",
       "name": "리플",
-      "price": 1107.1042,
+      "price": 1086.4916,
       "prev": 1083.2777,
-      "change": 23.8265,
-      "change_pct": 2.2,
+      "change": 3.2139,
+      "change_pct": 0.3,
       "fmt": "krw"
     }
   ]
