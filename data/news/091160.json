@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:02:46+00:00",
+  "updated_at": "2026-12-26T02:13:36+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -9,6 +9,12 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9odVJzejVYeXRIWlE2clJZYXhiSmhfV3l2bmtuLWwyR3JwcTd3dVRPU0llbkFKenM2WXJTV0J3TjllVEY1MVdXUjdiQm1DSUhLcG8xbHpKYkNST3I0d0ZmY0RWU3Q?oc=5",
       "source": "매일일보",
       "date": "Sun, 20 Dec 2026 23:31:11 GMT"
+    },
+    {
+      "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbjBsc0czY2FyR1dweFZibnRLRXZOMTlxVWNEQ0VmdEFlUjRRRUtKcnhhODljZ216X2s4ak9lZ1daZ1M5V3IzajNwc2xKV3pOZFVsX2laNzVDZw?oc=5",
+      "source": "한국경제",
+      "date": "Tue, 22 Dec 2026 09:35:05 GMT"
     },
     {
       "title": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
@@ -41,22 +47,22 @@
       "date": "Mon, 11 May 2026 07:00:00 GMT"
     },
     {
-      "title": "삼성전자·SK하이닉스 담고 월배당까지…삼성운용, ‘KODEX 반도체타겟위클리커버드콜’ 출시",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DeWtXMHphdnVQcTRoQy1ZQ0lGckZiaTYwQXNjY3RzNmJkYnpma2Y0OTd1Zmxlb245QjZ0QkQ3Zko4dzZPMEZCTF83OVlqRGktdlFGM0I1VUpDTFRsRUpOMUhGNmJQR2xHUFk4Sy1NTnhYUQ?oc=5",
-      "source": "인더스트리뉴스",
-      "date": "Mon, 11 May 2026 07:00:00 GMT"
-    },
-    {
       "title": "[월간 ETF] 9月, ‘KODEX 반도체레버리지’ 수익률 톱 41.73%...반도체 ETF 상위권 장악",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jRWQ1OGFoNFpuNFBMQVdsZFVYSUw3QU96UXhOdS1FWERFUnlxcjMxYld3U0VEaC1TVUhYSGxDSUZmRnUwbG1XSDJtQmVTenpib3hMaA?oc=5",
       "source": "더밸류뉴스",
       "date": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "[단독] \"결국 삼전·하닉\"…KODEX AI 반도체 ETF 대수술 나선다",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSkFsZzBSbTJ5N0hiRUxfWlBwMnFIczJZU01TRHF4RjJxSWlCSS1uRTZJY1FnUUVpMVc1aXVEeEM4dXVyT250enRLQWNnMmRMVmxudmgwOFZ6QQ?oc=5",
-      "source": "한국경제",
-      "date": "Thu, 07 May 2026 07:00:00 GMT"
+      "title": "삼성전자·SK하이닉스 담고 월배당까지…삼성운용, ‘KODEX 반도체타겟위클리커버드콜’ 출시",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DeWtXMHphdnVQcTRoQy1ZQ0lGckZiaTYwQXNjY3RzNmJkYnpma2Y0OTd1Zmxlb245QjZ0QkQ3Zko4dzZPMEZCTF83OVlqRGktdlFGM0I1VUpDTFRsRUpOMUhGNmJQR2xHUFk4Sy1NTnhYUQ?oc=5",
+      "source": "인더스트리뉴스",
+      "date": "Mon, 11 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "같은 반도체 ETF인데 수익률 '극과 극'…삼전 뛰는데 역주행 레버리지도",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TbTZkdUJnNjYyejdrdlFkVjVDci1PX01uV0VMUE9rY1dKc2YxOUJQcnlqT1p4c2VQUnZsTk44YmhWampxVHo2YWY3aFppeUJRNEJkbElqVGVITUlMOEJXalpsMmVsbTlrcnJ3bG1vYXQ?oc=5",
+      "source": "연합인포맥스",
+      "date": "Fri, 29 May 2026 07:00:00 GMT"
     },
     {
       "title": "삼성전자·SK하이닉스 레버리지 ETF로 한미반도체·DB하이텍 주가 폭락?",
@@ -71,28 +77,22 @@
       "date": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "[표] 삼성자산운용 KODEX 월배당 ETF 11월 분배금 내역",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwYmhYQVo2V1F5MVp5UUUtaFNFdUJZQms5cWhSeDlNS3hqMld6ZTMzYlVzTU1oLVRfd1B1M3BWR3RmRlF0RXNyUDZJMEo3UHVUUjNJXzhvMjdhN2lGODI0?oc=5",
-      "source": "스마트투데이",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "[ETF] 하락장에 레버리지·파킹형 양손에 쥔 개미…\"외인은 韓 덜고 美 반도체 매수\"",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoZnZ6M2wzSzg2WmRQeEMzMGQ1ekF6OXpMVmFJem11QmR4b1RLR2IyYUwtUVlUZ01DNHRBdGJkSFYtQTJtR2Zla1Z3RERvdFpOVEREcGp6UVJ0a2N1WXhxY3NobGdTVGlSblNpYw?oc=5",
-      "source": "메디컬투데이",
-      "date": "Mon, 07 Dec 2026 23:45:06 GMT"
-    },
-    {
       "title": "\"롤러코스피 무서워\"…반도체 반등에도 개인은 안정형 ETF로",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZDdaa2J0ZUJwQjdLbVRwNnhVeHNwczh6dnVNZ3BBdHFCQm53WWFReEhDeG9yVl9SVy1ZcmNrQmNDSjhnOU8wdEtnTmc0bjJXSEhwZ3o4bkJ6NGvSAWBBVV95cUxQU3JXQzB3NTIwWDJpV2NBRVhHXzlMYnVldGQ4VjdBUU5XU3VPWWFWR2pfcXNxSDFjbmdDaUI4X0ViOTlQbGRZd1hiX3BLLTNIX1FYZllZT2Y1dEg3WkNmeEQ?oc=5",
       "source": "연합뉴스",
       "date": "Mon, 07 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcVJ2OHRfWGRoVmo0WFNkT1o5bFpzQWZmODRzVmJCaTJpWU42ZnlfMHVzRkl1NjgtcEpuUnBJRkdlOE96UEFKajV6a2lTem1VZUp6OW5uTGtsWUxq?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+      "title": "반도체 소부장 ETF 32% 급등... 코스닥 액티브도 반등 [주간 ETF]",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUi1KNi1UUFR0LXRMSGU3cFNySGVoRXluLU1XSmg4YUhrSEo5X28tMHFWWXZtZmRfMlRxdF9aOFZkMmQ5azBKNkowaG1sZGo5U0lWXzhrTUFsVmtkZF9ybG9VMHk?oc=5",
+      "source": "매일일보",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "[단독] \"결국 삼전·하닉\"…KODEX AI 반도체 ETF 대수술 나선다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSkFsZzBSbTJ5N0hiRUxfWlBwMnFIczJZU01TRHF4RjJxSWlCSS1uRTZJY1FnUUVpMVc1aXVEeEM4dXVyT250enRLQWNnMmRMVmxudmgwOFZ6QQ?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 07 May 2026 07:00:00 GMT"
     }
   ]
 }
