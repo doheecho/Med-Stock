@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-26T02:13:36+00:00",
+  "updated_at": "2026-12-27T01:23:39+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
   "items": [
     {
-      "title": "꼴찌에서 1위로...미 반도체 레버리지 ETF 33% 반등 [주간 ETF]",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9odVJzejVYeXRIWlE2clJZYXhiSmhfV3l2bmtuLWwyR3JwcTd3dVRPU0llbkFKenM2WXJTV0J3TjllVEY1MVdXUjdiQm1DSUhLcG8xbHpKYkNST3I0d0ZmY0RWU3Q?oc=5",
-      "source": "매일일보",
-      "date": "Sun, 20 Dec 2026 23:31:11 GMT"
-    },
-    {
       "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbjBsc0czY2FyR1dweFZibnRLRXZOMTlxVWNEQ0VmdEFlUjRRRUtKcnhhODljZ216X2s4ak9lZ1daZ1M5V3IzajNwc2xKV3pOZFVsX2laNzVDZw?oc=5",
       "source": "한국경제",
       "date": "Tue, 22 Dec 2026 09:35:05 GMT"
+    },
+    {
+      "title": "꼴찌에서 1위로...미 반도체 레버리지 ETF 33% 반등 [주간 ETF]",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9odVJzejVYeXRIWlE2clJZYXhiSmhfV3l2bmtuLWwyR3JwcTd3dVRPU0llbkFKenM2WXJTV0J3TjllVEY1MVdXUjdiQm1DSUhLcG8xbHpKYkNST3I0d0ZmY0RWU3Q?oc=5",
+      "source": "매일일보",
+      "date": "Sun, 20 Dec 2026 23:31:11 GMT"
     },
     {
       "title": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
@@ -59,12 +59,6 @@
       "date": "Mon, 11 May 2026 07:00:00 GMT"
     },
     {
-      "title": "같은 반도체 ETF인데 수익률 '극과 극'…삼전 뛰는데 역주행 레버리지도",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TbTZkdUJnNjYyejdrdlFkVjVDci1PX01uV0VMUE9rY1dKc2YxOUJQcnlqT1p4c2VQUnZsTk44YmhWampxVHo2YWY3aFppeUJRNEJkbElqVGVITUlMOEJXalpsMmVsbTlrcnJ3bG1vYXQ?oc=5",
-      "source": "연합인포맥스",
-      "date": "Fri, 29 May 2026 07:00:00 GMT"
-    },
-    {
       "title": "삼성전자·SK하이닉스 레버리지 ETF로 한미반도체·DB하이텍 주가 폭락?",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yREFRZS1xRGJZUVh0bjlPWTNpVlN3V3UzYmZIUG93dkRWNUhxZDRRYWd6SldMWWIyU0ZnRFZZNlR2dGUydXNONkhrdHRPMXBNaTBZUzRnV2dySEE4YzFhUmtmVFBOdDQxTVBpNy1JTzRFQdIBdkFVX3lxTE55Y0JJUXAzZG93ME01aUliZlUxQ2RxWlNmTEVsX2VuMy04ZWdJb1o3RzdadEgwbTJlc2gwN3RFUWtSYzJ5WDhUMGVuempNdnVDSjAxWXdMSjFQMEhicmxlNkVlX0pvckgtdlZ4UllkSDBRYkJWa0E?oc=5",
       "source": "시사저널e",
@@ -81,6 +75,12 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZDdaa2J0ZUJwQjdLbVRwNnhVeHNwczh6dnVNZ3BBdHFCQm53WWFReEhDeG9yVl9SVy1ZcmNrQmNDSjhnOU8wdEtnTmc0bjJXSEhwZ3o4bkJ6NGvSAWBBVV95cUxQU3JXQzB3NTIwWDJpV2NBRVhHXzlMYnVldGQ4VjdBUU5XU3VPWWFWR2pfcXNxSDFjbmdDaUI4X0ViOTlQbGRZd1hiX3BLLTNIX1FYZllZT2Y1dEg3WkNmeEQ?oc=5",
       "source": "연합뉴스",
       "date": "Mon, 07 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcVJ2OHRfWGRoVmo0WFNkT1o5bFpzQWZmODRzVmJCaTJpWU42ZnlfMHVzRkl1NjgtcEpuUnBJRkdlOE96UEFKajV6a2lTem1VZUp6OW5uTGtsWUxq?oc=5",
+      "source": "뉴스핌",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "반도체 소부장 ETF 32% 급등... 코스닥 액티브도 반등 [주간 ETF]",
