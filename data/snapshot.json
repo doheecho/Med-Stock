@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T14:07:04+00:00",
-  "as_of": "2026-12-28",
+  "updated_at": "2026-12-28T18:05:46+00:00",
+  "as_of": "2026-12-29",
   "basis": "close",
   "total_cost": 130265210.28,
-  "total_value_close": 174773521.71,
-  "total_pl_close": 44508311.43,
+  "total_value_close": 174773339.41,
+  "total_pl_close": 44508129.13,
   "total_pl_pct_close": 34.17,
   "positions": [
     {
@@ -119,16 +119,16 @@
           "quantity": 9.0,
           "buy_date": null,
           "cost_basis": 2456.28,
-          "eval_value_close": 6841.71,
-          "pl_close": 4385.43,
-          "pl_pct_close": 178.54
+          "eval_value_close": 6659.41,
+          "pl_close": 4203.13,
+          "pl_pct_close": 171.12
         }
       ],
-      "last_close": 760.19,
+      "last_close": 739.935,
       "cost_basis": 2456.28,
-      "eval_value_close": 6841.71,
-      "pl_close": 4385.43,
-      "pl_pct_close": 178.54,
+      "eval_value_close": 6659.41,
+      "pl_close": 4203.13,
+      "pl_pct_close": 171.12,
       "target_avg": 1287.3696,
       "target_high": 3000.0,
       "target_low": 361.0,
