@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-28T18:04:30+00:00",
+  "updated_at": "2026-12-29T04:12:20+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/005930/total",
-  "target_avg": 460000.0,
-  "target_high": 529000,
+  "target_avg": 456190.0,
+  "target_high": 524618,
   "target_low": 370000,
   "approx_band": false,
   "opinion": "매수",
   "opinion_score": 4.0,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-28",
   "analyst_targets": [
     {
       "firm": "야후 상단",
@@ -18,8 +18,8 @@
     },
     {
       "firm": "컨센서스 평균",
-      "target": 460000,
-      "date": "2026-12-24",
+      "target": 456190,
+      "date": "2026-12-28",
       "url": "https://finance.naver.com/item/coinfo.naver?code=005930"
     },
     {
@@ -41,7 +41,98 @@
       "src": "yahoo"
     }
   ],
-  "consensus_rows": [],
+  "consensus_rows": [
+    {
+      "firm": "iM",
+      "date": "2026-12-28",
+      "target": 290000,
+      "prev_target": 370000,
+      "chg": -21.62,
+      "opinion": "Buy",
+      "prev_opinion": "Buy"
+    },
+    {
+      "firm": "IBK투자",
+      "date": "2026-12-23",
+      "target": 350000,
+      "prev_target": 350000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
+    {
+      "firm": "한국투자",
+      "date": "2026-12-23",
+      "target": 440000,
+      "prev_target": 440000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
+    {
+      "firm": "다올투자",
+      "date": "2026-12-22",
+      "target": 300000,
+      "prev_target": 300000,
+      "chg": 0.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
+      "firm": "유안타",
+      "date": "2026-12-21",
+      "target": 690000,
+      "prev_target": 690000,
+      "chg": 0.0,
+      "opinion": "Buy",
+      "prev_opinion": "Buy"
+    },
+    {
+      "firm": "하나",
+      "date": "2026-12-17",
+      "target": 400000,
+      "prev_target": 400000,
+      "chg": 0.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
+      "firm": "DS투자",
+      "date": "2026-12-17",
+      "target": 530000,
+      "prev_target": 530000,
+      "chg": 0.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
+      "firm": "키움",
+      "date": "2026-12-14",
+      "target": 270000,
+      "prev_target": 290000,
+      "chg": -6.9,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
+      "firm": "삼성",
+      "date": "2026-12-09",
+      "target": 360000,
+      "prev_target": 400000,
+      "chg": -10.0,
+      "opinion": "BUY",
+      "prev_opinion": "BUY"
+    },
+    {
+      "firm": "미래에셋",
+      "date": "2026-12-02",
+      "target": 400000,
+      "prev_target": 400000,
+      "chg": 0.0,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    }
+  ],
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX"
