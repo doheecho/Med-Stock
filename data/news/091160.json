@@ -1,15 +1,9 @@
 {
-  "updated_at": "2026-12-30T02:38:05+00:00",
+  "updated_at": "2026-12-30T12:44:49+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
   "items": [
-    {
-      "title": "하루만 돈 맡겨도 이자 쌓인다…한 달 새 5.5조 몰린 '이곳'",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTFE3cWxVX01uUUJza3BUWUZwSHcxRlNUNU1JTHFxWVhNSzNNYnNTd01HUUVCZVhIbno2bmJFUWdzdkQxYzdkYkV2N3M0SmlPZUdnQmJ3TGZxdw?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 29 Dec 2026 08:33:32 GMT"
-    },
     {
       "title": "방산·로봇 ETF 두 자릿수 상승...반도체와 희비 갈렸다 [주간 ETF]",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VQUk3WUZ3cDdkR0U3ZTEtb3d5NE9OTDJFZ0ZSdmNHendfR1A0QW5tamZhYnk0M3BhUENqTEJhLXRVSXVlM2JoQWs1bGRaWDNpSm1VYmN0c2d6c3ZVblc2bkNEMTQ?oc=5",
@@ -17,10 +11,22 @@
       "date": "Sun, 27 Dec 2026 23:27:03 GMT"
     },
     {
+      "title": "하루만 돈 맡겨도 이자 쌓인다…한 달 새 5.5조 몰린 '이곳'",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTFE3cWxVX01uUUJza3BUWUZwSHcxRlNUNU1JTHFxWVhNSzNNYnNTd01HUUVCZVhIbno2bmJFUWdzdkQxYzdkYkV2N3M0SmlPZUdnQmJ3TGZxdw?oc=5",
+      "source": "한국경제",
+      "date": "Tue, 29 Dec 2026 08:33:32 GMT"
+    },
+    {
       "title": "씽크풀 : 사모펀드, 코스피 시장에서 한미반도체 127.15억원 순매수",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZXhGUUd5bXNUN0czNVlfZUh1a3AtTEVlVnJJVTBCZGQzY1dPbFVZcE42VW1zVTlDOElrOU1CakVJV0ZiTUg4NDlud2EtT1BfX2Y3UC1YX2thZHEyeHM4Zkt2eE5iNldB?oc=5",
       "source": "ThinkPool",
       "date": "Tue, 29 Dec 2026 18:13:57 GMT"
+    },
+    {
+      "title": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Hc25Ea2Nrd0cyTkRRT0JCZWJCdlYzdUttdHRFcDNKeG9yOHFlSURmVG40ZnVIUC1FejZkSVExVmxITFhhSTRHMHR2eG5nRlRybDBGRUZpM1Nxc2lKM29nRDI1Y2lZNGtUT1E?oc=5",
+      "source": "비즈워치",
+      "date": "Sat, 19 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "'하락 예감?' 코스피·반도체 추종 ETF서 한주간 뭉칫돈 이탈",
@@ -35,16 +41,22 @@
       "date": "Mon, 11 May 2026 07:00:00 GMT"
     },
     {
+      "title": "삼성전자·SK하이닉스 담고 월배당까지…삼성운용, ‘KODEX 반도체타겟위클리커버드콜’ 출시",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DeWtXMHphdnVQcTRoQy1ZQ0lGckZiaTYwQXNjY3RzNmJkYnpma2Y0OTd1Zmxlb245QjZ0QkQ3Zko4dzZPMEZCTF83OVlqRGktdlFGM0I1VUpDTFRsRUpOMUhGNmJQR2xHUFk4Sy1NTnhYUQ?oc=5",
+      "source": "인더스트리뉴스",
+      "date": "Mon, 11 May 2026 07:00:00 GMT"
+    },
+    {
       "title": "[월간 ETF] 9月, ‘KODEX 반도체레버리지’ 수익률 톱 41.73%...반도체 ETF 상위권 장악",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jRWQ1OGFoNFpuNFBMQVdsZFVYSUw3QU96UXhOdS1FWERFUnlxcjMxYld3U0VEaC1TVUhYSGxDSUZmRnUwbG1XSDJtQmVTenpib3hMaA?oc=5",
       "source": "더밸류뉴스",
       "date": "Thu, 01 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "삼성전자·SK하이닉스 담고 월배당까지…삼성운용, ‘KODEX 반도체타겟위클리커버드콜’ 출시",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DeWtXMHphdnVQcTRoQy1ZQ0lGckZiaTYwQXNjY3RzNmJkYnpma2Y0OTd1Zmxlb245QjZ0QkQ3Zko4dzZPMEZCTF83OVlqRGktdlFGM0I1VUpDTFRsRUpOMUhGNmJQR2xHUFk4Sy1NTnhYUQ?oc=5",
-      "source": "인더스트리뉴스",
-      "date": "Mon, 11 May 2026 07:00:00 GMT"
+      "title": "같은 반도체 ETF인데 수익률 '극과 극'…삼전 뛰는데 역주행 레버리지도",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TbTZkdUJnNjYyejdrdlFkVjVDci1PX01uV0VMUE9rY1dKc2YxOUJQcnlqT1p4c2VQUnZsTk44YmhWampxVHo2YWY3aFppeUJRNEJkbElqVGVITUlMOEJXalpsMmVsbTlrcnJ3bG1vYXQ?oc=5",
+      "source": "연합인포맥스",
+      "date": "Fri, 29 May 2026 07:00:00 GMT"
     },
     {
       "title": "[적중! 대박 예감] 'KODEX반도체 하나에어로' 내일장 예감 좋은 대박 종목?",
@@ -57,12 +69,6 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZHB4T3NJR09iN0UxaC01Wld0WkFRVk54VXRpbnljbk9XdUZ6dFRLZ0ZCYkU5bXNwcjhVZVl4WXRlb1o5UHgzclZvcTh5bEVsQlROYkxYTXlJZTlM?oc=5",
       "source": "뉴스핌",
       "date": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "삼성전자·SK하이닉스 레버리지 ETF로 한미반도체·DB하이텍 주가 폭락?",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yREFRZS1xRGJZUVh0bjlPWTNpVlN3V3UzYmZIUG93dkRWNUhxZDRRYWd6SldMWWIyU0ZnRFZZNlR2dGUydXNONkhrdHRPMXBNaTBZUzRnV2dySEE4YzFhUmtmVFBOdDQxTVBpNy1JTzRFQdIBdkFVX3lxTE55Y0JJUXAzZG93ME01aUliZlUxQ2RxWlNmTEVsX2VuMy04ZWdJb1o3RzdadEgwbTJlc2gwN3RFUWtSYzJ5WDhUMGVuempNdnVDSjAxWXdMSjFQMEhicmxlNkVlX0pvckgtdlZ4UllkSDBRYkJWa0E?oc=5",
-      "source": "시사저널e",
-      "date": "Wed, 20 May 2026 07:00:00 GMT"
     },
     {
       "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
@@ -87,12 +93,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FZTdGOEZCT0JPdFIwRy1CVXQzcDVSU0hnWFFveXJSSkFvUFFmZmp6YmlwTy1IVGwyekc4UHBnTmZxdF9hQlJZd3B2QmlEc0hFZWhKTw?oc=5",
       "source": "더밸류뉴스",
       "date": "Mon, 11 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcVJ2OHRfWGRoVmo0WFNkT1o5bFpzQWZmODRzVmJCaTJpWU42ZnlfMHVzRkl1NjgtcEpuUnBJRkdlOE96UEFKajV6a2lTem1VZUp6OW5uTGtsWUxq?oc=5",
-      "source": "뉴스핌",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
     }
   ]
 }

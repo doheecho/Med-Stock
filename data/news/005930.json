@@ -1,39 +1,9 @@
 {
-  "updated_at": "2026-12-30T02:38:01+00:00",
+  "updated_at": "2026-12-30T12:44:45+00:00",
   "ticker": "005930",
   "name": "삼성전자",
   "market": "KRX",
   "items": [
-    {
-      "title": "삼성전자, 첫 업무용 AI에이전트 '스피카' 도입",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ieEFJbEEyOTNHUy02TnFoVXQzNlY4cmZqWlVJT1dHUUpmMHZFTENGcklqRkc1LW5GMVFVb1A3eExyZWNpd0haR0xZemdpanQ4bzdBaUItc0FUazF5UDVLMnhBY21IOHhVcU43ODJ3NkM?oc=5",
-      "source": "연합인포맥스",
-      "date": "Tue, 29 Dec 2026 09:17:16 GMT"
-    },
-    {
-      "title": "삼성전자 첫 업무용 AI에이전트 '스피카' 도입…AI전환 박차",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTaEszVW5HRml2TXVlY3d5VDY0dHZ6aFVpQmtwOV9sazNfaG0xSHhUdTNPNVN6V2MzTy0wMzNQZkJueS0tajVUVGN5Zm9XQUgwaURONVBEWkZUVW_SAWBBVV95cUxQWm1lYzgwU253WW51RWVSbW9xRGgwelpzUEJzYS1OaDg3VGRPX29DcXVhWVhNV1Z4Y0dBMkR3MklONzRkeFNGNy1OX2t1U1UtTnhWVnNlZ0duRkMzN1BneDc?oc=5",
-      "source": "연합뉴스",
-      "date": "Tue, 29 Dec 2026 08:03:30 GMT"
-    },
-    {
-      "title": "“일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스피카’ 도입",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSllLYmVTTFhtdnNXaWgxMzc5c2VfOVB1Q0RzYUZlaVhWMGlNazdETlZvVklRYXhPcTdNWVpPQ3IzMzYteWlER244SU0zUllEczBkSk56S2NFRHlPUTEtZ1NSTW9fSi1kcnlhSVB2NnlUVTUzd01DOU9QcTJFZEkzeVl30gGWAUFVX3lxTE9jOTVlQWsyTnAzVjRvTUlSUWRiU21JeFh4aW9vYlJNZGQ4Mk1kdDdPVVhnZmo5WXNzblFLWHNFVjdCMVN5OFR4R3pqeno4ZHFPTWw1c08ta0xEaEZ2cW5NeEM1Mm5hRk0xMHZwQ09SYU01bWI0WFFheGl5RmZ2b19xQzIwVDNOMTlvenZEenktVUpHcFJidw?oc=5",
-      "source": "Chosunbiz",
-      "date": "Tue, 29 Dec 2026 09:26:00 GMT"
-    },
-    {
-      "title": "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcDFqR2FhNElCcDB5UEI2T3pLZjR6eU1ZNURneEoyRUxUSHEwZk1KTlJ4WXJNVzdGUkZNa2RJZEVsaUgyUU1WZjRMWXNoZjAxRFdWdm5sNXZ4LTd2OGNiWmVEcnZoQQ?oc=5",
-      "source": "디일렉",
-      "date": "Tue, 29 Dec 2026 04:10:03 GMT"
-    },
-    {
-      "title": "“삼성전자 분기 영업익 100조원 상상도 못해”…올해도 비망록 낸 신영증권",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NXzdGLVl0RUNEZThWZzQtVWY1Q3p0bTBhV1dfV1l4WkFvS01XZEtCMTEtamNuM043cHE2VmRuUzVCd01xc3ljbHJVNTdrTXd3M3dXNklubzN5dw?oc=5",
-      "source": "한국경제",
-      "date": "Wed, 30 Dec 2026 02:23:55 GMT"
-    },
     {
       "title": "\"삼성전자가 이럴 줄 상상도 못 했다\"…증권가 '이례적 고백' [분석+]",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11RWxZZnAtWGVUYkJKMHBNYXY5LTZwVEpuRDZBa1dBd3R1Y0tPR29uYzlYTkxtekJ5ZjY3NXFGT0VpWlNuZUNmaFBEZUJOWTdlTW8tckhQSEk2dw?oc=5",
@@ -41,10 +11,22 @@
       "date": "Wed, 30 Dec 2026 02:18:27 GMT"
     },
     {
-      "title": "삼성전자, 내달 4일 '오디세이 게이밍 모니터' 신제품 공개",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XVDFUeFBwWkR3Ti1rRTlXNThPNDU3NlJERW5NVmNfaFk3ZDIyMUJ4RV9HVWFvdkFsWGlwNFVYWGFkLTNCaV9OWDlMLUxEMGd4VTQtNW9JcDBuWlHSAWBBVV95cUxPTXQ0cU81NlhfZlhkemNZbFNubVJ4TlVlT3NZOUtPUEloUDJHUUVtWE9yS2VvMjRSUnpCWUNXalZ4LVc5ckVyc3dCYlNKZHUtX1BmVF95ZGYtRzBUSS1mRGo?oc=5",
+      "title": "[투자노트] 배당락 맞은 증시… 반도체株 변수, 메모리 고점론·삼성전자 주주환원",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSWlXeUZWOXZ3R1NVNGNfQ2tOdVZKVGVNNnVjMkFlVmp1MDZTWndQRUI1a1J5VFpxLXlMS1BnMjQ0NEV3Q1dDb3pxdkhINXJVXy1BTnVEX0d5Vzd2ZTQ5UDdkeHM5ZkpfY2JCakloT0NkTjMtSVJrZk9ZMFNEaF9NTWNfYzdFVFpK0gGcAUFVX3lxTE5QRG1iS0xUM28tc2FtVFN1TllsV1lGZnVnaF9aWGFoRXd1VjNmYzd5ZUVYNnpPTmtVR2UwTTJTc3pMaDdXTG5kLVRWSmZsV1RFNnVHamFHRmJVYkxaWnd0WEI3ZE4yNzdMQ1Z6b1E0X1NoR2xOMER3VHRxVjlsV0h1VUtnbFk5RllmU2VLOXFBZUFaSktjN2dzRURWSg?oc=5",
+      "source": "Chosunbiz",
+      "date": "Mon, 28 Dec 2026 23:41:00 GMT"
+    },
+    {
+      "title": "올해 증시 뒤흔들었던 삼전닉스, 최고치 대비 50∼60%대 '뚝'(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MWUxtbUM1aVpUYzRmbnBJLVEzZ0ZyM0ZZWVZLWVJPYzYtQ0p0Y2sxeVdxMTY1a1M5R0xOa1lCRG13enZDZnV0TUZfem9LV0J2Z1J1VVdTT1p6LWvSAWBBVV95cUxQazdkOGNCOUl1T1Y5Z0xIZ2lDUFN4cXhlQVZrS3BZSVZOc3BLSml2alcxRkhsaC1NUl90R1p2OUFRMVhnLU9ZczByVllCMy1UVnkzTGlxMF9NeV94R1hsUXA?oc=5",
       "source": "연합뉴스",
-      "date": "Tue, 29 Dec 2026 23:39:25 GMT"
+      "date": "Wed, 30 Dec 2026 07:43:43 GMT"
+    },
+    {
+      "title": "삼성전자, CES 2027서 차세대 ‘오디세이 게이밍 모니터’ 신제품 공개 – 삼성전자 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQVm5la0ItamdnOHlETGdSNVM3dXp2ZVhKaHI0azBWTzFSNEFROTI2Z0ZKTXEtWk9XOXp6UGYzeGlyVkxkVFFmUmtoSkJPc0o0eE92SmdKbFgwbVFQcWFLY0RXWW1aZkUzMUxOTHhzcVZTaFNKV2QtWUJoVjFtanZzdDJpMVBzYkpGOUh5X3BoR1R2RVVxLW8weHJyWDhieEt3ZUNhaThkak1OU0JXc3RLNDFCWlBFd2Q5RFBUN1Q3Q1BpNzZPaWhXdWZIaC1xakdWVDdGQjdZR0g3c1dNajRRdUo0dWtMLXktNGR5YmlXZlVkdzVLaHQ4LW5HS1RvN2dxOVB5NVN6M0FkX0wyMjdJdmJyczI3cWFhaDV1djJVbTRKMUZFY2NzZ1hkU0hJYTFIc3hQMTB3ektOdGJXSXVBbzRFYS0?oc=5",
+      "source": "samsung.com",
+      "date": "Tue, 29 Dec 2026 23:00:00 GMT"
     },
     {
       "title": "삼성전자, CES서 '오디세이 게이밍 모니터' 신제품 6종 공개",
@@ -53,46 +35,64 @@
       "date": "Wed, 30 Dec 2026 00:12:28 GMT"
     },
     {
-      "title": "장르 따라 화면 모드 바꾼다…삼성전자, CES 2027서 ‘오디세이’ 신제품 6종 공개",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oYTNHdjBIcGFXdGlMTnVnUXRMUDJDTGo3aE05Tko3b3VvR2ZkcVU4dFdnYnV2eTV6ZzFWVGpRaHA0UHVKNC1PMDBha1F5QWR3bXNVZ0hSeFJVeTQ?oc=5",
-      "source": "에너지경제신문",
-      "date": "Wed, 30 Dec 2026 01:49:24 GMT"
+      "title": "삼성전자, CES 2027서 ‘오디세이 게이밍 모니터’ 공개",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50dVBRbS1oekoyb1dXdjVZOWZ4RDBfbmFjZlFLUE91eTc0OHpycC1xMXZTdjc5bHdCeVJRMkJKR1ZtX1dqSFlZcVJXXzNEZWktbkE?oc=5",
+      "source": "경인일보",
+      "date": "Wed, 30 Dec 2026 11:27:23 GMT"
     },
     {
-      "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yZGFNZEF3VWNMdHExaEo0TWxfZTVUbDdFZFM0Z3RwOTVCd1R0WGNEOV9BeGd1M1FSQ003MWR5a2cyMVZDdnBQd0lDNnZyZV9nbkE?oc=5",
-      "source": "매일경제 마켓",
-      "date": "Wed, 30 Dec 2026 00:02:21 GMT"
+      "title": "애플, 삼성전자 모바일 D램 가격 30% 인상 합의…개장전 '약보합'",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WOU1qb3N4bVh0SW5hbkdXb25TYlB0di1NUEdZbHNWUUZYREY2UVBKUldZNHFNenRMM193dDBYUnFrcmg0UXN1Z3dzWWdBUnlOYXZBQWFfaGlsWlZGR0dsQzhWNzlGYV9HVnM4VUQwTjk0d1U?oc=5",
+      "source": "마켓인",
+      "date": "Wed, 30 Dec 2026 11:26:47 GMT"
     },
     {
-      "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PTXBXdHZCSmJPNVMxLVhpZ3NIdmR5R0Vud3NPTFFKbkxUN05UMUtxZU04cEcyckVpcnVnWnFTdU54ZWRBOVpVa2ktdE5hZw?oc=5",
-      "source": "전자신문",
-      "date": "Tue, 29 Dec 2026 08:00:00 GMT"
+      "title": "삼성SDI, 스텔란티스 합작 종료...美 공장 ESS 확대",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16a19UNDFROTZlRHctcnIxN1ZjUjJiT0MtZktzOVpqLTgyUTkycjc5Ty1NSUtWWnJZc01kY2RrT3BmR1BaSmpoa3NaT2RkR3c2ZVktTkJ0bkhLYWc4aEtfRzBOd0dIdw?oc=5",
+      "source": "디일렉",
+      "date": "Wed, 30 Dec 2026 11:05:58 GMT"
     },
     {
-      "title": "삼성전자 -2.5%인데 코스피 -1.34%…폐장일 이긴 쪽은 따로",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnNRbXhFeW5KTW1aN1I1N1JmcHBHbU5memF1NWNCcV8xLTVjRnRZS2ktTjhxbElmaEp0bHpHUi1fOXZvRHBkQXMzbm9tZmdUZkUxQ1dSdmJuQ0lJLUUyZHJSWV93cmR3Ykc0SWFadEF0R1lhVDlNQ2YtWVZKSXFkbnFxWE9iTU1keFpoMk9IZw?oc=5",
-      "source": "네이버 프리미엄콘텐츠",
-      "date": "Wed, 30 Dec 2026 01:25:00 GMT"
+      "title": "\"삼성전자 급락하자 6억어치 사더니\"...자사주 올해만 144억원어치 불어난 '갤럭시맨'",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OVExEU09lZVNjSmp2a0Izbno2dWhnLVFUdUN5OHdyb0JfNmdxendpWTJTSmFKbnJCczRnMUl1MXF6OVNBY3RpVmsxRmRkZGpUbjFjZURyY3Nydw?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "Wed, 30 Dec 2026 02:14:49 GMT"
     },
     {
-      "title": "삼성전자, 1월부터 '2027 세일 페스타'...스마트폰 포함",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvQ3drenRqWm1ob0VXWTlGU0NVMUVGR1dlYUROd1dYa21ITHVrNi1iMHdtU0Fpd1hzUHY5dTkyY3pMcTJZeGNTRFNkaUtqcWZjUGtmOG9n?oc=5",
-      "source": "지디넷코리아",
-      "date": "Sun, 27 Dec 2026 23:36:07 GMT"
+      "title": "노태문 삼성전자 대표, 올해 삼성전자 주식 144억원어치 취득… 전문경영인 1위",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWtXTUpQeEdBXzl0UTk3YTN5MHRqRmlXdDUxaU1panZkeWxqeUlCeVlsYVZzTXhULTNDRkZUSnRsVGJQNkhiMXFxd1E1NlBTYl9VV3VuMUxjNml6a3VDZks0VWo0bGs0eER6VS1rNGc3SU5Jd290bjgwZjM1MmkzcHlmSjlpQzFyVlhGRmM0Yw?oc=5",
+      "source": "조선일보",
+      "date": "Wed, 30 Dec 2026 05:15:08 GMT"
     },
     {
-      "title": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EUDlQZVROSUFJSXBjalJrNHNEYlh0S2JPZktQZlYyYTJWVG9VWjc2cEpPR1JaVkxxeW9hd1F2ZV9NSmh3UElkeEFTQms2Y1ZNUW5GSS10WTM2RTjSAWBBVV95cUxOVFNrRDJoSktJTjM5Y0NaOHR1QUYtU21pNVpwVjFlY200alR4VlZBMnRfd01ZbjFhcmNpajhkZW93RHNUcEdkdGRuNTFhcW1xSUlXNjZoTk92NE5EOXdlV2w?oc=5",
+      "title": "삼성 노태문·SK 곽노정…경영인 자사주 1·2위",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wM0pQNTZyZm9oRk5qOVlrcDNEZlk4UVBtQUtQYk1KM2FZVkZ6Rjl3dGE1R0FtTkhiaGlfRDlMdFA5VWloOXVEbVhQM1IzMkQtcWVKTV9uOFJLU3FWSXg0eXNZRUFsbEk?oc=5",
+      "source": "연합뉴스TV",
+      "date": "Wed, 30 Dec 2026 12:25:00 GMT"
+    },
+    {
+      "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nV0lVaDRYOF90eFlPVlY0NkhwakpqVjVXbWNwbURkU0o5MlZ1OEVmQVA2VE9tM1RJb3Y5WjJTd2NiQndvRHptNVBkckpGcm80a3JCRWZZWG5sRm_SAWBBVV95cUxQODlaV1VwNnY3b0dVQ0dZUDFncVRvcjZaLV9iVEVXdDlJM2FRZ3hKeUNaNkdyVUI0QjlDT3ZpY3M4X09ZU09uenlWdnVaQkVMSml2cHdjMnUzT2tKdjlodUE?oc=5",
       "source": "연합뉴스",
-      "date": "Sun, 27 Dec 2026 23:39:54 GMT"
+      "date": "Tue, 29 Dec 2026 06:52:09 GMT"
     },
     {
-      "title": "에스텍시스템, 삼성전자·MB뱅크와 베트남 스마트폰 할부 서비스 확대",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MM0VvVVJtSHZzY3I1N1o4bDlPUnc0Z08ya0hFWDF4aTdLd29BQ1NVU0NseWlLbWE1bHFLZW5WUWV2eklSLXJERFlReF81NS15NGfSAVNBVV95cUxQVFFkdDdDb2dpbnhQaGRJeWptd3gwYW1sWldqSEVvNkRBRDhoYUhaZFo0XzhYVVlfUTN2bHlXRy14ejRkclFybUI0dHE4cXdBLVE0bw?oc=5",
-      "source": "서울경제",
-      "date": "Tue, 29 Dec 2026 07:45:30 GMT"
+      "title": "삼성전자, 美 텍사스에서 TSMC와 ‘반도체 대전’ 벌인다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iQ3cyeTI3eHI2NlZEYTZsdFUwQVIzVTl6c3BlRW5oZHI3UGsxR3NFTFNZc29ubE1rLUhnSTdmUVN5UTY1SUZKdVZ5bVNkWHFfN1I0MlV3R2xsT21qSmhVcjNKR24?oc=5",
+      "source": "주간동아",
+      "date": "Tue, 29 Dec 2026 08:09:14 GMT"
+    },
+    {
+      "title": "\"3000만원 있다면 절반은 삼성전자, 나머지는 TSMC·엔비디아\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mS0FxN0pJSG5SR1JZam1HWTM5M2tGal93OWV1a3dtOGtjemFISmhja2tlb0ltUDEtZnJhNExjcFVodTU1MFNPMGctZTQ3SzV0LU1PVnVnZDRLUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "Mon, 28 Dec 2026 15:02:20 GMT"
+    },
+    {
+      "title": "삼성전자, GaN 생산장비 DB하이텍에 매각 검토",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NNVp5NDljTTFHMGhsa1dUZm0yZkt5OXhRMjJXMWxhSTdjRlV2RFhnSHRHRHBtMGtfdEZIcm96ZTJZNFliN2NGX2NhNlotV3FRTFE1U0RocUNOQTJ6dGNtaEFsekFTdw?oc=5",
+      "source": "디일렉",
+      "date": "Wed, 30 Dec 2026 07:55:39 GMT"
     }
   ]
 }

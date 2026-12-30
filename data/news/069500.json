@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:38:04+00:00",
+  "updated_at": "2026-12-30T12:44:48+00:00",
   "ticker": "069500",
   "name": "KODEX 200",
   "market": "KRX",
@@ -9,12 +9,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xU0xvR2dqeFJDTl9wb0Fjc1V3X3BPa1NaY214NEdaR1JPOUxRQ0M5YmJ3NTZMVjRyU2RDTHZQaFkxc21TM0pVLWY0RFV3dllDbGJUWjB4aFNKY2vSAWBBVV95cUxPcjV0bzkxSnlCRGpZZFNzZXJhVmk2T3pWTlZPT3JZanR5Zlk2c1Z1WlM1bVVqeUlhYVd4Z0cxUWxfS2Z0TWRPblRsakpJQ0NnbGtHN2FGcUNRbGNSR1VHek4?oc=5",
       "source": "연합뉴스",
       "date": "Mon, 28 Dec 2026 00:42:49 GMT"
-    },
-    {
-      "title": "씽크풀 : 11일, 기관 거래소에서 HD현대일렉트릭(-4.13%), KODEX 200선물인버스2X(+11.65%) 등 순매수",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RcU9XQ1Q5VlQyUVVHZlU4YmU2OWlaR1YxVDNyYXNYMmhKZzVNMG9KQzE2MnZjb3dSTU1PMlMwS25BTkk5STFreG5vMk56Y3hwNVMyYUpoaUZPWVI4SlZVbjBUM01kcmRX?oc=5",
-      "source": "ThinkPool",
-      "date": "Tue, 29 Dec 2026 20:07:11 GMT"
     },
     {
       "title": "'KODEX 200커버드콜액티브' ETF, 12월 분배금 143원 지급",
@@ -41,16 +35,16 @@
       "date": "Mon, 28 Dec 2026 02:21:48 GMT"
     },
     {
+      "title": "씽크풀 : 11일, 기관 거래소에서 HD현대일렉트릭(-4.13%), KODEX 200선물인버스2X(+11.65%) 등 순매수",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DMXhNNUxEb1YwQXZ1ODB5QVhYeW05N1hLWDlRMm8wa3dsZlppMDFLazROVzZmV0pTdWxYR0g4a2lEOTJpR1dvbWpPUG5aRlRTU0docDh4THgwVUdXbmZjY2tlQ0VvMnhq?oc=5",
+      "source": "ThinkPool",
+      "date": "Tue, 29 Dec 2026 18:59:24 GMT"
+    },
+    {
       "title": "KODEX 200커버드콜액티브, 12월 분배율 2.44%",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85RTFmYUs5MG5mUDltQXp0RWJJdTBIN3dEbWdDdTZPajc4OFMzRjFBbTRXdGxmS3RVa0xib21tN0hwaUJIelJFMnhRbGo3enk4RXpuaXhGS0JBQ1VmZm5EQmh3eFpDUnpSdVRaSkZkVVo?oc=5",
       "source": "코리아리포트",
       "date": "Mon, 28 Dec 2026 00:55:30 GMT"
-    },
-    {
-      "title": "KODEX 200커버드콜액티브, 12월 분배금 143원…삼전·닉스 특별배당 반영",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbkVPbnkzUlBzLU1KUDkwVjFXLTk5TVVxQ0VuZEdNXzNaNm5hdDNTQzlLdV9QcmxZdlpoUWpaelVrZmtFQlZUYk5fdC1leVF1bUljWWVIaUlIUXN0QTNYNGw0R0NsUlpzOWFnaQ?oc=5",
-      "source": "뉴시안",
-      "date": "Mon, 28 Dec 2026 05:24:41 GMT"
     },
     {
       "title": "삼성운용, 'KODEX 200커버드콜액티브' 12월 분배금 143원 지급",
@@ -59,10 +53,22 @@
       "date": "Mon, 28 Dec 2026 01:32:46 GMT"
     },
     {
+      "title": "KODEX 200커버드콜액티브, 12월 분배금 143원…삼전·닉스 특별배당 반영",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbkVPbnkzUlBzLU1KUDkwVjFXLTk5TVVxQ0VuZEdNXzNaNm5hdDNTQzlLdV9QcmxZdlpoUWpaelVrZmtFQlZUYk5fdC1leVF1bUljWWVIaUlIUXN0QTNYNGw0R0NsUlpzOWFnaQ?oc=5",
+      "source": "뉴시안",
+      "date": "Mon, 28 Dec 2026 05:24:41 GMT"
+    },
+    {
       "title": "삼성운용, KODEX 200커버드콜액티브 12월 분배율 2.44% 기록",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kdmNSQy1qRkpxc0l5ZThtQlJWZU1VUElmR2NtYmloQlo3WjB0ZW1FbzBLam9mT3VuZFFwd2M4aEFrRWtiMXQtOVZlY0lJc0RxQXFDRXowQQ?oc=5",
       "source": "브릿지경제",
       "date": "Mon, 28 Dec 2026 00:33:00 GMT"
+    },
+    {
+      "title": "KODEX 200커버드콜액티브, 분배금 121원서 143원으로",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94UFQ0TzRMRHpjazRfVDdpcERfXzg3SXdBcG5vZHpfcnpPLWlwOFNPMS1VbnI5a0x5cmJmY1c3S3l5U0ZqODY1eksxUURFbTFOQXpUclhZYTF4aUdqS01admZWTdIBbEFVX3lxTE9hZm1RRnFrNGg4cEVyVEo1UHVkQ045Zl80eElkXzE2SWhxTERtZ0hXa0NGcm5CbTY0Q0M3X2M4YmhKQUN0WXBOS2RnQ2NEVFY5VTl1bjQ2aVlqNExNdkIzVDc2bHJhWFNqMmxHZQ?oc=5",
+      "source": "소셜밸류",
+      "date": "Mon, 28 Dec 2026 03:33:07 GMT"
     },
     {
       "title": "삼성운용, KODEX 200커버드콜액티브 ETF 삼전닉스 특별배당 반영해 분배금 지급",
@@ -87,12 +93,6 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiYjlJZ2ZkdW5YdjUtRXlNVURyQlVWbVV0cmJaZmQzWENWT2RhX1ZVcnR4U1dOdmY0Mk9jWndKVF9ZTm1LWnNyRmVLdWNUWWRvdUVKSEZWeUpUZ3Baekg0UkdKTUxfNy1fV1VF?oc=5",
       "source": "일간투데이",
       "date": "Mon, 28 Dec 2026 01:42:23 GMT"
-    },
-    {
-      "title": "KODEX 200커버드콜액티브, 분배금 121원서 143원으로",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94UFQ0TzRMRHpjazRfVDdpcERfXzg3SXdBcG5vZHpfcnpPLWlwOFNPMS1VbnI5a0x5cmJmY1c3S3l5U0ZqODY1eksxUURFbTFOQXpUclhZYTF4aUdqS01admZWTdIBbEFVX3lxTE9hZm1RRnFrNGg4cEVyVEo1UHVkQ045Zl80eElkXzE2SWhxTERtZ0hXa0NGcm5CbTY0Q0M3X2M4YmhKQUN0WXBOS2RnQ2NEVFY5VTl1bjQ2aVlqNExNdkIzVDc2bHJhWFNqMmxHZQ?oc=5",
-      "source": "소셜밸류",
-      "date": "Mon, 28 Dec 2026 03:33:07 GMT"
     }
   ]
 }
