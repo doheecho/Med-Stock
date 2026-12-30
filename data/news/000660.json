@@ -1,26 +1,14 @@
 {
-  "updated_at": "2026-12-29T15:55:45+00:00",
+  "updated_at": "2026-12-30T02:38:01+00:00",
   "ticker": "000660",
   "name": "SK하이닉스",
   "market": "KRX",
   "items": [
     {
-      "title": "SK하이닉스도 제쳤다…'킹산직' 만족도 1위 오른 회사",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0SXRRTlczLW9POHZsY2VjelRpaEFTZ2I1aHo5S2Zfckp1bk9xOGw1UGpGTTlLNWZISlVoLWU3ZXp4LWF4SFQxLWpMc3RYYWhRX29vSUFvLVprUQ?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 29 Dec 2026 01:58:12 GMT"
-    },
-    {
-      "title": "잡플래닛, 생산직 만족도 1위 기아…SK하이닉스 2위",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxRmtPQ2w4YUJUeWppZ01LMS1GRW5lUmZHZ0kwb2phN2tSQ0ZSb1BLMUkySm05M1EtcjFEMEY3TkVucU1WMV8zVHg0N1dybGFuaDViNDZrS1JpUjQzRGU5VWFsOVhKX2FKUmxqVEp2MWE3OGZmdTdERjJR?oc=5",
-      "source": "로이슈",
-      "date": "Tue, 29 Dec 2026 03:55:43 GMT"
-    },
-    {
-      "title": "기아, 대기업 생산직 만족도 1위...2위는?",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oYWpzTDNhYTdRSTJ0SWhaWGRoVDFRZkxRYUxfbTVmOXc2NFRDRmNnaGVxMkRDNXhORHhjTm1HR25ad3ZwNW9BczcwYUNzeFNuZ0xXTFdR?oc=5",
-      "source": "지디넷코리아",
-      "date": "Mon, 28 Dec 2026 23:56:32 GMT"
+      "title": "성과급 6억 SK하이닉스 제쳤다고?…킹산직 만족도 1위는 ‘이 회사’",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBeUFmX3gtOFZZT2hoZVBubzFsekJsOXRSQW8yUXNuMFlDS0xydDJ1Ykx6cGZSRzNURUJGTmU4MkViSE9adXluVHJSU2hiV3NHVnhvd2V3?oc=5",
+      "source": "매일경제",
+      "date": "Tue, 29 Dec 2026 22:27:45 GMT"
     },
     {
       "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
@@ -29,40 +17,58 @@
       "date": "Mon, 28 Dec 2026 03:41:32 GMT"
     },
     {
-      "title": "반도체 전쟁 카운트다운… 삼성·하이닉스의 운명은",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcl9fdnpvVmZjcXQ5b21IekxkOHpIMDE1aHZ4R2hrOHNPa1ZMREJKakk4QXZ6X0V3OGowLUpMRkdwam1vcUZ6SGRQeHNJZHJCWEFKTFlfTEhsaGg0MVJ4NFY1bUtWLV9wMU1LTG8wTlUtUTQ3WllxOVF2RHdDUmhneFFxWkItMldnUVNv?oc=5",
-      "source": "조선일보",
-      "date": "Mon, 28 Dec 2026 18:00:00 GMT"
+      "title": "동부건설, SK하이닉스 용인서 3213억원 수주…올해 반도체 산업시설 1조 돌파",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2QXJqUG5STlRKZk15dkxDVy1ETXVHeE5OdXgxNUo5cVByWUhxVG5MSXJTaFRtcXp4QnVCbWNxTC03aGlDdEx1RXV4OHFtV3Npa0dZLUhJX09NWGZLSkhHTXhXMA?oc=5",
+      "source": "쿠키뉴스",
+      "date": "Wed, 30 Dec 2026 01:30:02 GMT"
     },
     {
-      "title": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qaEtiVEN2OXJBT1pOTnBSaWRNQXQtSk9nd0xoM0FuUFVaYVl5TlBTdkZlRTRLNnNlcDhYWTRUTWZPeHZuRUFPYmc1WUxkRTNRX1hHS0pQUWRJdw?oc=5",
-      "source": "파이낸셜뉴스",
-      "date": "Mon, 28 Dec 2026 03:59:45 GMT"
-    },
-    {
-      "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가 바꾼 AI 패권①",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMEY5T3FnT19taWpOM3FueUZFMmJ2aVV0QmtsN095UlJEMXJtYWJIRjFuOXNsZm1DVFE5SWZjaFBGTm1lcFR5NldtbFl1OGM5SFQzV0dtSGxlXy12T2RSSG1ORmYwTjV2?oc=5",
-      "source": "녹색경제신문",
-      "date": "Tue, 29 Dec 2026 13:54:57 GMT"
-    },
-    {
-      "title": "[특징주] 전날 급락한 반도체株 반등…삼성전자·SK하이닉스 강세",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RekpKOUl6NTRSSVpYTE9pUG5JLU5jSnhyTnpib1hQanNkRzRnNHlKbHhlajJ0RUlBUDVHVW94WnFWb05ya3cyQUZCbXNhQ1owRldvZXoxRXNYZkdD?oc=5",
-      "source": "뉴스핌",
-      "date": "Tue, 29 Dec 2026 00:55:00 GMT"
-    },
-    {
-      "title": "[개장시황] 배당락에도 코스피 1% 반등…SK하이닉스, 美 반도체주 상승에 3%↑",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GZVB6UW5YeFpjbVgtR19VYXp1LXdWbGZYb1lmblZTdHdVM2pUUDNhVm1HOVBmRHZ4NEd1VlFiM005a0RXVHZoVWtFU19xS3MyNEtJNFJXY1lhdw?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 29 Dec 2026 00:32:43 GMT"
-    },
-    {
-      "title": "‘27만전자’냐 ‘69만전자’냐…증권가도 갈렸다",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Oak5KM3Mxc19Yb0I5VlJGQmFOTGt4R203UHdlamRxaTBxWXVBN0F1UWhQMGJpa2ZYN3diODFuU0lkN2pwem5BQU4xdmlwVnIzQlZpdQ?oc=5",
+      "title": "동부건설, SK하이닉스 용인 클러스터에서 3213억원 공사 수주",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Sjh1U3l2VDY2RXdKUFRxQUdSZmQ3VkZJbUtMdFZIRG5fNHNPYzRpUHVDVDlKNWJNX1NpSENTSkVkdjd1Yk8tQTZGaS1jUVZtcnVLYnZRNHY?oc=5",
       "source": "매일경제",
-      "date": "Tue, 29 Dec 2026 04:32:53 GMT"
+      "date": "Wed, 30 Dec 2026 02:19:56 GMT"
+    },
+    {
+      "title": "동부건설, 연간 반도체 수주 1조 돌파…SK하이닉스 전 사업장 참여",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91eVFFaVV4WnM4YWVkVG1tRmYwV21vSWgwUHdNd3Izd0RtUVB4Q1RhUG85Z09laVVFeDhCUVN1VDJUNmxMYjhJa1NzRHBNWXJ2bUZpbXZUekxOMnozZXNjUkdLT3BPN0hmOWfSAW9BVV95cUxNMG9RTm5UUXpKRDg0OTMyMWJUZ0FRUHpnSWp5NU1DOXRqUldseENBWGxVcFRPZ0NPMG1HaGxTRkM1SVVKb2xLaE8tSnBUVzRyUTJ0eTFCdXpXcmFJNWRZUTBMQ3hucmV2eDlDa19xeDA?oc=5",
+      "source": "머니투데이",
+      "date": "Wed, 30 Dec 2026 00:25:13 GMT"
+    },
+    {
+      "title": "개미들은 반토막 났는데…월가는 4조원 넘게 챙겼다",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Fa3dEYmVTRktnRGE3ZTZCWHFtbWU2eTc3bm0xSU9zVlQ1bDJScWRVaUNzdk5jdExEYWNUcG9CeWZYSzFjNXRpdlpGeXhGZURVVGF6VUhIWVhWUQ?oc=5",
+      "source": "한국경제",
+      "date": "Wed, 30 Dec 2026 01:04:37 GMT"
+    },
+    {
+      "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yZGFNZEF3VWNMdHExaEo0TWxfZTVUbDdFZFM0Z3RwOTVCd1R0WGNEOV9BeGd1M1FSQ003MWR5a2cyMVZDdnBQd0lDNnZyZV9nbkE?oc=5",
+      "source": "매일경제 마켓",
+      "date": "Wed, 30 Dec 2026 00:02:21 GMT"
+    },
+    {
+      "title": "SK하이닉스, 목표가 37% 내렸지만…\"4분기 영업익 100조 넘을 것\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zQzNpM1FNMTBtb1hhOURibTVHcEkydnBsWGxHMVQ4cEJCeHJlbVBabVJka0JxUHNnNnpWRTVWNllJeUh1Qmh0TjJuLURqY3hNeU9YUVlvTjlKUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "Tue, 29 Dec 2026 23:02:15 GMT"
+    },
+    {
+      "title": "SK스퀘어 목표가 228만→130만원…“주가 하락은 과도”",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ282R29OQ0xLZmtocHctZHZWRVlGZ19jTEhtTGY0Y0VaWVhPeklab0F1RlI3eVBrSlplLXhuSnpkSUQ4a1Voa1RMU1pXdElYTWUwMHJoTEFZclo3RkZYZHhQNVVqZkFQbGtLYk9tM0ZjTzVNS2Qxc04tYjdUbWFqTQ?oc=5",
+      "source": "이데일리",
+      "date": "Mon, 28 Dec 2026 23:15:46 GMT"
+    },
+    {
+      "title": "삼성·SK, 새해도 낸드 '전환투자' 집중…국내 팹 설비 도입 논의",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yT0FxZERZM1lzQkVjMDBFbmdJclk2QnJrV0YtbUUxLXh6RlV5UnhWa1lPbXRCY1V3cFZ2OHpCQzVLa29pblFxMWhFX1UyYl96SXpSUkt3?oc=5",
+      "source": "지디넷코리아",
+      "date": "Tue, 29 Dec 2026 05:10:23 GMT"
+    },
+    {
+      "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1PTXBXdHZCSmJPNVMxLVhpZ3NIdmR5R0Vud3NPTFFKbkxUN05UMUtxZU04cEcyckVpcnVnWnFTdU54ZWRBOVpVa2ktdE5hZw?oc=5",
+      "source": "전자신문",
+      "date": "Tue, 29 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "13조원 굴릴 운용사 찾는 SK하이닉스…위탁운용 시장 '큰손' 부상",
@@ -71,28 +77,22 @@
       "date": "Mon, 28 Dec 2026 06:34:00 GMT"
     },
     {
-      "title": "하이닉스 주가 빠지자 SK스퀘어 목표가도 뚝…228만→130만원",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ282R29OQ0xLZmtocHctZHZWRVlGZ19jTEhtTGY0Y0VaWVhPeklab0F1RlI3eVBrSlplLXhuSnpkSUQ4a1Voa1RMU1pXdElYTWUwMHJoTEFZclo3RkZYZHhQNVVqZkFQbGtLYk9tM0ZjTzVNS2Qxc04tYjdUbWFqTQ?oc=5",
-      "source": "이데일리",
-      "date": "Mon, 28 Dec 2026 23:15:46 GMT"
-    },
-    {
-      "title": "NH證 “SK스퀘어, 주주환원 확대 매력…SK하이닉스 연동성에 목표가 하향”",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd0piRFpfM1B2Wl81czROTElPWG9nS3R0bnczRUhiQ0x5Wm5qN1lEZlFZZUJBalFzTklRN2dld0lNRXpYa0VlV1pSZUpta3oxcTRMbkFQNFdVMDRIZzV1MTVhUURwR29Hd3RydG9lNWotcndPcTd4MVd5bXRfQ1ptMDNXZmFfWThB0gGcAUFVX3lxTE9nd0xWQzNIdktZUm1MdFMzeEh6c01TcTR5WEpMVWRrVVRVeGIzbGQybE5Vdm82bDFXYkY3NHdMOThNWkpnSmliN2VQUkNoNTM4dlpnNFVhYTVESElFV2JVWnNOVHZkNVo3QXdMaVZTempJUDFBUHlSYWxqZ1VNVlVYcks3WWxsOEJJX2RxLTJnb0lZYlR6R3FZbFNQWA?oc=5",
-      "source": "Chosunbiz",
-      "date": "Mon, 28 Dec 2026 23:48:00 GMT"
-    },
-    {
-      "title": "NH證, SK스퀘어 목표가 228만→130만원 “하이닉스 주가 하락 영향”",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zR2J0SVl0Sjg0V3g4c2FfbWJ3c29vOU50S2NTZWVZX0pWNkFRRENBYTdwUjJTcG5HNTVwZ3dzUm53cVYzUXlnc1gxMlRjQXM2VDZwMkZkdnd4Nmc?oc=5",
-      "source": "에너지경제신문",
-      "date": "Mon, 28 Dec 2026 23:47:39 GMT"
+      "title": "SK하이닉스, 미국서 3.42% 급락…117달러대로 후퇴한 ADR, 반도체주 동반 약세",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PWm1LRkVUa2JjZGd4eWhmNUxsdlNaalBjSEpfbjVwQ2lfM3dMMVNpa29MYkc1NF9DeV9VY0NMck8yOEJxZkJrUVlwdEY2RGR4ZTl6NGpzdGNkR0Y3Q2NxN0ItcUllS0E?oc=5",
+      "source": "제민일보",
+      "date": "Tue, 29 Dec 2026 22:32:20 GMT"
     },
     {
       "title": "[특징주] 브이엠, SK하이닉스와 450억원 규모 반도체 장비 공급 계약…강세",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WUFMySnBSVTFGVU5NYWNjWXh2cDVMaU0zZjZkS2JYNksxazRHdUx4enFHS2V2SlliSXdWZTRmU2NsRkNXVENxV0wwS3dGYjM3dkg3dl9ESk9qak0?oc=5",
       "source": "에너지경제신문",
       "date": "Tue, 29 Dec 2026 00:43:36 GMT"
+    },
+    {
+      "title": "신한증권, 삼성전자 32만원·SK하이닉스 190만원으로 목표가 하향",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuVVctYnY4ajEtVHloR3E5Q0E4a1QxNDRBeG9FZGxzZ1gtcjR4TDkyN2lqUmxMUTI3Q0JFTmxtbERPQUliMHE1eDRZM0RINFZ3b2tQT3BscVVYdkJnZHk4UU9IVFB1dExycnhmSExOWQ?oc=5",
+      "source": "전남일보|진일보",
+      "date": "Tue, 29 Dec 2026 23:46:49 GMT"
     }
   ]
 }

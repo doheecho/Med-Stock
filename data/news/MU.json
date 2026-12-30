@@ -1,9 +1,15 @@
 {
-  "updated_at": "2026-12-29T15:55:46+00:00",
+  "updated_at": "2026-12-30T02:38:02+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+      "source": "Yahoo Finance",
+      "date": "2026-12-29T12:39:17Z"
+    },
     {
       "title": "The biggest stock winners of 2026",
       "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html",
@@ -11,58 +17,52 @@
       "date": "2026-12-29T14:09:32Z"
     },
     {
-      "title": "The Fed could become the biggest risk to the stock market in 2027",
-      "url": "https://finance.yahoo.com/video/the-fed-could-become-the-biggest-risk-to-the-stock-market-in-2027-150555769.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-29T15:05:55Z"
+      "title": "Prediction: A $1,000 Investment in Sandisk and Micron Will Be Worth This Much by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd1-000-investment-in-sandisk-and-micron-will-be-worth-this-much-by-the-end-of-2027/",
+      "source": "Motley Fool",
+      "date": "2026-12-30T00:20:02Z"
     },
     {
-      "title": "Wall Street Sees 167% Upside for SanDisk Despite Chip Trade Risks",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-167-upside-145242092.html",
+      "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/",
+      "source": "Motley Fool",
+      "date": "2026-12-29T23:40:08Z"
+    },
+    {
+      "title": "Why Micron Stock Keeps Falling",
+      "url": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/",
+      "source": "Motley Fool",
+      "date": "2026-12-29T23:25:01Z"
+    },
+    {
+      "title": "Apollo Sees US AI Computing Power More Than Quintupling by 2028",
+      "url": "https://finance.yahoo.com/technology/ai/articles/apollo-sees-us-ai-computing-214047932.html",
       "source": "GuruFocus.com",
-      "date": "2026-12-29T14:52:42Z"
+      "date": "2026-12-29T21:40:47Z"
     },
     {
-      "title": "Biggest stock winners of 2026, Cuba strikes not moving markets, CXMT removed from blacklist",
-      "url": "https://finance.yahoo.com/video/biggest-stock-winners-of-2026-cuba-strikes-not-moving-markets-cxmt-removed-from-blacklist-144055263.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-29T14:40:55Z"
+      "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html",
+      "source": "GuruFocus.com",
+      "date": "2026-12-29T21:39:00Z"
     },
     {
-      "title": "The One Number Western Digital Stock Investors Should Watch",
-      "url": "https://www.trefis.com/stock/wdc/articles/639796/the-one-number-western-digital-stock-investors-should-watch/2026-12-29",
-      "source": "Trefis",
-      "date": "2026-12-29T14:30:23Z"
+      "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sends-wake-call-nvidia-213705313.html",
+      "source": "GuruFocus.com",
+      "date": "2026-12-29T21:37:05Z"
     },
     {
-      "title": "‘A Qualified Fourth Supplier Gives Buyers Real Leverage,’ Says Counterpoint’s Neil Shah. Micron Has Tumbled 8% in a Week. Here’s What It Means for a 65-Year-Old With $200,000 in MU",
-      "url": "https://247wallst.com/investing/2026/12/29/a-qualified-fourth-supplier-gives-buyers-real-leverage-says-counterpoints-neil-shah-micron-has-tumbled-8-in-a-week-heres-what-it-means-for-a-65-year-old-with-200000-in-mu/",
-      "source": "24/7 Wall St.",
-      "date": "2026-12-29T14:11:34Z"
+      "title": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
+      "url": "https://finance.yahoo.com/technology/articles/bofa-sees-27-upside-nvidia-213615345.html",
+      "source": "GuruFocus.com",
+      "date": "2026-12-29T21:36:15Z"
     },
     {
-      "title": "Micron's AI boom carries a costly warning for shoppers",
-      "url": "https://www.thestreet.com/investing/microns-ai-boom-carries-a-costly-warning-for-shoppers",
-      "source": "TheStreet",
-      "date": "2026-12-29T14:03:00Z"
-    },
-    {
-      "title": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88",
-      "source": "TIKR",
-      "date": "2026-12-29T13:51:14Z"
-    },
-    {
-      "title": "China's CXMT removed from Pentagon blacklist: What this means",
-      "url": "https://finance.yahoo.com/video/chinas-cxmt-removed-from-pentagon-blacklist-what-this-means-134837291.html",
-      "source": "Yahoo Finance Video",
-      "date": "2026-12-29T13:48:37Z"
-    },
-    {
-      "title": "Micron Stock Hasn’t Had an Up Day Since Earnings. Buy the Dip at 3.6 Times Forward Earnings?",
-      "url": "https://247wallst.com/investing/2026/12/29/micron-stock-hasnt-had-an-up-day-since-earnings-buy-the-dip-at-3-6-times-forward-earnings/",
-      "source": "24/7 Wall St.",
-      "date": "2026-12-29T13:37:37Z"
+      "title": "Equities end lower as AI worries, rising yields stir caution",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html",
+      "source": "Reuters",
+      "date": "2026-12-29T21:23:01Z"
     }
   ]
 }

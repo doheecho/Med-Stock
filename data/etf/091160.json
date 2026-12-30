@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:56:27+00:00",
+  "updated_at": "2026-12-30T02:38:48+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "base_index": "KRX 반도체",
@@ -8,92 +8,92 @@
     {
       "code": "005930",
       "name": "삼성전자",
-      "weight": 19.26,
-      "price": 180400.0,
-      "prev": 179100.0,
-      "change": 1300.0,
-      "change_pct": 0.73
+      "weight": 19.13,
+      "price": 175900.0,
+      "prev": 180400.0,
+      "change": -4500.0,
+      "change_pct": -2.49
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "weight": 17.2,
-      "price": 1156000.0,
-      "prev": 1119000.0,
-      "change": 37000.0,
-      "change_pct": 3.31
+      "price": 1116000.0,
+      "prev": 1156000.0,
+      "change": -40000.0,
+      "change_pct": -3.46
     },
     {
       "code": "042700",
       "name": "한미반도체",
-      "weight": 10.83,
-      "price": 162800.0,
-      "prev": 156900.0,
-      "change": 5900.0,
-      "change_pct": 3.76
+      "weight": 11.0,
+      "price": 161000.0,
+      "prev": 162800.0,
+      "change": -1800.0,
+      "change_pct": -1.11
     },
     {
       "code": "036930",
       "name": "주성엔지니어링",
-      "weight": 6.93,
-      "price": 140200.0,
-      "prev": 135700.0,
-      "change": 4500.0,
-      "change_pct": 3.32
+      "weight": 7.0,
+      "price": 138300.0,
+      "prev": 140200.0,
+      "change": -1900.0,
+      "change_pct": -1.36
     },
     {
       "code": "058470",
       "name": "리노공업",
-      "weight": 4.81,
-      "price": 52600.0,
-      "prev": 51200.0,
-      "change": 1400.0,
-      "change_pct": 2.73
+      "weight": 4.83,
+      "price": 52900.0,
+      "prev": 52600.0,
+      "change": 300.0,
+      "change_pct": 0.57
     },
     {
       "code": "403870",
       "name": "HPSP",
-      "weight": 4.32,
-      "price": 40950.0,
-      "prev": 40300.0,
-      "change": 650.0,
-      "change_pct": 1.61
+      "weight": 4.27,
+      "price": 40850.0,
+      "prev": 40950.0,
+      "change": -100.0,
+      "change_pct": -0.24
     },
     {
       "code": "222800",
       "name": "심텍",
-      "weight": 4.22,
-      "price": 100200.0,
-      "prev": 97000.0,
-      "change": 3200.0,
-      "change_pct": 3.3
+      "weight": 4.21,
+      "price": 96100.0,
+      "prev": 100200.0,
+      "change": -4100.0,
+      "change_pct": -4.09
     },
     {
       "code": "039030",
       "name": "이오테크닉스",
-      "weight": 3.97,
-      "price": 293500.0,
-      "prev": 287000.0,
-      "change": 6500.0,
-      "change_pct": 2.26
+      "weight": 3.92,
+      "price": 289500.0,
+      "prev": 293500.0,
+      "change": -4000.0,
+      "change_pct": -1.36
     },
     {
       "code": "240810",
       "name": "원익IPS",
-      "weight": 3.7,
-      "price": 69900.0,
-      "prev": 67800.0,
-      "change": 2100.0,
-      "change_pct": 3.1
+      "weight": 3.67,
+      "price": 68200.0,
+      "prev": 69900.0,
+      "change": -1700.0,
+      "change_pct": -2.43
     },
     {
       "code": "000990",
       "name": "DB하이텍",
-      "weight": 3.6,
-      "price": 75200.0,
-      "prev": 72200.0,
-      "change": 3000.0,
-      "change_pct": 4.16
+      "weight": 3.63,
+      "price": 74500.0,
+      "prev": 75200.0,
+      "change": -700.0,
+      "change_pct": -0.93
     }
   ]
 }
