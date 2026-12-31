@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:28:52+00:00",
+  "updated_at": "2026-12-31T12:59:27+00:00",
   "source": "naver(consensus)",
   "url": "https://m.stock.naver.com/domestic/stock/000660/total",
   "target_avg": 2868571.0,
@@ -24,7 +24,7 @@
     },
     {
       "firm": "야후 평균",
-      "target": 2691640,
+      "target": 2678819,
       "url": "https://finance.yahoo.com/quote/000660.KS/analysis",
       "src": "yahoo"
     },
@@ -36,6 +36,15 @@
     }
   ],
   "consensus_rows": [
+    {
+      "firm": "신한투자",
+      "date": "2026-12-30",
+      "target": 1900000,
+      "prev_target": 3000000,
+      "chg": -36.67,
+      "opinion": "매수",
+      "prev_opinion": "매수"
+    },
     {
       "firm": "하나",
       "date": "2026-12-28",
