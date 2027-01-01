@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:32:40+00:00",
+  "updated_at": "2027-01-01T15:59:10+00:00",
   "ticker": "278540",
   "name": "KODEX MSCI Korea TR",
   "market": "KRX",
@@ -21,12 +21,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtQ2lJUnNVc0VtMnNyRlRqRHBkaVdjb2g0X0tUQTRBM2VmOFVKMWppUUFwN2ZHbGNoXzdnWDNSZ3FCVGZIQlhpeFh2cVlOOHZRWG5pOA?oc=5",
       "source": "매일경제",
       "date": "Sun, 26 Apr 2026 07:00:00 GMT"
-    },
-    {
-      "title": "09일, 거래소 기관 순매도상위에 운수장비 업종 6종목",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbE4xNExCZnpfaE5vQ0tiU0FfTmoyRzlYemJBelZXbm52XzFyMmhkaDFfeHFQRjQ1cU1OOGxCbmRpRTRZbWQ4cTUybDFHYml4dzhDWjFOeFBfeHFnQkpMczNwX21QSWlyYVQtVHlFTWI5TF9sWDNGakwyRGY5eVJoeHpXaVRTZldBeXJPbQ?oc=5",
-      "source": "모바일한경",
-      "date": "Thu, 09 Apr 2026 07:00:00 GMT"
     },
     {
       "title": "배당주에 관심 있지만, 재투자가 귀찮은 당신을 위한 ETF",
@@ -93,6 +87,12 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyakZPVmF5REdRZElFTktHRFgtc3VCbkdVM1FJdUcyUEl5c1pubHZwbDdaT2JUNWowZGlNb2RrSjllUXFsSWFTNU5TNmgwcEYwdVdLQlY4UHB3MEgxejVESUZPQ0RoQnBqMjF3NGFRcVJGWW_SAXdBVV95cUxQdHpxZFZ6QmU5ZFRWMzFvNHVMTXdRelRqYmRaNUI5V1QxUElFUkZhZnRvM1hUZ1NVeFJXd1Fwb0xMcWhjQko2akZoMjhoM0FPWlFPUXFoSE4wclFBeGdtbEpjdEF4Z1Z3eHhDMGxzODdVX2RDVUJFbw?oc=5",
       "source": "여성경제신문",
       "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "'완전히 발 빼기는 좀'…삼전닉스 18조 던진 개미들 몰린 곳",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdU15a1pTZ2hScjljVVRza1VUYVdvY3g2V25OUVJoT1M5N0ZKbk9uVEZoNUg1ZmsyRDdvM1VkdTJna3NQZ2Y1ZXcwVUlzSlQxakd6NE41dDY4QQ?oc=5",
+      "source": "한국경제",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT"
     }
   ]
 }

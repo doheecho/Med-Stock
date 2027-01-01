@@ -1,9 +1,57 @@
 {
-  "updated_at": "2027-01-01T13:32:36+00:00",
+  "updated_at": "2027-01-01T15:59:06+00:00",
   "ticker": "MU",
   "name": "마이크론 테크놀로지",
   "market": "US",
   "items": [
+    {
+      "title": "The “Memory Chip Oligopoly” Was 2026’s Biggest Winner, per Chamath Palihapitiya. Can Micron Keep It?",
+      "url": "https://www.tikr.com/blog/the-memory-chip-oligopoly-was-2026s-biggest-winner-per-chamath-palihapitiya-can-micron-keep-it?ref=yahoofinance&tlnk=yf-270101-427cmmg2",
+      "source": "TIKR",
+      "date": "2027-01-01T15:06:32Z"
+    },
+    {
+      "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
+      "url": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/",
+      "source": "Motley Fool",
+      "date": "2027-01-01T14:51:01Z"
+    },
+    {
+      "title": "Micron Dropped “On Track” for Its Second Idaho Fab, per SemiAnalysis. That’s Good News for Micron’s Margins",
+      "url": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6",
+      "source": "TIKR",
+      "date": "2027-01-01T14:50:37Z"
+    },
+    {
+      "title": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
+      "url": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8",
+      "source": "TIKR",
+      "date": "2027-01-01T14:42:33Z"
+    },
+    {
+      "title": "AI Compute Demand Outpaces Supply “by About 50% Annually.” That’s Great News for Nvidia",
+      "url": "https://www.tikr.com/blog/ai-compute-demand-outpaces-supply-by-about-50-annually-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-xphhrf7f",
+      "source": "TIKR",
+      "date": "2027-01-01T14:06:35Z"
+    },
+    {
+      "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+      "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01",
+      "source": "Trefis",
+      "date": "2027-01-01T13:31:45Z"
+    },
+    {
+      "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+      "url": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/",
+      "source": "24/7 Wall St.",
+      "date": "2027-01-01T13:28:21Z"
+    },
+    {
+      "title": "Micron Alone Would Be the “Third Largest Test Company,” Says Its CEO. Rivals Have a Hard Act to Copy",
+      "url": "https://www.tikr.com/blog/micron-alone-would-be-the-third-largest-test-company-says-its-ceo-rivals-have-a-hard-act-to-copy?ref=yahoofinance&tlnk=yf-270101-63qqhf4q",
+      "source": "TIKR",
+      "date": "2027-01-01T13:20:25Z"
+    },
     {
       "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
       "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
@@ -15,54 +63,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/latest-news-ai-chips-geopolitical-113718696.html",
       "source": "Simply Wall St.",
       "date": "2027-01-01T11:37:18Z"
-    },
-    {
-      "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
-      "url": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/",
-      "source": "Motley Fool",
-      "date": "2027-01-01T11:11:02Z"
-    },
-    {
-      "title": "Micron Trades at 3.7x Forward Earnings, Walmart at 40x. “It’s Unexplainable,” Says Ross Gerber. Time to Buy Micron?",
-      "url": "https://www.tikr.com/blog/micron-trades-at-3-7x-forward-earnings-walmart-at-40x-its-unexplainable-says-ross-gerber-time-to-buy-micron?ref=yahoofinance&tlnk=yf-270101-whjvf764",
-      "source": "TIKR",
-      "date": "2027-01-01T11:06:30Z"
-    },
-    {
-      "title": "A Major Research Firm Says Memory Prices Are Cooling: Does That Make Micron a Sell?",
-      "url": "https://www.fool.com/investing/2027/01/01/a-major-research-firm-says-memory-prices-are-cooling-does-that-make-micron-a-sell/",
-      "source": "Motley Fool",
-      "date": "2027-01-01T10:46:01Z"
-    },
-    {
-      "title": "“Four Successive Generations” of DRAM Leadership, Says Micron’s CEO. So Why Does SK Hynix Still Lead HBM?",
-      "url": "https://www.tikr.com/blog/four-successive-generations-of-dram-leadership-says-microns-ceo-so-why-does-sk-hynix-still-lead-hbm?ref=yahoofinance&tlnk=yf-270101-4g84gv7q",
-      "source": "TIKR",
-      "date": "2027-01-01T09:58:07Z"
-    },
-    {
-      "title": "Prediction: What a $10,000 Investment in Micron Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
-      "url": "https://www.fool.com/investing/2027/01/01/prediction-what-a-usd10-000-investment-in-micron-right-now-could-be-worth-by-the-end-of-2027-in-a-best-case-and-worst-case-scenario/",
-      "source": "Motley Fool",
-      "date": "2027-01-01T08:27:02Z"
-    },
-    {
-      "title": "AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets",
-      "url": "https://www.tikr.com/blog/ai-capex-is-now-more-dependent-on-external-financing-microns-biggest-buyers-are-leaning-on-credit-markets?ref=yahoofinance&tlnk=yf-270101-xmhw49c7",
-      "source": "TIKR",
-      "date": "2027-01-01T06:00:04Z"
-    },
-    {
-      "title": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html",
-      "source": "Simply Wall St.",
-      "date": "2027-01-01T05:09:00Z"
-    },
-    {
-      "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
-      "url": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/",
-      "source": "Motley Fool",
-      "date": "2027-01-01T05:01:01Z"
     }
   ]
 }
