@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:39:40+00:00",
+  "updated_at": "2027-01-01T13:33:01+00:00",
   "items": [
     {
       "key": "KOSPI",
@@ -31,18 +31,18 @@
     {
       "key": "IXIC",
       "name": "나스닥 종합",
-      "price": 24493.168,
+      "price": 24493.1699,
       "prev": 24729.8203,
-      "change": -236.6523,
+      "change": -236.6504,
       "change_pct": -0.96,
       "fmt": "pt"
     },
     {
       "key": "SOX",
       "name": "필라델피아 반도체",
-      "price": 9339.9209,
+      "price": 9339.9199,
       "prev": 9491.0996,
-      "change": -151.1787,
+      "change": -151.1797,
       "change_pct": -1.59,
       "fmt": "pt"
     },
@@ -58,82 +58,82 @@
     {
       "key": "USDKRW",
       "name": "원/달러",
-      "price": 1333.61,
-      "prev": 1330.55,
-      "change": 3.0599,
-      "change_pct": 0.23,
+      "price": 1326.8,
+      "prev": 1333.61,
+      "change": -6.8099,
+      "change_pct": -0.51,
       "fmt": "krw"
     },
     {
       "key": "EURKRW",
       "name": "원/유로",
-      "price": 1412.1899,
-      "prev": 1413.63,
-      "change": -1.4401,
-      "change_pct": -0.1,
+      "price": 1398.0,
+      "prev": 1412.1899,
+      "change": -14.1899,
+      "change_pct": -1.0,
       "fmt": "krw"
     },
     {
       "key": "JPYKRW100",
       "name": "원/엔100",
-      "price": 821.0483,
-      "prev": 817.6062,
-      "change": 3.4421,
-      "change_pct": 0.42,
+      "price": 813.1,
+      "prev": 821.0483,
+      "change": -7.9483,
+      "change_pct": -0.97,
       "fmt": "krw"
     },
     {
       "key": "GOLD",
       "name": "금 선물",
-      "price": 3588.8999,
+      "price": 3596.7,
       "prev": 3533.6001,
-      "change": 55.2998,
-      "change_pct": 1.56,
+      "change": 63.0999,
+      "change_pct": 1.79,
       "fmt": "usd"
     },
     {
       "key": "SILVER",
       "name": "은 선물",
-      "price": 42.54,
+      "price": 42.442,
       "prev": 40.274,
-      "change": 2.266,
-      "change_pct": 5.63,
+      "change": 2.168,
+      "change_pct": 5.38,
       "fmt": "usd"
     },
     {
       "key": "WTI",
       "name": "WTI 선물",
-      "price": 80.64,
+      "price": 80.87,
       "prev": 76.36,
-      "change": 4.28,
-      "change_pct": 5.61,
+      "change": 4.51,
+      "change_pct": 5.91,
       "fmt": "usd"
     },
     {
       "key": "BTC",
       "name": "비트코인",
-      "price": 65493948.0,
-      "prev": 66643464.0,
-      "change": -1149516.0,
-      "change_pct": -1.72,
+      "price": 65802412.0,
+      "prev": 65639936.0,
+      "change": 162476.0,
+      "change_pct": 0.25,
       "fmt": "krw0"
     },
     {
       "key": "ETH",
       "name": "이더리움",
-      "price": 2116167.0,
-      "prev": 2127966.0,
-      "change": -11799.0,
-      "change_pct": -0.55,
+      "price": 2158334.25,
+      "prev": 2126119.0,
+      "change": 32215.25,
+      "change_pct": 1.52,
       "fmt": "krw0"
     },
     {
       "key": "XRP",
       "name": "리플",
-      "price": 985.1351,
-      "prev": 1010.1226,
-      "change": -24.9875,
-      "change_pct": -2.47,
+      "price": 998.6619,
+      "prev": 983.6143,
+      "change": 15.0476,
+      "change_pct": 1.53,
       "fmt": "krw"
     }
   ]
