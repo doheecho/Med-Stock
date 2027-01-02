@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:59:09+00:00",
+  "updated_at": "2027-01-02T02:38:08+00:00",
   "ticker": "091160",
   "name": "KODEX 반도체",
   "market": "KRX",
@@ -17,12 +17,6 @@
       "date": "Tue, 29 Dec 2026 08:33:32 GMT"
     },
     {
-      "title": "씽크풀 : 사모펀드, 코스피 시장에서 한미반도체 127.15억원 순매수",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZXhGUUd5bXNUN0czNVlfZUh1a3AtTEVlVnJJVTBCZGQzY1dPbFVZcE42VW1zVTlDOElrOU1CakVJV0ZiTUg4NDlud2EtT1BfX2Y3UC1YX2thZHEyeHM4Zkt2eE5iNldB?oc=5",
-      "source": "ThinkPool",
-      "date": "Tue, 29 Dec 2026 18:13:57 GMT"
-    },
-    {
       "title": "[ETF워치]반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Hc25Ea2Nrd0cyTkRRT0JCZWJCdlYzdUttdHRFcDNKeG9yOHFlSURmVG40ZnVIUC1FejZkSVExVmxITFhhSTRHMHR2eG5nRlRybDBGRUZpM1Nxc2lKM29nRDI1Y2lZNGtUT1E?oc=5",
       "source": "비즈워치",
@@ -33,6 +27,12 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90Zm45Rl9FYVhsUWFXbEw4YjNMd3NNVVE2ZFBURm5LX3BubC0yb2JFeEw3Z0FVQmhTZWs2X2lqVGJuOExhUGl2SFpoNmlTSHhMRW9vVGtVRlZEQ0lL?oc=5",
       "source": "뉴스핌",
       "date": "Wed, 16 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "씽크풀 : 사모펀드, 코스피 시장에서 한미반도체 127.15억원 순매수",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93ZXhGUUd5bXNUN0czNVlfZUh1a3AtTEVlVnJJVTBCZGQzY1dPbFVZcE42VW1zVTlDOElrOU1CakVJV0ZiTUg4NDlud2EtT1BfX2Y3UC1YX2thZHEyeHM4Zkt2eE5iNldB?oc=5",
+      "source": "ThinkPool",
+      "date": "Tue, 29 Dec 2026 18:13:57 GMT"
     },
     {
       "title": "'하락 예감?' 코스피·반도체 추종 ETF서 한주간 뭉칫돈 이탈",
@@ -71,22 +71,22 @@
       "date": "Sun, 20 Dec 2026 23:31:11 GMT"
     },
     {
-      "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbjBsc0czY2FyR1dweFZibnRLRXZOMTlxVWNEQ0VmdEFlUjRRRUtKcnhhODljZ216X2s4ak9lZ1daZ1M5V3IzajNwc2xKV3pOZFVsX2laNzVDZw?oc=5",
-      "source": "한국경제",
-      "date": "Tue, 22 Dec 2026 09:35:05 GMT"
-    },
-    {
       "title": "\"롤러코스피 무서워\"…반도체 반등에도 개인은 안정형 ETF로",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GZDdaa2J0ZUJwQjdLbVRwNnhVeHNwczh6dnVNZ3BBdHFCQm53WWFReEhDeG9yVl9SVy1ZcmNrQmNDSjhnOU8wdEtnTmc0bjJXSEhwZ3o4bkJ6NGvSAWBBVV95cUxQU3JXQzB3NTIwWDJpV2NBRVhHXzlMYnVldGQ4VjdBUU5XU3VPWWFWR2pfcXNxSDFjbmdDaUI4X0ViOTlQbGRZd1hiX3BLLTNIX1FYZllZT2Y1dEg3WkNmeEQ?oc=5",
       "source": "연합뉴스",
       "date": "Mon, 07 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "한 달여 만에 뒤바뀐 ETF 수익률…반도체 레버리지 49%↓",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pZHB4T3NJR09iN0UxaC01Wld0WkFRVk54VXRpbnljbk9XdUZ6dFRLZ0ZCYkU5bXNwcjhVZVl4WXRlb1o5UHgzclZvcTh5bEVsQlROYkxYTXlJZTlM?oc=5",
+      "title": "[ETF 시황] 코스닥 700선 회복에 관련 ETF 급등…반도체 상품도 강세",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NcVJ2OHRfWGRoVmo0WFNkT1o5bFpzQWZmODRzVmJCaTJpWU42ZnlfMHVzRkl1NjgtcEpuUnBJRkdlOE96UEFKajV6a2lTem1VZUp6OW5uTGtsWUxq?oc=5",
       "source": "뉴스핌",
-      "date": "Thu, 05 Nov 2026 08:00:00 GMT"
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "22일, 거래소 기관 순매도상위에 전기,전자 업종 4종목",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vbjBsc0czY2FyR1dweFZibnRLRXZOMTlxVWNEQ0VmdEFlUjRRRUtKcnhhODljZ216X2s4ak9lZ1daZ1M5V3IzajNwc2xKV3pOZFVsX2laNzVDZw?oc=5",
+      "source": "한국경제",
+      "date": "Tue, 22 Dec 2026 09:35:05 GMT"
     },
     {
       "title": "반도체 소부장 ETF 32% 급등... 코스닥 액티브도 반등 [주간 ETF]",
